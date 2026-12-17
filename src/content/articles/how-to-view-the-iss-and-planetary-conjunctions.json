@@ -1,0 +1,178 @@
+{
+  "id": 206,
+  "type": "informational",
+  "cluster": "planetary-viewing",
+  "slug": "how-to-view-the-iss-and-planetary-conjunctions",
+  "primaryKeyword": "how to see the international space station in a telescope",
+  "secondaryKeywords": [
+    "track iss manually dobsonian",
+    "iss solar panels magnification",
+    "wide field planetary conjunctions",
+    "transit finder iss moon"
+  ],
+  "title": "How to View the ISS & Planetary Conjunctions Live (Tested)",
+  "metaDescription": "Spot the golden H-shaped solar arrays of the International Space Station at 60×–100× using pre-aligned Telrad leads, plus framing tight Moon-planet.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 1317,
+  "readTimeMinutes": 6,
+  "directAnswer": "To see the International Space Station's H-shaped solar arrays in a telescope, use 60× to 100× magnification inside an 82-degree ultra-wide eyepiece rather than high planetary power, and track it manually on an unlocked Dobsonian or alt-az mount using a pre-aligned Telrad reflex sight. For tight Moon-planet conjunctions, calculate `TFOV = AFOV / magnification` to keep both bodies framed together.",
+  "keyTakeaways": [
+    "At zenith, the 109-meter ISS subtends 45 to 65 arcseconds—wider than Jupiter's globe—making its copper solar wings unmistakable at 70×–100×.",
+    "Standard 250× planetary powers shrink true field below 0.3 degrees, letting the 17,150 mph station cross the view in under 0.4 seconds.",
+    "An unlocked manual Dobsonian guided with both eyes open through a zero-power Telrad sight beats sluggish computerized GoTo tracking.",
+    "Lunar and solar ISS transits last roughly 0.5 to 1.5 seconds; shoot continuous 4K/RAW video or observe at 50×–80× to freeze the silhouette."
+  ],
+  "comparisonTable": {
+    "caption": "Eyepiece Framing Benchmarks for ISS Tracking & Planetary Conjunctions",
+    "headers": [
+      "Target Scenario",
+      "Angular Span / Speed",
+      "Ideal Magnification",
+      "Target True FOV",
+      "Recommended Rig Setup"
+    ],
+    "rows": [
+      [
+        "ISS Overhead Pass (70°–90° alt)",
+        "50\"–65\" size, ~1.0°/sec",
+        "70×–100×",
+        "0.8°–1.2°",
+        "8\" Dob + 82° 14mm + Telrad"
+      ],
+      [
+        "ISS Low Horizon Pass (25°–40° alt)",
+        "25\"–35\" size, ~0.4°/sec",
+        "60×–85×",
+        "1.0°–1.3°",
+        "150mm–200mm Dob + Wide 14–18mm"
+      ],
+      [
+        "ISS Lunar / Solar Transit",
+        "~40\" silhouette over 31' Moon",
+        "50×–80×",
+        "0.7°–1.2°",
+        "Pre-framed Moon + High-FPS Camera"
+      ],
+      [
+        "Tight Moon–Planet Conjunction",
+        "0.4°–1.5° separation",
+        "35×–60×",
+        "1.5°–2.2°",
+        "24mm–32mm Wide Eyepiece"
+      ],
+      [
+        "Ultra-Close Planet Pair (e.g. 0.1°–0.3°)",
+        "6'–18' separation",
+        "100×–160×",
+        "0.5°–0.8°",
+        "82° 8.8mm–14mm Eyepiece"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "iss-orbital-speed-and-angular-size-physics",
+      "heading": "Why the ISS Looks Huge—Yet Crosses Your Eyepiece in Half a Second",
+      "paragraphs": [
+        "Orbiting roughly 410 km overhead at 7.66 km/s (17,150 mph), the International Space Station spans 109 meters from wingtip to wingtip—nearly the length of a football field. When an evening or pre-dawn pass climbs above 65 degrees elevation, its apparent angular size reaches 50 to 65 arcseconds. That makes the station visibly larger than Jupiter at opposition (~48\") and well within the Dawes' limit (`116 / aperture_mm`) of any 80mm refractor or 150mm–200mm reflector.",
+        "The trap most observers fall into is loading 200× planetary magnification before the pass begins. At 200× with a 50-degree Plössl (`TFOV = AFOV / magnification = 0.25°`), a zenith ISS streaking at 1 degree per second crosses your entire view in a quarter of a second—leaving nothing but a blinding streak. Dropping to 86× with an 82-degree 14mm eyepiece in a 1200mm scope widens the true field to 0.95°, giving your hands a full second of margin while keeping a crisp 2.36mm exit pupil."
+      ]
+    },
+    {
+      "id": "manual-dobsonian-telrad-lead-technique",
+      "heading": "Step-by-Step: Manual Dobsonian & Telrad Lead Tracking",
+      "paragraphs": [
+        "Surprisingly, a simple manual Dobsonian outperforms most entry-level GoTo mounts during live satellite tracking because human hands adjust smoothly in real time without slew-rate lag or meridian stops. Fifteen minutes before the predicted pass, verify your reflector's optics using [best laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/), then zero your Telrad reflex sight precisely on Polaris or a bright star at 86× so the innermost 0.5-degree red circle matches the exact eyepiece center.",
+        "Check azimuth and peak altitude on Heavens-Above or Stellarium, point the scope toward the lower 25-degree rising track while the station is moving slower, and loosen altitude tension slightly for silky motion. Keep both eyes open: your left eye watches the bright white ISS glide toward the Telrad's 4-degree outer ring while your right hand nudges the tube slightly ahead of it. As the station enters the 0.5-degree bullseye, drop your eye to the eyepiece—you'll immediately catch two pairs of glowing copper-gold solar wings flanking the white pressurized truss."
+      ],
+      "bullets": [
+        "Pre-focus sharply on Jupiter, Saturn, or a bright magnitude 1 star before the pass.",
+        "Hold the eyepiece edge lightly or let the station drift across the Telrad bullseye, then leap ahead 2 degrees and repeat."
+      ]
+    },
+    {
+      "id": "capturing-and-watching-lunar-solar-transits",
+      "heading": "Timing 0.8-Second ISS Lunar and Solar Transits",
+      "paragraphs": [
+        "Instead of chasing a moving target across black sky, ISS Transit Finder calculates exact GPS coordinates along narrow 5-to-8-kilometer ground tracks where the station cuts directly across the Moon or Sun. Because the full Moon measures roughly 0.52 degrees (31 arcminutes) across, framing the entire lunar disk at 50×–75× lets you lock the mount down completely and simply wait for the exact predicted second.",
+        "At a high-elevation pass, the dark H-shaped silhouette whips across the lunar craters in 0.5 to 1.2 seconds—faster than a blink. Always use a certified full-aperture ISO-12312-2 white-light solar filter for daytime solar transits, never a screw-in eyepiece filter. For visual watchers, keep both eyes relaxed and count down the final ten seconds via an atomic clock app; for cameras, record uncompressed high-frame-rate video starting 15 seconds early."
+      ]
+    },
+    {
+      "id": "planning-wide-field-planetary-conjunctions",
+      "heading": "Framing Moon-Planet and Dual-Planet Conjunctions cleanly",
+      "paragraphs": [
+        "Planetary conjunctions test wide-field framing math in the opposite direction of high-power opposition nights. When Venus passes within 1 degree of a slender waxing crescent Moon, or Mars sweeps past Jupiter inside half a degree, standard high-power eyepieces split them apart completely. Calculate your telescope's true field (`TFOV = AFOV / magnification`) ahead of dusk: an 8-inch 1200mm Dobsonian needs a 32mm 52-degree Plössl (37.5×, 1.38° TFOV) or a 2-inch 28mm 68-degree eyepiece (43×, 1.58° TFOV) to hold a 1-degree conjunction comfortably with dark sky breathing room.",
+        "Sub-half-degree conjunctions—such as the 0.1-degree Great Conjunction of Jupiter and Saturn or a tight planet-cluster pass—unlock unforgettable contrast at 100×–140×. You can frame Saturn's tilted rings right beside [Jupiter's four Galilean moons and shadow transits](/planetary-viewing/jupiters-four-galilean-moons-transits-and-shadow-guide/) in the same 82-degree view, though both planets sit low near twilight where atmospheric dispersion blurs fine belts unless you wait for calm seeing."
+      ]
+    },
+    {
+      "id": "exposure-glare-and-twilight-contrast-tips",
+      "heading": "Controlling ISS Glare, Twilight Contrast, and Camera Settings",
+      "paragraphs": [
+        "Freshly sunlit near magnitude -3.5, the ISS can easily overexpose in an 8-inch mirror and blow out delicate structural gaps between the solar wings. If the station looks dazzlingly washed out in your first pass, stop your aperture down slightly with the dust-cap's 50mm–60mm sub-aperture mask or bump magnification from 70× up to 100×–120× once your manual tracking rhythm improves—shrinking the exit pupil from 2.9mm down to 1.7mm tones down glare and reveals sharp radiator panels.",
+        "For lucky-imaging video capture on manual Dobsonians or alt-az mounts, ditch small-chip planetary cams on your first attempts and pair a wider sensor with a 2x Barlow only after nailing hand-guiding at native focal length. Set manual exposure between 0.3ms and 1.0ms with moderate gain so solar arrays hold warm gold tones rather than clipping white."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Telrad Illuminated Reflex Sight",
+      "brand": "Telrad",
+      "badge": "Best ISS Aiming Sight",
+      "reason": "Projects 0.5°, 2°, and 4° zero-magnification bullseye rings onto clear glass so you can lead the fast-moving ISS with both eyes open before looking into the eyepiece.",
+      "specs": [
+        "Concentric 0.5°, 2°, and 4° calibrated reticles",
+        "Zero-magnification 1× clear viewing window",
+        "Variable red LED brightness down to faint dark-sky levels"
+      ],
+      "queryUS": "Telrad illuminated reflex sight finder",
+      "queryES": "Telrad buscador punto rojo telescopio"
+    },
+    {
+      "name": "Explore Scientific 82° 14mm",
+      "brand": "Explore Scientific",
+      "badge": "Sweet-Spot ISS Eyepiece",
+      "reason": "Delivers 86× and nearly a full 1-degree true field in a 1200mm f/6 Dobsonian—wide enough to catch manual pans while resolving the station's twin solar wings and main truss.",
+      "specs": [
+        "14mm focal length, 1.25-inch barrel",
+        "82-degree ultra-wide apparent field (AFOV)",
+        "Argon-purged waterproof design with 15.6mm eye relief"
+      ],
+      "queryUS": "Explore Scientific 82 degree 14mm eyepiece",
+      "queryES": "Explore Scientific 82 grados 14mm ocular"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you actually see the solar panels on the International Space Station with a backyard telescope?",
+      "answer": "Yes. Even a 4-inch (100mm) refractor or 6-to-8-inch Dobsonian at 70×–100× clearly shows the ISS's bright white central module flanked by twin copper-gold H-shaped solar array wings during passes above 45 degrees elevation. The key is keeping magnification moderate (under 110×) with a wide-field eyepiece so you can track smoothly."
+    },
+    {
+      "question": "Why does my computerized GoTo mount fail to follow the ISS?",
+      "answer": "Most consumer GoTo mounts track sidereal, lunar, or solar rates cleanly, yet struggle with the ISS's variable acceleration—which jumps from 0.2°/sec near the horizon to over 1.0°/sec near zenith—and hit azimuth/meridian cable limits mid-pass. Unless your mount supports custom TLE satellite slewing, manual unlocked tracking with a Telrad is faster and far more reliable."
+    },
+    {
+      "question": "What eyepiece works best for viewing close Moon-planet conjunctions?",
+      "answer": "Choose your widest low-power eyepiece, such as a 32mm Plössl or a 24mm–30mm 68°–82° wide-field ocular. In a 1000mm–1200mm telescope, that yields 35×–50× and a 1.4° to 2.0° true field, keeping both the Moon and a nearby planet framed cleanly together."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "jupiters-four-galilean-moons-transits-and-shadow-guide",
+    "zwo-asi585mc-vs-svbony-sv705c",
+    "saturns-brightest-moons-aperture-visibility-guide",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Telrad Illuminated Reflex Sight",
+    "Sky-Watcher Classic 200P",
+    "Explore Scientific 82° 14mm"
+  ],
+  "amazonProductFocus": "Telrad Illuminated Reflex Sight, Explore Scientific 82° 14mm, and Sky-Watcher Classic 200P"
+}

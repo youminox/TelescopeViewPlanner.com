@@ -1,0 +1,183 @@
+{
+  "id": 226,
+  "type": "informational",
+  "cluster": "planetary-viewing",
+  "slug": "atmospheric-dispersion-red-blue-fringes-low-planets",
+  "primaryKeyword": "why do planets have red and blue edges in telescope",
+  "secondaryKeywords": [
+    "atmospheric dispersion vs chromatic aberration",
+    "altitude degrees planetary sharpness",
+    "when do you need an adc",
+    "meridian transit viewing"
+  ],
+  "title": "Atmospheric Dispersion: Why Low Planets Show RGB Fringes",
+  "metaDescription": "Stop blaming your mirrors for red-top/blue-bottom fringes below 30° altitude: how Earth's prism-like atmosphere splits planetary light and how meridian.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 1322,
+  "readTimeMinutes": 6,
+  "directAnswer": "Red and blue edges on opposite sides of a low planet are caused by atmospheric dispersion, not bad telescope optics. Below 35 degrees altitude, Earth's curved atmosphere acts like a giant prism—refracting blue light higher toward zenith and red light lower toward the horizon. Waiting for meridian transit or adding an Atmospheric Dispersion Corrector (ADC) restores sharp color.",
+  "keyTakeaways": [
+    "Atmospheric dispersion splits white planetary light vertically relative to the horizon, leaving a red rim on one side and a blue rim on the opposite side.",
+    "True lens chromatic aberration surrounds a bright planet with a uniform purple halo at all altitudes, whereas atmospheric dispersion vanishes near zenith.",
+    "Below 30 degrees altitude, dispersion stretches planetary images past 1.7 arcseconds—exceeding the resolving power of an 8-inch telescope.",
+    "Observing within an hour of meridian transit or inserting a dual-prism ADC realigns red, green, and blue wavelengths cleanly."
+  ],
+  "comparisonTable": {
+    "caption": "How Planetary Altitude Governs Airmass & Atmospheric Color Splitting",
+    "headers": [
+      "Target Altitude",
+      "Airmass Thickness",
+      "Dispersion Spread (400–650nm)",
+      "Visual & Camera Impact",
+      "Best Field Strategy"
+    ],
+    "rows": [
+      [
+        "60° – 90° (Near Zenith)",
+        "1.0x – 1.15x",
+        "0.0\" – 0.6\" arcseconds",
+        "Minimal RGB shift; crisp detail",
+        "No ADC required; push 200x+"
+      ],
+      [
+        "40° – 59° (Mid Sky)",
+        "1.16x – 1.55x",
+        "0.6\" – 1.2\" arcseconds",
+        "Faint color edge on 8\"+ scopes",
+        "Observe near meridian; optional ADC"
+      ],
+      [
+        "25° – 39° (Low-Mid)",
+        "1.56x – 2.35x",
+        "1.2\" – 2.2\" arcseconds",
+        "Clear red/blue opposing rims",
+        "ADC boosts visual & CMOS contrast"
+      ],
+      [
+        "15° – 24° (Low Horizon)",
+        "2.36x – 3.80x",
+        "2.2\" – 3.9\" arcseconds",
+        "Smeared cloud bands & Cassini gap",
+        "Essential ADC + 685nm IR pass"
+      ],
+      [
+        "Under 15° (Horizon Haze)",
+        "> 3.8x",
+        "4.0\"+ arcseconds",
+        "Boiling seeing, severe RGB blur",
+        "Wait for higher seasonal apparition"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "earth-atmosphere-as-giant-prism",
+      "heading": "How Earth's Atmosphere Acts Like a Giant Glass Prism",
+      "paragraphs": [
+        "New Newtonian owners often panic the first time they aim an apochromatic reflector at Saturn sitting 22 degrees above the southern trees: one limb glows unmistakable brick-red while the opposite edge shimmers electric blue. Mirrors reflect all wavelengths at identical angles, so how can a pure reflecting telescope show color fringing? The culprit sits miles above your primary mirror—Earth's atmosphere itself.",
+        "Because air grows denser toward sea level and curves around the globe, starlight entering at shallow angles passes through a thick atmospheric wedge. Just like a glass prism, air slows and bends short blue wavelengths (~420nm) more strongly than long red wavelengths (~650nm). As a result, the blue image of Jupiter refracts slightly higher toward zenith while the red image sits slightly lower toward the horizon—vertically smearing planetary details every degree the target sinks."
+      ]
+    },
+    {
+      "id": "dispersion-vs-chromatic-aberration",
+      "heading": "Atmospheric Dispersion vs. Lens Chromatic Aberration: Spot the Difference",
+      "paragraphs": [
+        "Telling atmospheric dispersion apart from telescope chromatic aberration (CA) takes ten seconds at the eyepiece. True refractor CA arises from glass dispersion inside an objective lens, wrapping a bright target like Venus or the lunar limb in a radially symmetric violet-blue halo all 360 degrees around the disk—even when the Moon rides 75 degrees overhead.",
+        "Atmospheric dispersion is strictly directional along the horizon-to-zenith axis: you see red on one pole of the disk and blue on the exact opposite pole, while the left and right flanks show almost no false color. Test it on a high star: aim at Vega or Capella near zenith, and if the opposing red/blue fringes vanish completely, your mirrors and eyepieces are innocent—just as verifying optical alignment via our [laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/) guide confirms mechanical squareness."
+      ],
+      "bullets": [
+        "Radial purple ring at all elevations = refractor chromatic aberration or cheap Barlow glass.",
+        "Opposing red and blue rims aligned vertical to the ground = atmospheric dispersion.",
+        "In a Newtonian or refractor with a diagonal, the tube orientation rotates which side appears 'up,' yet rotating the eyepiece never changes the planet's sky axis."
+      ]
+    },
+    {
+      "id": "altitude-thresholds-planetary-sharpness",
+      "heading": "The 30-Degree Rule: Why Airmass Smears Fine Detail",
+      "paragraphs": [
+        "Dispersion scales smoothly with the tangent of zenith distance, accelerating sharply once a planet drops under 35 degrees altitude. At 45 degrees elevation, red-to-blue spread sits right around 1.0 arcsecond—barely noticeable in a 4-inch scope under average seeing. Drop to 30 degrees, however, and dispersion widens past 1.7 arcseconds, already nearly triple the 0.58-arcsecond Dawes resolution limit of an 8-inch telescope!",
+        "Below 20 degrees altitude—common when Mercury, twilight Venus, or southern-declination Saturn hug the horizon—color separation balloons beyond 2.8 to 4.0 arcseconds. At that point, Jupiter's dark belts overlap shifted green and blue bands into muddy gray mush, a challenge familiar to anyone following our [observing Venus and Mercury phases near twilight](/planetary-viewing/observing-venus-and-mercury-phases-near-twilight/) timing tips."
+      ]
+    },
+    {
+      "id": "meridian-transit-timing-strategy",
+      "heading": "Free Sharpness Fix: Planning Sessions Around Meridian Transit",
+      "paragraphs": [
+        "Before buying a single accessory, exploit celestial geometry. Every planet climbs to its maximum daily altitude—and passes through its thinnest slice of airmass—at the exact moment of meridian transit, when it crosses the imaginary north-south line directly overhead. Observing Saturn two hours after sunset at 19 degrees altitude yields watery, fringed views; waiting until 11:30 PM when Saturn transits at 38 degrees cuts atmospheric dispersion nearly in half for free.",
+        "Check an astronomy planner or phone planetarium app for the exact transit window before wheeling out your telescope, especially during summer apparitions of Scorpius and Sagittarius planets from northern latitudes. Combining meridian timing with at least 45 minutes of mirror thermal equilibration instantly tightens Jupiter's festoons and Saturn's ring shadow."
+      ]
+    },
+    {
+      "id": "when-to-use-an-adc",
+      "heading": "When You Actually Need an Atmospheric Dispersion Corrector (ADC)",
+      "paragraphs": [
+        "Sometimes waiting for meridian still leaves a planet stuck low—for instance, when Mars or Jupiter orbits southern constellations at 22 to 32 degrees peak altitude from 40°N latitude, or when twilight Venus and Mercury appear exclusively near the horizon. In those multi-year low-planet cycles, an Atmospheric Dispersion Corrector (ADC) works near-magic. Inside a compact 1.25-inch barrel, two counter-rotating glass wedge prisms (Risley prisms) twist apart via small thumb levers to introduce equal, opposite dispersion that snaps red, green, and blue light back onto a single crisp focal plane.",
+        "While software 'RGB Align' in AutoStakkert or RegiStax shifts color channels laterally after capture, it cannot undo the internal blur smeared across broad Bayer color filters during capture. Dropping an ADC ahead of a sensitive planetary sensor—such as the chips evaluated in our [ZWO ASI585MC review](/planetary-viewing/zwo-asi585mc-astronomy-camera-review/) or [Svbony SV305 Pro and SV705C review](/planetary-viewing/svbony-sv305-pro-and-sv705c-camera-review/)—sharpens both live lucky imaging and visual 200x views dramatically."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "ZWO 1.25-Inch ADC",
+      "brand": "ZWO",
+      "badge": "Benchmark Risley Prism ADC",
+      "reason": "Counter-rotates twin H-K9L wedge prisms with an integrated bubble level to align horizon-parallel dispersion for both visual eyepieces and planetary CMOS cameras.",
+      "specs": [
+        "Twin Counter-Rotating Risley Prisms (2° Deviation)",
+        "Built-In Bubble Spirit Level for Horizon Alignment",
+        "1.25-Inch Nosepiece & T2 Threaded Camera Output"
+      ],
+      "queryUS": "ZWO 1.25 inch ADC atmospheric dispersion corrector",
+      "queryES": "ZWO ADC corrector dispersion atmosferica 1.25"
+    },
+    {
+      "name": "ZWO ASI662MC",
+      "brand": "ZWO",
+      "badge": "High-Speed Planetary CMOS",
+      "reason": "Small 2.9-micron pixels and ultra-low read noise resolve tiny sub-arcsecond planetary contrast once an ADC removes vertical RGB smearing below 35° altitude.",
+      "specs": [
+        "Sony IMX662 Starvis 2 Color CMOS (2.9um Pixels)",
+        "107.6 FPS Full-Resolution High-Speed USB 3.0",
+        "Zero Amp Glow & High Near-IR Sensitivity"
+      ],
+      "queryUS": "ZWO ASI662MC planetary camera",
+      "queryES": "ZWO ASI662MC camara planetaria"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does Jupiter look blue on top and red on the bottom in my reflector?",
+      "answer": "Your mirrors are not creating false color; Earth's atmosphere is bending shorter blue light higher than longer red light while Jupiter sits low above the horizon. As Jupiter climbs higher toward meridian transit, the red and blue edges shrink and disappear."
+    },
+    {
+      "question": "Above what altitude do I stop needing an ADC?",
+      "answer": "For casual visual viewing in 4-inch to 6-inch scopes, dispersion becomes mild above 35° to 40° altitude. High-resolution planetary imagers with 8-inch to 14-inch telescopes often keep an ADC tuned all the way up to 50°–55° to squeeze out maximum sharpness."
+    },
+    {
+      "question": "Can software RGB Align replace an Atmospheric Dispersion Corrector?",
+      "answer": "Partially, but not completely. RGB Align shifts red, green, and blue color layers back together after stacking, yet each individual color filter on a one-shot color camera is wide enough (80–100nm) to suffer internal micro-blurring that only an optical ADC prevents before light hits the sensor."
+    },
+    {
+      "question": "Does an ADC work with a Newtonian reflector or refractor visually?",
+      "answer": "Yes. Insert the ADC just after a 2x Barlow lens (so it sits in a slower f/10–f/20 light beam) and ahead of your eyepiece, orient the spirit level parallel to the horizon, and spread the two lever arms apart symmetrically until red and blue planetary rims vanish."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "zwo-asi585mc-astronomy-camera-review",
+    "observing-venus-and-mercury-phases-near-twilight",
+    "svbony-sv305-pro-and-sv705c-camera-review",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "ZWO 1.25-Inch ADC",
+    "Svbony SV199 ADC",
+    "ZWO ASI662MC"
+  ],
+  "amazonProductFocus": "ZWO 1.25-Inch ADC, Svbony SV199 ADC, and ZWO ASI662MC"
+}

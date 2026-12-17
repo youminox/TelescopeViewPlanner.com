@@ -1,0 +1,179 @@
+{
+  "id": 36,
+  "type": "informational",
+  "cluster": "filters-accessories",
+  "slug": "how-to-collimate-a-newtonian-dobsonian-telescope",
+  "primaryKeyword": "how to collimate a dobsonian telescope",
+  "secondaryKeywords": [
+    "newtonian collimation step by step",
+    "secondary mirror alignment cheshire",
+    "primary mirror center spot",
+    "barlowed laser collimation"
+  ],
+  "title": "How to Collimate a Newtonian / Dobsonian Step by Step",
+  "metaDescription": "Align secondary and primary mirrors in 5 minutes using a Cheshire eyepiece or Barlowed laser so your f/5–f/6 Dobsonian delivers crisp planetary detail.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "best-light-pollution-and-dual-band-filters",
+    "how-to-align-a-finderscope-or-red-dot-sight",
+    "how-to-collimate-a-schmidt-cassegrain-sct-star-test",
+    "observing-jupiters-cloud-belts-and-great-red-spot"
+  ],
+  "amazonBrandsModels": [
+    "Svbony SV197 Cheshire Collimator",
+    "Hotech SCA 1.25-Inch Laser Collimator",
+    "Sky-Watcher Classic 200P"
+  ],
+  "wordCount": 1259,
+  "readTimeMinutes": 6,
+  "directAnswer": "To collimate a Dobsonian telescope, first center and round the elliptical secondary mirror beneath the focuser using a Cheshire sight tube, then tilt the secondary until the primary mirror's center donut sits under the Cheshire crosshairs. Finish by adjusting the three rear primary collimation knobs until the Cheshire peephole reflection or Barlowed laser ring centers cleanly around the primary spot.",
+  "keyTakeaways": [
+    "Fast f/5 and f/4.7 Newtonians have tight coma-free sweet spots under 3mm wide, making pre-session collimation essential for planetary contrast.",
+    "A Cheshire sight tube aligns secondary rotation and concentricity cleanly, whereas a bare laser beam cannot check secondary placement beneath the focuser.",
+    "Barlowed laser collimation eliminates focuser slop and laser tilt errors by projecting the primary center donut shadow onto a target screen.",
+    "Always loosen the primary mirror's white locking screws slightly before turning collimation knobs, then snug them lightly without forcing the cell."
+  ],
+  "comparisonTable": {
+    "caption": "Newtonian Collimation Tolerance and Method Comparison by Focal Ratio",
+    "headers": [
+      "Focal Ratio",
+      "Example Scope",
+      "Diffraction-Limited Sweet Spot",
+      "Primary Tilt Tolerance",
+      "Recommended Tooling"
+    ],
+    "rows": [
+      [
+        "f/8",
+        "114mm f/8 Reflector",
+        "11.2 mm diameter",
+        "±3.5 mm at focuser",
+        "Collimation cap or Cheshire"
+      ],
+      [
+        "f/6",
+        "Sky-Watcher Classic 200P (200/1200)",
+        "4.7 mm diameter",
+        "±1.5 mm at focuser",
+        "Svbony SV197 Cheshire sight tube"
+      ],
+      [
+        "f/5",
+        "10-inch f/5 Truss Dobsonian",
+        "2.7 mm diameter",
+        "±0.85 mm at focuser",
+        "Cheshire + Barlowed laser"
+      ],
+      [
+        "f/4.5",
+        "12-inch f/4.5 Fast Dobsonian",
+        "2.0 mm diameter",
+        "±0.6 mm at focuser",
+        "Precision Cheshire + Barlowed laser"
+      ],
+      [
+        "f/4",
+        "8-inch f/4 Imaging Astrograph",
+        "1.4 mm diameter",
+        "±0.4 mm at focuser",
+        "Autocollimator + Barlowed laser"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-focal-ratio-dictates-collimation-precision",
+      "heading": "Why f/5 and f/6 Dobsonians Demand Tight Optical Alignment",
+      "paragraphs": [
+        "Every parabolic Newtonian mirror focuses starlight cleanly only along its central optical axis, where the diffraction-limited Airy disk forms without off-axis coma. The diameter of that sweet spot shrinks rapidly with the cube of the focal ratio (`sweet spot ≈ 0.022 × f^3 mm`). On a 200mm f/6 Dobsonian like the Sky-Watcher Classic 200P, the coma-free zone spans roughly 4.7mm, whereas an f/5 mirror narrows that margin to just 2.7mm.",
+        "If the primary optical axis misses the eyepiece center by even 2mm in a fast Dobsonian, high-power views at 150x to 220x blur before atmospheric turbulence even enters the equation. Tight collimation keeps fine features sharp when [observing Jupiter's cloud belts and Great Red Spot](/planetary-viewing/observing-jupiters-cloud-belts-and-great-red-spot/) at a 1.0mm exit pupil (`exit pupil = aperture / magnification`)."
+      ]
+    },
+    {
+      "id": "step-1-secondary-mirror-centering-and-rotation",
+      "heading": "Step 1: Centering the Secondary Mirror Under the Focuser",
+      "paragraphs": [
+        "Begin in daylight or a brightly lit room with the tube aimed horizontally at a blank wall, inserting a combination Cheshire sight tube such as the Svbony SV197 into the 1.25-inch focuser adapter. Slide a sheet of white paper behind the secondary spider inside the optical tube so the elliptical diagonal mirror stands out in sharp silhouette against the bright backdrop.",
+        "Look through the Cheshire peephole and focus only on the outer edge of the secondary mirror relative to the bottom rim of the sight tube. Adjust the central spider hub bolt to shift the diagonal toward or away from the primary, and gently rotate the diagonal holder until the mirror outline looks perfectly circular rather than oval:"
+      ],
+      "bullets": [
+        "Check that the secondary perimeter sits concentric inside the sight tube inner circle.",
+        "Keep a light finger on the secondary hub so the central bolt never unthreads completely onto the primary mirror.",
+        "Once centered and round, snug the three surrounding Allen tilt screws just enough to prevent rotation."
+      ]
+    },
+    {
+      "id": "step-2-aiming-the-secondary-at-the-primary-donut",
+      "heading": "Step 2: Tilting the Secondary Toward the Primary Center Spot",
+      "paragraphs": [
+        "Remove the white paper sheet and peer back through the Cheshire peephole to inspect the full reflection of the primary mirror inside the diagonal. You should see all three primary mirror retaining clips evenly spaced around the perimeter, along with the adhesive paper ring or etched center donut glued to the exact middle of the primary.",
+        "Adjust the three small Allen screws on the secondary hub—tightening one slightly while loosening the opposing pair—until the Cheshire's dark crosshairs intersect the dead center of the primary's center donut. If you use a self-centering laser collimator like the Hotech SCA 1.25-Inch Laser Collimator instead, adjust those same three secondary screws until the red laser dot lands squarely inside the primary donut ring."
+      ]
+    },
+    {
+      "id": "step-3-primary-mirror-tilt-and-barlowed-lasers",
+      "heading": "Step 3: Aligning the Primary Mirror by Cheshire or Barlowed Laser",
+      "paragraphs": [
+        "With the secondary locked in place, move to the rear cell of your Dobsonian and loosen the three white locking screws by one full turn. Looking through the Cheshire side-port window illuminated by a flashlight or daylight, locate the bright metal ring reflection surrounding the dark peephole dot. Turn the three spring-loaded collimation knobs in small increments until the dark Cheshire peephole dot rests cleanly inside the primary mirror's center donut.",
+        "For fast f/5 scopes in the dark, the Barlowed laser method eliminates focuser drawtube slop and single-beam return errors. Insert your laser collimator into a 2x Barlow lens with a paper donut target taped over the Barlow's bottom aperture, and adjust the rear primary knobs until the magnified shadow of the primary center ring centers around the laser exit hole. Afterward, verify finder alignment with our [three-minute finderscope guide](/filters-accessories/how-to-align-a-finderscope-or-red-dot-sight/)."
+      ]
+    },
+    {
+      "id": "common-collimation-mistakes-and-star-verification",
+      "heading": "Locking Screws, Offset Geometry, and Final Star Verification",
+      "paragraphs": [
+        "Two mechanical quirks trip up first-time Dobsonian owners during primary adjustment. First, cranking down the rear locking screws too hard warps the mirror cell and knocks alignment off by several millimeters; snug them only until you feel gentle resistance. Second, fast f/4.5 to f/5 secondaries naturally incorporate a tiny physical offset away from the focuser, so the dark silhouette of the secondary reflection will appear slightly off-center even when optical alignment is spot-on.",
+        "Whenever atmospheric seeing settles, confirm your bench collimation under a real star at 200x (`magnification = scope FL / eyepiece FL`). Center Polaris, rack the focuser slightly inside and outside focus, and check that the dark secondary shadow sits symmetrically inside the concentric Fresnel rings—the same optical principle used when [collimating an SCT telescope with a star test](/filters-accessories/how-to-collimate-a-schmidt-cassegrain-sct-star-test/)."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Svbony SV197 Cheshire Collimator",
+      "brand": "Svbony",
+      "badge": "Best Optical Sight Tube",
+      "reason": "Combines a crosshaired sight tube and angled 45-degree Cheshire reflector in machined aluminum, letting you align both secondary placement and primary tilt without batteries.",
+      "specs": [
+        "1.25-inch anodized aluminum barrel",
+        "Fine wire crosshairs for secondary tilt",
+        "45-degree illuminated Cheshire mirror ring"
+      ],
+      "queryUS": "Svbony SV197 Cheshire Collimating Eyepiece",
+      "queryES": "Svbony SV197 Colimador Cheshire"
+    },
+    {
+      "name": "Hotech SCA 1.25-Inch Laser Collimator",
+      "brand": "Hotech",
+      "badge": "Zero-Slop Laser",
+      "reason": "Expanding rubber compression rings self-center the collimator inside loose 1.25-inch focusers, making solo nighttime primary tweaks and Barlowed laser checks repeatable.",
+      "specs": [
+        "Self-centering SCA rubber compression adapter",
+        "635nm Class II dot laser diode",
+        "45-degree angled crosshair target window"
+      ],
+      "queryUS": "Hotech SCA 1.25 inch Laser Collimator",
+      "queryES": "Hotech Colimador Laser 1.25"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How often do I need to collimate my Dobsonian telescope?",
+      "answer": "Check collimation before every observing session, especially after transporting a solid-tube Dobsonian in a car or reassembling a truss-tube scope. Most solid-tube f/6 models like the Sky-Watcher Classic 200P hold their secondary alignment for weeks at a time and only require a 30-second tweak to the rear primary knobs once the mirror reaches ambient temperature."
+    },
+    {
+      "question": "Why does my laser collimator say the scope is aligned while the Cheshire disagrees?",
+      "answer": "Cheap laser collimators often suffer from an uncalibrated internal diode or rattle inside a slightly oversized 1.25-inch focuser drawtube, deflecting the beam several millimeters across a 1200mm optical path. Rotating the laser inside the focuser reveals diode wobble immediately. Trust an optical Cheshire sight tube or a Barlowed laser projection over an unverified raw laser return beam."
+    },
+    {
+      "question": "Is it safe to collimate a Newtonian primary mirror in the dark?",
+      "answer": "Yes, provided you never adjust the secondary screws directly over a vertical tube without holding the mirror hub, and you use a dim red flashlight rather than blinding white light. Using a Barlowed laser makes nighttime primary alignment effortless because you stand at the rear mirror cell and watch the primary center donut shadow shift directly on the target screen."
+    }
+  ],
+  "amazonProductFocus": "Svbony SV197 Cheshire Collimator, Hotech SCA 1.25-Inch Laser Collimator, and Sky-Watcher Classic 200P"
+}

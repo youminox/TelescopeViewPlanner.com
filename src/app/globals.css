@@ -1,0 +1,327 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* ==========================================================================
+   TelescopeViewPlanner.com Design System
+   Fused from MotionSites "Form Study" (Chromasphere HUD) + prunex1.com retention UX
+   ========================================================================== */
+:root {
+  --bg-canvas: #18181a;
+  --bg-panel: #1f1f22;
+  --bg-elevated: #26262a;
+  --bg-deep: #111113;
+  --ink-primary: #f5f5f7;
+  --ink-secondary: #b6b6be;
+  --ink-muted: #84848e;
+  --olive-fill: #5a5942;
+  --olive-hover: #6e6c4d;
+  --olive-reticle: #969369;
+  --olive-glow: rgba(150, 147, 105, 0.35);
+  --chroma-cyan: #57d6ff;
+  --chroma-amber: #f2a950;
+  --chroma-magenta: #d65cff;
+  --grid-line: rgba(255, 255, 255, 0.085);
+  --grid-strong: rgba(255, 255, 255, 0.16);
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@theme inline {
+  --color-canvas: #18181a;
+  --color-panel: #1f1f22;
+  --color-elevated: #26262a;
+  --color-olive: #5a5942;
+  --color-olivelight: #969369;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    line-height: 1.06;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--olive-reticle);
+    outline-offset: 3px;
+  }
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* Architectural / Orbital HUD Background Grid (Form Study aesthetic) */
+.hud-grid-bg {
+  background-color: var(--bg-canvas);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+.hud-noise {
+  position: relative;
+}
+.hud-noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.8) 0.5px, transparent 0.5px);
+  background-size: 6px 6px;
+}
+
+/* Signature Form Study Olive-Ochre Reticle CTA Button with 4 L-shaped Corner Brackets */
+.btn-reticle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.78rem 1.4rem;
+  background-color: var(--olive-fill);
+  color: #f6f5eb;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: 0;
+  border: 1px solid rgba(150, 147, 105, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-reticle::before,
+.btn-reticle::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  pointer-events: none;
+  transition: transform 0.22s ease, opacity 0.22s ease;
+}
+.btn-reticle::before {
+  background:
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) top left / 9px 1.5px no-repeat,
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) top left / 1.5px 9px no-repeat,
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) top right / 9px 1.5px no-repeat,
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) top right / 1.5px 9px no-repeat;
+}
+.btn-reticle::after {
+  background:
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) bottom left / 9px 1.5px no-repeat,
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) bottom left / 1.5px 9px no-repeat,
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) bottom right / 9px 1.5px no-repeat,
+    linear-gradient(var(--olive-reticle), var(--olive-reticle)) bottom right / 1.5px 9px no-repeat;
+}
+.btn-reticle:hover {
+  background-color: var(--olive-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -12px var(--olive-glow);
+}
+.btn-reticle:hover::before,
+.btn-reticle:hover::after {
+  transform: scale(1.03);
+}
+
+/* Secondary Ghost Reticle Button */
+.btn-reticle-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.72rem 1.25rem;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--ink-primary);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 1px solid var(--grid-strong);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  text-decoration: none;
+}
+.btn-reticle-ghost:hover {
+  border-color: var(--olive-reticle);
+  background: rgba(150, 147, 105, 0.12);
+  transform: translateY(-1px);
+}
+
+/* Form Study 8-Node White Selection Bounding Frame (Active Thumbnail) */
+.reticle-active-frame {
+  position: relative;
+  outline: 1px solid #ffffff;
+  outline-offset: 2px;
+}
+.reticle-active-frame::before,
+.reticle-active-frame::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  pointer-events: none;
+}
+.reticle-active-frame::before {
+  background:
+    linear-gradient(#fff, #fff) top left / 4px 4px no-repeat,
+    linear-gradient(#fff, #fff) top center / 4px 4px no-repeat,
+    linear-gradient(#fff, #fff) top right / 4px 4px no-repeat,
+    linear-gradient(#fff, #fff) center left / 4px 4px no-repeat;
+}
+.reticle-active-frame::after {
+  background:
+    linear-gradient(#fff, #fff) bottom left / 4px 4px no-repeat,
+    linear-gradient(#fff, #fff) bottom center / 4px 4px no-repeat,
+    linear-gradient(#fff, #fff) bottom right / 4px 4px no-repeat,
+    linear-gradient(#fff, #fff) center right / 4px 4px no-repeat;
+}
+
+/* Prismatic Chromatic Dispersion Ring Accent (GPU-only transform/opacity) */
+@keyframes orbit-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes orbit-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+.animate-orbit-slow {
+  animation: orbit-slow 46s linear infinite;
+  will-change: transform;
+}
+.animate-orbit-reverse {
+  animation: orbit-reverse 62s linear infinite;
+  will-change: transform;
+}
+
+/* Dual Telemetry Marquee (prunex1.com retention cadence, GPU transform) */
+@keyframes marquee-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+@keyframes marquee-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+.marquee-track-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 38s linear infinite;
+  will-change: transform;
+}
+.marquee-track-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 44s linear infinite;
+  will-change: transform;
+}
+.marquee-wrap:hover .marquee-track-left,
+.marquee-wrap:hover .marquee-track-right {
+  animation-play-state: paused;
+}
+
+/* Scroll reveal utility (ClientEffects toggles .is-visible) */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Optical Panel Card */
+.hud-card {
+  background: linear-gradient(180deg, rgba(35, 35, 39, 0.92) 0%, rgba(26, 26, 29, 0.96) 100%);
+  border: 1px solid var(--grid-line);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+.hud-card:hover {
+  border-color: rgba(150, 147, 105, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 20px 44px -26px rgba(0, 0, 0, 0.85);
+}
+
+/* Custom Range Input for Optical Sliders */
+input[type="range"].hud-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.14);
+  outline: none;
+}
+input[type="range"].hud-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: var(--olive-reticle);
+  border: 2px solid #f5f5f7;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-slow,
+  .animate-orbit-reverse,
+  .marquee-track-left,
+  .marquee-track-right {
+    animation: none !important;
+  }
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

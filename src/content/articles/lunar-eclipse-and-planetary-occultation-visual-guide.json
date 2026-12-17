@@ -1,0 +1,186 @@
+{
+  "id": 218,
+  "type": "informational",
+  "cluster": "planetary-viewing",
+  "slug": "lunar-eclipse-and-planetary-occultation-visual-guide",
+  "primaryKeyword": "how to watch a lunar eclipse with a telescope",
+  "secondaryKeywords": [
+    "blood moon telescope magnification",
+    "lunar occultation saturn mars",
+    "penumbral vs umbral shadow",
+    "best wide eyepiece full moon"
+  ],
+  "title": "Lunar Eclipse & Planetary Occultation Setup Guide (Tested)",
+  "metaDescription": "Frame the entire coppery red eclipsed Moon in a 0.6°–1.0° true field of view and time dramatic razor-edge lunar occultations of Saturn, Mars, and bright.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 1416,
+  "readTimeMinutes": 7,
+  "directAnswer": "To watch a lunar eclipse with a telescope, choose a low-power eyepiece delivering a 0.6° to 1.0° true field of view—such as a 32mm Plössl on an 8-inch Dobsonian or SCT—to frame the entire disk and surrounding stars. Step up to 100x–150x to track Earth's curved umbra across craters, and reserve 120x–200x for razor-edge planetary occultation contacts.",
+  "keyTakeaways": [
+    "Calculate True Field of View (AFOV / magnification) to confirm a 0.7°–1.3° window that fits the 0.52° Moon plus dark sky context.",
+    "Penumbral dimming looks subtle at first contact; wait until 70% penumbral immersion or U1 umbral contact for unmistakable contrast shifts.",
+    "Drop magnification back to 35x–60x during totality (U2–U3) so a 2mm–4mm exit pupil captures faint coppery-red hues and nearby stars.",
+    "The Moon moves roughly 0.5 arcseconds per second eastward, taking 15 to 90 seconds to hide Saturn's rings or Mars's disk."
+  ],
+  "comparisonTable": {
+    "caption": "Recommended Magnification & True Field of View Across Lunar Eclipse & Occultation Phases",
+    "headers": [
+      "Event Phase",
+      "Target Magnification",
+      "8-Inch f/6 Dob (1200mm)",
+      "8-Inch f/10 SCT (2032mm)",
+      "Primary Visual Goal"
+    ],
+    "rows": [
+      [
+        "Penumbral Immersion",
+        "35x–65x (Wide)",
+        "32mm Plössl (38x, 1.39°)",
+        "32mm Plössl (64x, 0.82°)",
+        "Spot subtle limb shading before U1"
+      ],
+      [
+        "Partial Umbral Edge (U1–U2)",
+        "80x–150x (Medium)",
+        "12mm 60° (100x, 0.60°)",
+        "18mm 60° (113x, 0.53°)",
+        "Time shadow crossing Aristarchus & Tycho"
+      ],
+      [
+        "Total Eclipse / Blood Moon",
+        "35x–75x (Low Power)",
+        "25mm–32mm (38x–48x)",
+        "32mm–40mm (51x–64x)",
+        "Preserve 2.5–4.0mm exit pupil for dim copper glow"
+      ],
+      [
+        "Star Occultation (Dark Limb)",
+        "100x–160x",
+        "9mm 68° (133x, 0.51°)",
+        "15mm 68° (135x, 0.50°)",
+        "Resolve earthshine edge & instantaneous snap"
+      ],
+      [
+        "Planetary Occultation (Saturn/Mars)",
+        "140x–200x",
+        "7mm 60° (171x, 0.35°)",
+        "12mm 60° (169x, 0.35°)",
+        "Watch ring ansae & planetary disk slice cleanly"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "framing-the-full-moon-field-of-view",
+      "heading": "Eyepiece Math for Full-Disk Eclipse Framing (0.6° to 1.0° TFOV)",
+      "paragraphs": [
+        "Because the full Moon spans 0.49° at apogee to 0.56° at perigee, cramming high magnification onto the disk immediately crops the eclipse's dramatic context. Start with your telescope's focal length and verify True Field of View using `TFOV = Eyepiece AFOV / Magnification`, where `Magnification = Scope FL / Eyepiece FL`. Aim for at least a 0.6° to 1.0° window so the lunar limb sits comfortably inside dark space.",
+        "On a classic 1200mm f/6 Dobsonian, a 32mm 52° Plössl yields 37.5x and a generous 1.39° field—fitting the Moon twice across. On a longer 2032mm f/10 Schmidt-Cassegrain, that identical 32mm Plössl jumps to 63.5x and narrows to 0.82° TFOV (0.76° actual via its 27mm field stop), framing the full disk without clipping either pole. Before eclipse night, check mirror alignment using tools from our [best laser and Cheshire collimation guide](/filters-accessories/best-laser-and-cheshire-collimation-tools/) so crater edges stay tack sharp."
+      ],
+      "bullets": [
+        "Verify field-stop limits: a 1.25-inch barrel caps around a 27mm field stop, making 32mm 52° or 24mm 68° the widest true-field choices.",
+        "Remove neutral-density Moon filters once 50% of the disk enters Earth's umbra so dim red light isn't choked further."
+      ]
+    },
+    {
+      "id": "penumbral-vs-umbral-shadow-mechanics",
+      "heading": "Penumbral vs. Umbral Shadows: What Changes in the Eyepiece",
+      "paragraphs": [
+        "Many first-time eclipse observers rush to the eyepiece at P1 (first penumbral contact) expecting a crisp dark bite, only to see an ordinary bright Moon. Inside Earth's outer penumbra, an imaginary lunar observer still sees most of the Sun's photosphere unobscured. Shading remains virtually invisible until the Moon penetrates roughly 60% to 70% into the penumbra, where a faint warm tea-stain gradient appears along the leading eastern limb.",
+        "Everything transforms at U1 (first umbral contact). Here, Earth completely blocks direct sunlight, carving a sharp, curved dark arc across bright highlands and ray craters like Grimaldi, Aristarchus, and Copernicus. At 90x to 140x, you can literally watch the soft, fuzzy transition zone of the umbral edge sweep across crater walls minute by minute—a striking reminder that Earth's atmosphere bends light inward rather than casting a razor-hard vacuum shadow."
+      ]
+    },
+    {
+      "id": "totality-exit-pupil-and-danjon-color",
+      "heading": "Switching Gears for Totality: Exit Pupil and Blood Moon Color",
+      "paragraphs": [
+        "Once U2 begins totality, lunar brightness plunges roughly 10,000-fold (dropping from magnitude -12.7 to between -2 and +1 depending on volcanic dust and stratospheric aerosols on the Danjon L0–L4 scale). Leaving a 7mm high-power eyepiece in the focuser shrinks exit pupil (`aperture_mm / magnification`) below 1mm, turning a glowing copper sphere into a muddy, indistinct silhouette.",
+        "Swap straight back to your 25mm or 32mm low-power ocular to restore a 3mm to 5mm exit pupil. Suddenly, subtle salmon, amber, and deep brick-red bands bloom across the maria while the limb turns pale turquoise from ozone absorption. Even better, stars down to 9th or 10th magnitude pop back into view right beside the eclipsed disk—letting you hunt occultations that full-Moon glare normally erases. For capturing those dim coppery frames without washing out stars, review sensor sensitivity in our [ZWO ASI585MC review](/planetary-viewing/zwo-asi585mc-astronomy-camera-review/)."
+      ]
+    },
+    {
+      "id": "tracking-planetary-and-star-occultations",
+      "heading": "Timing Lunar Occultations of Saturn, Mars, and Bright Stars",
+      "paragraphs": [
+        "Outside eclipses, lunar occultations offer the sharpest real-time celestial mechanics you can watch through an eyepiece. Moving eastward at roughly its own 0.5° width per hour—about 0.5 arcseconds every second—the Moon sweeps cleanly across planets and bright ecliptic stars like Antares, Aldebaran, Spica, and the Pleiades. Because stellar angular diameters measure milliarcseconds, a star vanishes instantaneously in a single blink at the dark limb.",
+        "Planetary occultations unfold in breathtaking slow motion instead. Saturn's 40-arcsecond ring span takes roughly 75 to 90 seconds to disappear behind the lunar edge, allowing you to watch the western ansa, Cassini division, globe, and Titan extinguish step by step at 140x to 200x. Pre-focus on a crisp terminator crater rather than the atmospheric glare of a bright limb, and if you plan to stack high-frame-rate video of an ingress, check our [lucky imaging planetary stacking guide](/planetary-viewing/lucky-imaging-planetary-video-stacking-guide/)."
+      ],
+      "bullets": [
+        "Dark-limb immersions (waxing Moon) are easiest to track because the target shines brightly against faint earthshine until disappearance.",
+        "Bright-limb emersions (waning Moon) require knowing the exact exit clock angle beforehand so you stare at the right spot."
+      ]
+    },
+    {
+      "id": "binoculars-smartphones-and-thermal-prep",
+      "heading": "Field Rig Prep: Binoculars, Smartphone Clips, and Dew Control",
+      "paragraphs": [
+        "Never rely on a single high-magnification tube during an eclipse or grazing occultation. Pair your main scope with 10x50 wide-angle binoculars to keep the entire star field, twilight horizon color, and nearby bright planets like Venus and Mercury in view while someone else inspects crater crossings at 120x.",
+        "Two overlooked practical details rescue most sessions: thermal stabilization and dew prevention. During totality, lunar surface cooling cannot fog your optics, but standing outdoors for three hours certainly will—wrap a dew shield around refractor or SCT corrector plates before sunset. If you want quick keepsake phone shots without fumbling by hand in the dark, lock a rigid three-axis smartphone mount onto your low-power 32mm eyepiece beforehand and dial manual exposure down to prevent blown highlights."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Celestron Omni 32mm Plössl",
+      "brand": "Celestron",
+      "badge": "Ideal Full-Disk Frame",
+      "reason": "Reaches the 27mm field-stop ceiling of a 1.25-inch focuser to frame the entire eclipsed Moon with crisp dark-sky margin on 1200mm–2032mm scopes.",
+      "specs": [
+        "32mm Focal Length, 52° Apparent Field of View",
+        "22mm Long Eye Relief with Fold-Down Rubber Eyecup",
+        "4-Element Fully Multi-Coated Plössl with Blackened Edges"
+      ],
+      "queryUS": "Celestron Omni 32mm Plossl 1.25 inch eyepiece",
+      "queryES": "Celestron Omni 32mm Plossl ocular 1.25"
+    },
+    {
+      "name": "Nikon Action Extreme 10x50 WP",
+      "brand": "Nikon",
+      "badge": "Best Eclipse Companion",
+      "reason": "Delivers a bright 5mm exit pupil and 6.5° field to appreciate totality's coppery tone alongside surrounding constellations and bright occultation stars.",
+      "specs": [
+        "10x Magnification, 50mm BaK-4 Porro Prism Objectives",
+        "6.5° True Field of View (341 ft at 1,000 yds)",
+        "17.2mm Eye Relief, Waterproof & Nitrogen-Purged"
+      ],
+      "queryUS": "Nikon Action Extreme 10x50 WP binoculars",
+      "queryES": "Nikon Action Extreme 10x50 WP prismáticos"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What magnification is best for watching a total lunar eclipse?",
+      "answer": "Start around 35x to 65x with a 25mm to 32mm wide eyepiece so the entire Moon fits cleanly inside a 0.7° to 1.3° field of view. Bump up to 100x–140x during partial phases to watch Earth's curved umbra cross major craters, then drop back to low power during totality for maximum brightness and copper color saturation."
+    },
+    {
+      "question": "Do I need a Moon filter to watch a lunar eclipse through a telescope?",
+      "answer": "Only before first umbral contact or during early partial phases if glare bothers your eye at low power in an 8-inch or larger scope. Once the Moon enters deep partial phase and totality, its brightness drops up to 10,000x—remove any Moon filter immediately so the dim red umbral glow isn't darkened out of sight."
+    },
+    {
+      "question": "How fast does a planetary lunar occultation happen in a telescope?",
+      "answer": "Because the Moon advances roughly 0.5 arcseconds per second eastward, a star vanishes instantly in one blink, whereas planets glide behind the limb in slow motion. Mars takes 10 to 35 seconds depending on its apparent size, and Saturn's full ring system takes roughly 75 to 90 seconds from first ring contact to full disappearance."
+    },
+    {
+      "question": "Can I see stars disappear during a total lunar eclipse?",
+      "answer": "Yes, totality is the finest opportunity to watch faint 8th-to-10th magnitude stars occulted by the Moon. Because direct sunlight is blocked, lunar glare vanishes and background star fields remain crisp right up to the eclipsed limb—making both dark-side immersions and emersions dramatic even in 70mm–150mm telescopes."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "lucky-imaging-planetary-video-stacking-guide",
+    "zwo-asi585mc-astronomy-camera-review",
+    "observing-venus-and-mercury-phases-near-twilight",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Celestron Omni 32mm Plössl",
+    "Celestron NexYZ 3-Axis Adapter",
+    "Nikon Action Extreme 10x50 WP"
+  ],
+  "amazonProductFocus": "Celestron Omni 32mm Plössl, Celestron NexYZ 3-Axis Adapter, and Nikon Action Extreme 10x50 WP"
+}

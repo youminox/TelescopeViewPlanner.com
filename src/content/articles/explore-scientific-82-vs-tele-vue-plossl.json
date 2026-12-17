@@ -1,0 +1,264 @@
+{
+  "id": 233,
+  "type": "transactional",
+  "cluster": "eyepieces-optics",
+  "slug": "explore-scientific-82-vs-tele-vue-plossl",
+  "primaryKeyword": "explore scientific 82 vs tele vue plossl",
+  "secondaryKeywords": [
+    "wide field vs high contrast eyepiece",
+    "82 degree vs 50 degree planets",
+    "dobsonian drift time eyepiece",
+    "planetary eyepiece choice"
+  ],
+  "title": "Explore Scientific 82° vs Tele Vue Plössl Compared",
+  "metaDescription": "Massive 82° drift time on a manual Dobsonian vs ultra-clean 4-element planetary contrast on a Tele Vue Plössl—find which glass belongs in your focuser.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "1-25-inch-vs-2-inch-eyepieces-and-focusers-guide",
+    "baader-hyperion-mark-iv-8-24mm-zoom-review",
+    "how-a-barlow-lens-works-magnification-and-eye-relief",
+    "best-astronomy-binoculars-for-stargazing"
+  ],
+  "amazonBrandsModels": [
+    "Explore Scientific 82° 8.8mm & 14mm",
+    "Tele Vue 11mm & 20mm Plössl",
+    "Celestron X-Cel LX 9mm"
+  ],
+  "wordCount": 2470,
+  "readTimeMinutes": 11,
+  "directAnswer": "Choose the Explore Scientific 82° series if you observe with an undriven Dobsonian or alt-az mount and want 64% wider sky framing and significantly longer planet drift times. Choose a Tele Vue Plössl on a motorized GoTo or equatorial mount when maximum on-axis planetary contrast, minimal stray light scatter, and lightweight simplicity matter more than peripheral view width.",
+  "keyTakeaways": [
+    "At matching magnification, an 82° Explore Scientific eyepiece yields 64% wider true field (`TFOV = AFOV / magnification`) than a 50° Tele Vue Plössl.",
+    "On an undriven 1200mm Dobsonian at ~136x, Jupiter drifts across an 8.8mm 82° field in ~144 seconds versus ~88 seconds in an equivalent 50° Plössl.",
+    "Tele Vue Plössls use just 4 glass elements with 4 air-to-glass surfaces, minimizing ghosting and internal glare compared with 7-element ultra-wide designs.",
+    "Short Tele Vue Plössls (8mm–11mm) have tight 5.5–8mm eye relief, whereas Explore Scientific 82° barrels provide ~15.6mm nominal eye relief."
+  ],
+  "comparisonTable": {
+    "caption": "Explore Scientific 82° vs. Tele Vue Plössl & 60° Rival Specifications",
+    "headers": [
+      "Eyepiece Model",
+      "Optical Design & AFOV",
+      "Eye Relief & Barrel",
+      "1200mm Dob Drift Time",
+      "Best Observing Strength"
+    ],
+    "rows": [
+      [
+        "Explore Scientific 82° 8.8mm",
+        "7-element / 4-group, 82° AFOV",
+        "15.6mm nominal, 1.25\"",
+        "136x / 0.60° / ~144 sec",
+        "Manual Dobsonian planets & globulars"
+      ],
+      [
+        "Explore Scientific 82° 14mm",
+        "7-element / 4-group, 82° AFOV",
+        "15.6mm nominal, 1.25\"",
+        "86x / 0.96° / ~230 sec",
+        "Galaxies, nebulae & star clusters"
+      ],
+      [
+        "Tele Vue 11mm Plössl",
+        "4-element / 2-group, 50° AFOV",
+        "8mm tight, 1.25\"",
+        "109x / 0.46° / ~110 sec",
+        "Tracking-mount high-contrast planets"
+      ],
+      [
+        "Tele Vue 20mm Plössl",
+        "4-element / 2-group, 50° AFOV",
+        "14mm comfortable, 1.25\"",
+        "60x / 0.83° / ~200 sec",
+        "Sharp Barlow host & crisp open clusters"
+      ],
+      [
+        "Celestron X-Cel LX 9mm",
+        "6-element ED, 60° AFOV",
+        "16mm twist-up, 1.25\"",
+        "133x / 0.45° / ~108 sec",
+        "Eyeglass-friendly mid-budget planetary"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "drift-time-and-true-field-physics",
+      "heading": "Why 82° Apparent Field Changes Everything on Manual Dobsonians",
+      "paragraphs": [
+        "Every manual telescope fights Earth's sidereal rotation of 15.04 arcseconds per second. Because true field of view scales directly with apparent field (`TFOV = AFOV / magnification`), jumping from a 50° Tele Vue Plössl to an 82° Explore Scientific ocular expands the visible circle of sky by 64% in diameter—and over 2.6 times in total area—at identical magnification. On an unpowered 8-inch f/5.9 Dobsonian (`1200mm` focal length), an 8.8mm 82° delivers 136x (`exit pupil = 1.49mm`) with a generous 0.60° slice of sky, giving Saturn roughly 144 seconds to glide from edge to edge along the celestial equator. By contrast, a 9mm 50° Plössl at 133x frames just 0.38° and cuts total transit time down to roughly 90 seconds.",
+        "That extra minute of uninterrupted viewing changes how you actually see planetary surface detail. Instead of nudging the tube every twenty seconds and waiting for tripod or rocker-box vibrations to settle, you let Jupiter drift across the central sweet spot while waiting for brief sub-second pockets of steady atmospheric seeing. If you want an even deeper look at how barrel diameters cap wide fields at longer focal lengths, check our [1.25-inch vs. 2-inch eyepieces guide](/eyepieces-optics/1-25-inch-vs-2-inch-eyepieces-and-focusers-guide/)."
+      ],
+      "bullets": [
+        "Equatorial drift time formula: `seconds ≈ (AFOV / magnification) × 240 / cos(declination)`.",
+        "82° framing keeps bright reference stars and Galilean moons in view alongside faint planetary nebulae.",
+        "Faster f/4.5 to f/5 reflectors reveal outer-field coma sooner in 82° glass than inside a narrower 50° stop."
+      ]
+    },
+    {
+      "id": "glass-elements-contrast-and-light-scatter",
+      "heading": "4 Elements vs. 7 Elements: Planetary Contrast Under the Microscope",
+      "paragraphs": [
+        "Purist planetary observers still guard their Tele Vue Plössl cases for sound optical reasons. A classic Plössl pairs two cemented symmetrical doublets—four lenses arranged into just four air-to-glass transitions—whereas an 82° Nagler-style wide-field eyepiece requires six to eight lenses across four or five air-spaced groups to flatten astigmatism across a huge 82° cone. Even with modern multi-coatings, every extra air-to-glass boundary reflects a tiny fraction of stray light and introduces subtle internal scatter around ultra-bright targets like Venus, Jupiter, or Mars at opposition.",
+        "When mounted on a clock-driven equatorial mount or computerized GoTo Schmidt-Cassegrain where the target stays locked dead-center, a Tele Vue 11mm or 20mm Plössl presents a remarkably crisp, jet-black sky background with zero off-axis lateral color. For observers pairing a longer 20mm Plössl with an amplifier to preserve eye comfort, our breakdown of [how a Barlow lens affects magnification and eye relief](/eyepieces-optics/how-a-barlow-lens-works-magnification-and-eye-relief/) explains how to hit 150x–220x without squeezing your eyelashes against tiny 8mm eye lenses."
+      ]
+    },
+    {
+      "id": "eye-relief-eyecups-and-field-ergonomics",
+      "heading": "Eye Relief, Eyeglasses, and Nighttime Usability",
+      "paragraphs": [
+        "Plössl ergonomics follow a rigid geometric rule: eye relief equals roughly 70% to 75% of the eyepiece's focal length. That works delightfully on the Tele Vue 20mm Plössl (`14mm` eye relief), feels tight on the Tele Vue 11mm Plössl (`8mm` eye relief), and turns punishing for eyeglass wearers below 10mm. Explore Scientific's 82° 8.8mm and 14mm decouple eye relief from focal length via negative-positive internal groups, offering a listed `15.6mm` eye relief—though its deeply recessed top lens places usable relief closer to 11–13mm when the rubber eyecup is rolled down.",
+        "Weight and balance matter just as much on compact refractors and tabletop scopes. A Tele Vue 11mm Plössl weighs a featherlight 2.2 ounces and never upsets altitude clutches when swapped against a starter 25mm ocular. Explore Scientific's nitrogen- or argon-purged waterproof 82° barrels tip the scales near 9 ounces, demanding firm focuser tension. If you prefer adjustable magnification over swapping fixed barrels in the cold, compare both families against the [Baader Hyperion Mark IV 8–24mm zoom review](/eyepieces-optics/baader-hyperion-mark-iv-8-24mm-zoom-review/)."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Explore Scientific 82° 8.8mm",
+      "brand": "Explore Scientific",
+      "badge": "Best Manual Dobsonian Planetary",
+      "apertureSpec": "1.25-inch barrel (~11.8mm field stop)",
+      "focalSpec": "8.8mm FL, 82° AFOV, 15.6mm eye relief",
+      "opticalType": "7-Element / 4-Group Argon-Purged UWA",
+      "weightOrMount": "9.0 oz (255g), fold-down rubber cup",
+      "priceTier": "$$$",
+      "bestFor": "Manual Dobsonian and alt-az users chasing Jupiter, Saturn, and tight globular clusters",
+      "summary": "The Explore Scientific 82° 8.8mm hits a magical sweet spot for 1000mm–1500mm Dobsonians and medium refractors, delivering 136x in a typical 8-inch f/5.9 scope alongside an expansive 0.60° true sky window. Its seven-element, argon-purged waterproof optical train is cleanly corrected for astigmatism down to fast f/5 light cones, keeping double stars and outer cluster members sharp almost to the edge of the field stop. Compared directly with the Tele Vue 11mm Plössl, the 8.8mm 82° doubles your planetary drift time between manual nudges, offers noticeably easier viewing comfort than an 8mm-relief Plössl, and makes star-hopping to faint planetary nebulae far less frustrating because surrounding asterisms stay framed. On a tracking mount, a clean 4-element Tele Vue Plössl holds a hair less scatter right next to Jupiter's bright limb, and the Explore Scientific's recessed eye lens still requires folding the rubber cup down for glasses, yet for manual scopes its immersive framing wins effortlessly.",
+      "pros": [
+        "Immense 82° apparent field stretches manual Dobsonian drift times past two minutes",
+        "Sharp edge correction across fast f/5 Newtonians and f/6 ED doublets",
+        "Argon-purged waterproof sealing prevents internal fogging and lens fungus"
+      ],
+      "cons": [
+        "Recessed eye lens reduces practical eyeglass clearance below the 15.6mm spec",
+        "9-ounce barrel requires slight focuser lock adjustment on light scopes"
+      ],
+      "queryUS": "Explore Scientific 82 degree 8.8mm eyepiece",
+      "queryES": "Explore Scientific 82 grados 8.8mm ocular"
+    },
+    {
+      "name": "Explore Scientific 82° 14mm",
+      "brand": "Explore Scientific",
+      "badge": "Best All-Round Deep-Sky Workhorse",
+      "apertureSpec": "1.25-inch barrel (~19.8mm field stop)",
+      "focalSpec": "14mm FL, 82° AFOV, 15.6mm eye relief",
+      "opticalType": "7-Element / 4-Group Argon-Purged UWA",
+      "weightOrMount": "9.0 oz (255g), waterproof sealed",
+      "priceTier": "$$$",
+      "bestFor": "Deep-sky observers framing galaxies, reflection nebulae, and open clusters at ~2mm–2.5mm exit pupil",
+      "summary": "In almost every 6-inch to 12-inch reflector or f/7 refractor, the Explore Scientific 82° 14mm becomes the eyepiece that stays in the focuser longest each night. Generating an ideal 2.3mm exit pupil in an f/6 Dobsonian (`86x`, `0.96°` true field) or 145x in an f/10 SCT, it darkens urban sky glow enough to pull out spiral arms in M51 and M81 while retaining bright, crisp pinpoint stars across a nearly one-degree swath of sky. Stacked up against the Tele Vue 20mm Plössl or 11mm Plössl, the 14mm 82° bridges both focal lengths in a single barrel and wraps your peripheral vision in velvet blackness—enhancing perceived contrast on extended diffuse objects like the Orion Nebula or Veil complex. Its slight trade-off is mild field curvature in short f/5 refractors and modest pincushion distortion during rapid terrestrial panning, neither of which distracts during stationary deep-sky observing.",
+      "pros": [
+        "Produces the gold-standard ~2.3mm deep-sky exit pupil in f/6 Dobsonians",
+        "Nearly 1° true field in 1.25-inch format without needing 2-inch adapters",
+        "EMD enhanced multi-layer coatings deliver high light transmission on faint galaxies"
+      ],
+      "cons": [
+        "Noticeable pincushion distortion when sweeping across dense Milky Way fields",
+        "Costs roughly double a single Tele Vue Plössl"
+      ],
+      "queryUS": "Explore Scientific 82 degree 14mm eyepiece",
+      "queryES": "Explore Scientific 82 grados 14mm ocular"
+    },
+    {
+      "name": "Tele Vue 11mm Plössl",
+      "brand": "Tele Vue",
+      "badge": "Best Tracking-Mount Planetary Contrast",
+      "apertureSpec": "1.25-inch barrel (9.1mm field stop)",
+      "focalSpec": "11mm FL, 50° AFOV, 8mm eye relief",
+      "opticalType": "4-Element / 2-Group High-Index Plössl",
+      "weightOrMount": "2.2 oz (62g), fold-down eyeguard",
+      "priceTier": "$$",
+      "bestFor": "Motorized EQ/GoTo owners and planetary purists prioritizing razor-clean contrast over wide views",
+      "summary": "The Tele Vue 11mm Plössl proves why Al Nagler's tweaked four-element design remains the benchmark against which wide-field eyepieces are judged for planetary purity. Using high-index glass, precision blackened lens edges, and Tele Vue's meticulous anti-reflection coatings across only four air-to-glass interfaces, it renders Saturn's Cassini Division, subtle ochre cloud bands on Jupiter, and faint moons tucked beside bright gas giants with almost zero stray scatter. Compared head-to-head with the Explore Scientific 82° 8.8mm on an equatorial-tracked refractor, the Tele Vue shows a slightly crisper, darker boundary right at the planet's limb and weighs a mere 2.2 ounces—making it effortless in binoviewers or small 80mm travel tubes. The catch is unmistakable: its 50° apparent field feels tight after looking through 82° glass, and its 8mm eye relief demands removing eyeglasses and getting cozy with the top lens.",
+      "pros": [
+        "Ultra-low scatter and pinpoint on-axis planetary contrast from 4-element simplicity",
+        "Featherlight 2.2 oz build excels on lightweight scopes and dual-eye binoviewers",
+        "Parfocal with Tele Vue's broader 1.25-inch lineup and affordable vs ultra-wides"
+      ],
+      "cons": [
+        "Short 8mm eye relief is uncomfortable with spectacles",
+        "Narrow 50° AFOV trims drift time significantly on manual Dobsonians"
+      ],
+      "queryUS": "Tele Vue 11mm Plossl eyepiece",
+      "queryES": "Tele Vue 11mm Plossl ocular"
+    },
+    {
+      "name": "Tele Vue 20mm Plössl",
+      "brand": "Tele Vue",
+      "badge": "Best Mid-Power Plössl & Barlow Host",
+      "apertureSpec": "1.25-inch barrel (17.1mm field stop)",
+      "focalSpec": "20mm FL, 50° AFOV, 14mm eye relief",
+      "opticalType": "4-Element / 2-Group High-Index Plössl",
+      "weightOrMount": "3.2 oz (91g), rubber eyeguard",
+      "priceTier": "$$",
+      "bestFor": "Observers wanting comfortable Plössl eye relief that transforms into a 10mm planetary star via a 2x Barlow",
+      "summary": "If you crave classic Tele Vue Plössl contrast without sacrificing eye comfort, the Tele Vue 20mm Plössl is the smartest entry point in the entire lineup. Stretching focal length to 20mm opens eye relief to a natural 14mm—generous enough for relaxed viewing without pressing eyelashes against glass—while keeping optical aberration control razor-sharp across f/5 to f/12 telescopes. In a 2032mm Schmidt-Cassegrain, it yields 102x with a clean 2.0mm exit pupil for globular clusters; drop it into a quality 2x Barlow inside a 1200mm Dobsonian and it converts instantly into a 10mm high-contrast planetary ocular (`120x`) that retains full 14mm+ eye relief. Compared with the Explore Scientific 82° 14mm, the Tele Vue 20mm delivers a much narrower 50° porthole and fewer deep-sky framing options on manual scopes, yet its featherweight 3.2-ounce body, zero kidney-beaning, and lower cost make it timeless.",
+      "pros": [
+        "Comfortable 14mm eye relief eliminates the cramped feel of shorter Plössls",
+        "Pairs cleanly with a 2x Barlow for high-contrast 10mm equivalent planetary power",
+        "Zero spherical aberration of exit pupil (no blackout or kidney-beaning)"
+      ],
+      "cons": [
+        "50° apparent field frames far less sky than 68° or 82° wide-field oculars",
+        "Not waterproof or argon-purged like Explore Scientific 82° barrels"
+      ],
+      "queryUS": "Tele Vue 20mm Plossl eyepiece",
+      "queryES": "Tele Vue 20mm Plossl ocular"
+    },
+    {
+      "name": "Celestron X-Cel LX 9mm",
+      "brand": "Celestron",
+      "badge": "Best Mid-Budget 60° Compromise",
+      "apertureSpec": "1.25-inch barrel",
+      "focalSpec": "9mm FL, 60° AFOV, 16mm eye relief",
+      "opticalType": "6-Element Fully Multi-Coated ED",
+      "weightOrMount": "6.4 oz, twist-up rubber eyecup",
+      "priceTier": "$$",
+      "bestFor": "Eyeglass wearers and budget shoppers bridging the gap between Plössl comfort and 82° cost",
+      "summary": "Standing cleanly between a tight 50° Plössl and a pricey 82° ultra-wide, the Celestron X-Cel LX 9mm solves the single biggest flaw of short Plössls without costing $200+. Its six-element optical design maintains a full 16mm of true, flat-topped eye relief underneath a sturdy twist-up rubber collar, letting spectacle wearers inspect Saturn and lunar craters at 9mm without losing edge visibility. At 60° AFOV, it sits squarely in the middle for drift time: roughly 20% wider than the Tele Vue 11mm Plössl at equivalent power, yet noticeably narrower than the Explore Scientific 82° 8.8mm. Edge sharpness holds remarkably well down to f/5 reflectors, and parfocal consistency across the X-Cel LX series minimizes focus knob spinning during quick swaps. On-axis scatter control trails Tele Vue slightly on extreme high-contrast tests, yet for everyday manual and GoTo observing under $100, it remains a standout practical compromise.",
+      "pros": [
+        "True 16mm eye relief with adjustable twist-up cup welcomes eyeglasses",
+        "60° field balances decent manual drift time with compact 6.4 oz weight",
+        "Significantly cheaper than Explore Scientific 82° barrels"
+      ],
+      "cons": [
+        "Lacks the expansive spacewalk immersion of 82° glass",
+        "Slight internal reflection visible right beside ultra-bright Venus or full Moon"
+      ],
+      "queryUS": "Celestron X-Cel LX 9mm eyepiece",
+      "queryES": "Celestron X-Cel LX 9mm ocular"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Choose Between Explore Scientific 82° and Tele Vue Plössls",
+    "paragraphs": [
+      "Start with your telescope mount, because tracking changes the value of apparent field dramatically. If you steer a manual Dobsonian, tabletop reflector, or non-motorized alt-azimuth refractor by hand, an 82° eyepiece like the Explore Scientific 8.8mm or 14mm buys real observing time—stretching planetary passes across the center of the field by more than 60% over a 50° Plössl and keeping star-hop reference stars inside the barrel. Conversely, if an equatorial drive or NexStar GoTo fork keeps Jupiter parked on-axis automatically, wide framing turns into pure luxury, allowing a four-element Tele Vue Plössl to shine with cleaner background darkness at half the price and weight.",
+      "Next, look honestly at eye relief and whether you observe wearing glasses for astigmatism. Below 15mm, classic Plössls shrink eye relief below 11mm—meaning the Tele Vue 11mm Plössl (`8mm` relief) forces bare-eye observers right up against the rubber eyecup and clips the outer ring completely for spectacle wearers. Either pair a longer Tele Vue 20mm Plössl (`14mm` relief) with a 2x Barlow, step up to the Explore Scientific 82° 8.8mm with its folded rubber cup, or grab a 60° long-relief design like the Celestron X-Cel LX 9mm (`16mm` relief).",
+      "Finally, match focal length to your telescope's focal ratio and exit pupil targets (`eyepiece_FL / scope_f_ratio`). On an 8-inch f/5.9 Dobsonian (`1200mm`), an Explore Scientific 82° 14mm (`2.4mm` exit pupil) plus an 8.8mm (`1.5mm` exit pupil) covers deep-sky galaxies and high-power planets seamlessly. On a long f/10 Schmidt-Cassegrain (`2032mm`), an 8.8mm jumps to 231x—often beyond average backyard seeing—making the Tele Vue 11mm (`185x`) and 20mm (`102x`) far more usable night after night."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is a Tele Vue Plössl noticeably sharper than an Explore Scientific 82° eyepiece on planets?",
+      "answer": "In the exact center of the field, both resolve identical planetary detail limited mostly by aperture and atmospheric seeing. Where the Tele Vue Plössl pulls slightly ahead is contrast purity: with only 4 lens elements versus 7, it produces slightly less faint glare halo right next to bright limbs of Jupiter, Mars, or the Moon."
+    },
+    {
+      "question": "How much more drift time does an 82° eyepiece really give on a manual Dobsonian?",
+      "answer": "At identical magnification, an 82° eyepiece gives roughly 64% longer transit time across the field than a 50° Plössl. In a 1200mm focal length Dobsonian at ~136x, a planet near the celestial equator stays inside the field for ~144 seconds in an 8.8mm 82° versus ~88 seconds in a 9mm 50° Plössl."
+    },
+    {
+      "question": "Do Explore Scientific 82° eyepieces work well in fast f/4.5 or f/5 Dobsonians?",
+      "answer": "Yes. Explore Scientific's 82° series uses a seven-element optical design specifically corrected for outer-field astigmatism in steep f/4.5 to f/5 light cones. While the telescope's parabolic mirror still introduces mild outer-edge coma below f/5, the eyepiece itself stays remarkably crisp nearly to the 82° field stop."
+    },
+    {
+      "question": "Should I buy a Tele Vue 11mm Plössl or 20mm Plössl plus a 2x Barlow?",
+      "answer": "If you wear glasses or dislike pressing your eye close to small glass, buy the Tele Vue 20mm Plössl and pair it with a quality 2x Barlow. A Barlow preserves—and slightly extends—the 20mm's comfortable 14mm eye relief while yielding 10mm magnification, whereas a standalone 11mm Plössl drops eye relief to a tight 8mm."
+    }
+  ],
+  "amazonProductFocus": "Explore Scientific 82° 8.8mm, Explore Scientific 82° 14mm, Tele Vue 11mm Plössl, Tele Vue 20mm Plössl, and Celestron X-Cel LX 9mm"
+}

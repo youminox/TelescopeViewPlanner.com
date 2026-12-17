@@ -1,0 +1,183 @@
+{
+  "id": 139,
+  "type": "informational",
+  "cluster": "eyepieces-optics",
+  "slug": "central-obstruction-and-contrast-in-reflectors-and-scts",
+  "primaryKeyword": "central obstruction telescope contrast explained",
+  "secondaryKeywords": [
+    "secondary mirror obstruction percentage",
+    "mtf contrast refractor vs sct",
+    "effective contrast aperture formula",
+    "diffraction spikes spider vanes"
+  ],
+  "title": "Central Obstruction Explained: Contrast in SCTs & Dobs",
+  "metaDescription": "How secondary mirrors transfer light from the Airy core into diffraction rings, why 20%–35% obstruction affects low-contrast planetary belts, and.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "plossl-vs-kellner-vs-orthoscopic-vs-ultra-wide-eyepieces",
+    "best-eyepieces-for-eyeglass-wearers",
+    "1-25-inch-vs-2-inch-eyepieces-and-focusers-guide",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Sky-Watcher Classic 200P",
+    "Celestron NexStar 8SE",
+    "Sky-Watcher EvoStar 80ED"
+  ],
+  "wordCount": 1475,
+  "readTimeMinutes": 7,
+  "directAnswer": "A telescope's secondary mirror and baffle block central incoming light—typically 20% to 25% by diameter in Dobsonians and 31% to 38% in Schmidt-Cassegrains—diffracting 10% to 20% of energy out of the central Airy disk into surrounding diffraction rings. That shift slightly softens subtle, low-contrast planetary cloud belts while preserving full aperture light grasp and Dawes' double-star resolution.",
+  "keyTakeaways": [
+    "An unobstructed refractor puts 83.8% of starlight into the central Airy disk, whereas a 32% obstructed SCT drops core energy near 65% and brightens the first ring.",
+    "William Zmek's rule of thumb estimates low-contrast planetary transfer as effective contrast aperture = primary diameter minus secondary obstruction diameter.",
+    "Central obstruction lowers mid-frequency contrast (Jovian festoons, Martian shadings) but actually tightens the Airy core slightly for high-frequency double stars.",
+    "Miscollimation, tube thermal plumes, and dusty eyepieces degrade planetary contrast far more severely than a well-baffled 25% Dobsonian secondary mirror."
+  ],
+  "comparisonTable": {
+    "caption": "How Central Obstruction Shifts Airy Energy & Effective Contrast Across Optical Designs",
+    "headers": [
+      "Optical Design (Example)",
+      "Linear Obstruction (%)",
+      "Area Blocked (%)",
+      "Airy Disk / 1st Ring Energy",
+      "Zmek Effective Contrast Aperture"
+    ],
+    "rows": [
+      [
+        "Unobstructed ED Refractor (EvoStar 80ED)",
+        "0%",
+        "0.0%",
+        "83.8% core / 7.2% 1st ring",
+        "80mm (100% of aperture)"
+      ],
+      [
+        "Slow f/8 Newtonian (6-Inch Dobsonian)",
+        "18%",
+        "3.2%",
+        "78.7% core / 10.6% 1st ring",
+        "123mm on 150mm primary"
+      ],
+      [
+        "Fast f/5.9 Newtonian (Classic 200P)",
+        "25%",
+        "6.3%",
+        "73.2% core / 14.8% 1st ring",
+        "152mm on 203mm primary"
+      ],
+      [
+        "8-Inch SCT (Celestron NexStar 8SE)",
+        "31.5%",
+        "9.9%",
+        "66.4% core / 19.6% 1st ring",
+        "139mm on 203mm primary"
+      ],
+      [
+        "Fast Astrograph / Visual Mak-Cass",
+        "36%",
+        "13.0%",
+        "61.2% core / 23.1% 1st ring",
+        "~64% of raw aperture diameter"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "airy-disk-energy-transfer",
+      "heading": "How a Secondary Mirror Shifts Light From the Airy Core Into Diffraction Rings",
+      "paragraphs": [
+        "Many beginners assume a 31% central obstruction inside a Schmidt-Cassegrain steals 31% of the telescope's light. In reality, area scales with diameter squared: a 64mm secondary baffle sitting in front of a 203mm primary mirror blocks only `(64 / 203)^2 = 9.9%` of incoming photons. Brightness on faint galaxies barely changes—roughly one-tenth of a stellar magnitude, utterly invisible to the human eye.",
+        "The real optical penalty comes from diffraction at the circular edge of that secondary obstruction. In a completely unobstructed lens like the Sky-Watcher EvoStar 80ED, wave interference concentrates 83.8% of a star's focused energy inside the tight central Airy disk, leaving 7.2% in the first bright ring and 9.0% scattered outward. Introduce a 25% linear obstruction on a 203mm f/5.9 Dobsonian and central disk energy drops to 73.2% while the first diffraction ring doubles in brightness to 14.8%. Push linear obstruction to 31.5% on an 8-inch SCT, and nearly 20% of starlight pours into that surrounding first ring, wrapping bright planets in a subtle halo of diffracted glare."
+      ]
+    },
+    {
+      "id": "mtf-curves-and-zmek-contrast-formula",
+      "heading": "Reading MTF Curves and Zmek's Effective Contrast Aperture Rule",
+      "paragraphs": [
+        "Optical engineers visualize this redistribution using a Modulation Transfer Function (MTF) graph, which plots retained image contrast (from 1.0 down to 0.0) across fine detail sizes from coarse bands up to the telescope's absolute cutoff frequency (`Dawes' limit = 116 / aperture in mm`). An unobstructed refractor traces a smooth diagonal slope from top-left to bottom-right. Adding a central obstruction bends the middle of that MTF curve downward—creating a characteristic sag across mid-sized spatial details such as Jupiter's pale cream ovals, Saturn's subtle polar hexagon shading, and dusty Martian albedo borders.",
+        "Interestingly, at the far right edge of the MTF curve near maximum resolution, a central obstruction slightly narrows the central Airy core itself, meaning an 8-inch SCT still reaches its full 0.57-arcsecond Dawes' limit on high-contrast binary stars and lunar crater rims. To summarize mid-frequency planetary contrast cleanly, optical designer William Zmek proposed a simple rule: `Effective Contrast Diameter = Primary Aperture - Obstruction Diameter`. Under this formula, a well-collimated 203mm SCT with a 64mm secondary delivers low-contrast planetary tonal transfer roughly equivalent to a `203 - 64 = 139mm` (5.5-inch) unobstructed apochromatic refractor—at a fraction of the cost and weight."
+      ]
+    },
+    {
+      "id": "comparing-refractors-dobs-and-scts",
+      "heading": "Unobstructed Refractor vs. 25% Dobsonian vs. 31% SCT in Real Seeing",
+      "paragraphs": [
+        "Zmek's formula explains why an 80mm ED refractor looks razor-crisp yet runs out of resolution on planets compared with an 8-inch reflector. Even though the 80mm refractor delivers 100% unobstructed MTF efficiency, its tiny 80mm aperture hits Dawes' limit at 1.45 arcseconds—whereas a 203mm Sky-Watcher Classic 200P with a 25% obstruction carries an effective contrast aperture near 152mm and resolves 0.57-arcsecond fine structure easily when atmospheric seeing cooperates.",
+        "Notice how focal ratio governs reflector obstruction too. A slow 150mm f/8 Dobsonian needs only a small ~27mm diagonal mirror (18% linear obstruction) to illuminate a 1.25-inch eyepiece, sitting right below the threshold where diffraction rings become noticeable visually. By contrast, short fast f/4 Newtonian astrographs and compact f/10 SCTs require larger secondary mirrors to capture wide light cones—trading a modest slice of low-contrast planetary snap for compact portability and flat-field illumination across wide sensors and [1.25-inch vs. 2-inch eyepieces](/eyepieces-optics/1-25-inch-vs-2-inch-eyepieces-and-focusers-guide/)."
+      ]
+    },
+    {
+      "id": "spider-vanes-and-diffraction-spikes",
+      "heading": "4-Vane Spiders, Curved Vanes, and Why Collimation Matters More",
+      "paragraphs": [
+        "Newtonian reflectors add one extra source of diffraction that closed-tube Schmidt-Cassegrains avoid: the metal spider vanes suspending the secondary mirror. Four thin straight vanes cross at 90 degrees, projecting four crisp, narrow diffraction spikes radiating outward from Vega, Sirius, or Jupiter. Because straight vanes pack that diffracted light into four skinny rays occupying very little sky area, background contrast across the rest of Jupiter's disk stays remarkably clean—and keeping vanes razor-thin (`0.5mm` steel) minimizes total spike energy.",
+        "Curved spider vanes spread that same diffracted light evenly 360 degrees around the planet instead of concentrating it into spikes—visually hiding star flares while subtly raising overall background haze by the exact same tiny percentage. Far more damaging than either spider design is slight optical misalignment. Just one-quarter wave of coma or tilted focus from sloppy collimation smears more Airy energy into asymmetric flare rings than jumping from 20% to 35% central obstruction; checking mirror alignment with tools from our [laser and Cheshire collimation guide](/filters-accessories/best-laser-and-cheshire-collimation-tools/) instantly recovers lost planetary contrast."
+      ],
+      "bullets": [
+        "Below ~20% linear obstruction: visually almost indistinguishable from an unobstructed lens.",
+        "22%–26% (typical 8\"–10\" Dob): mild ring brightening, negligible impact except in steady sub-arcsecond seeing.",
+        "31%–38% (SCTs and fast Mak-Cass): visible 1st diffraction ring on stars; large raw aperture still beats small refractors."
+      ]
+    },
+    {
+      "id": "eyepieces-and-thermal-plumes",
+      "heading": "Why Tube Currents and Eyepiece Scatter Mimic Obstruction Blur",
+      "paragraphs": [
+        "Whenever an observer blames an SCT or Dobsonian's central obstruction for soft, washed-out Jovian bands, thermal equilibrium is almost always the real culprit. A sealed 8-inch Schmidt-Cassegrain traps warm indoor air along the top of its aluminum tube for 45 to 75 minutes after stepping outside on a cool evening, creating a swirling boundary plume right across the optical path that shatters the Airy disk far worse than any secondary baffle.",
+        "Optical cleanliness and eyepiece glass polish play an equally underrated role. Fingerprints, thin fog films, or multi-element wide-field glass scatter diffuse haze across dark lunar shadows, erasing the very micro-contrast you hoped to protect. Pairing a thermally acclimated mirror with clean, low-element planetary glass covered in our [Plössl vs. Orthoscopic vs. ultra-wide eyepieces guide](/eyepieces-optics/plossl-vs-kellner-vs-orthoscopic-vs-ultra-wide-eyepieces/)—or comfortable models from our [eyepieces for eyeglass wearers](/eyepieces-optics/best-eyepieces-for-eyeglass-wearers/) roundup—lets your mirror deliver every fraction of contrast physics allows."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Celestron NexStar 8SE",
+      "brand": "Celestron",
+      "badge": "High-Aperture Compact SCT",
+      "reason": "Demonstrates how a 31.5% central obstruction inside a 203mm f/10 folded tube still out-resolves small refractors on planets and globular clusters while weighing just 24 lbs.",
+      "specs": [
+        "203mm (8 in) f/10 Schmidt-Cassegrain",
+        "~31.5% Linear Secondary Baffle Obstruction",
+        "0.57\" Dawes' Limit Resolution"
+      ],
+      "queryUS": "Celestron NexStar 8SE Computerized Telescope",
+      "queryES": "Celestron NexStar 8SE telescopio"
+    },
+    {
+      "name": "Sky-Watcher EvoStar 80ED",
+      "brand": "Sky-Watcher",
+      "badge": "Zero-Obstruction Benchmark",
+      "reason": "Uses an unobstructed FPL-53 ED doublet objective to concentrate 83.8% of starlight into the central Airy disk with zero diffraction spikes or thermal baffle plumes.",
+      "specs": [
+        "80mm f/7.5 FPL-53 ED Doublet",
+        "0% Central Obstruction (83.8% Airy Core)",
+        "1.45\" Dawes' Limit Resolution"
+      ],
+      "queryUS": "Sky-Watcher EvoStar 80ED APO Refractor",
+      "queryES": "Sky-Watcher EvoStar 80ED telescopio refractor"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a 33% central obstruction mean a telescope loses 33% of its brightness?",
+      "answer": "No. Obstruction percentage is measured by linear diameter, whereas light-gathering area depends on radius squared. A 33% diameter obstruction blocks only 0.33 squared, or roughly 10.9% of incoming surface area—less than one-eighth of a stellar magnitude, which is completely imperceptible visually."
+    },
+    {
+      "question": "Why do 80mm–100mm refractors sometimes show crisper stars than larger SCTs?",
+      "answer": "Refractors have zero central obstruction, zero spider vanes, and sealed lenses that reach outdoor air temperature quickly. Combined with smaller apertures that sample fewer turbulent atmospheric cells simultaneously, small APOs produce textbook pinpoint Airy disks—though an acclimated 8-inch SCT still resolves finer planetary detail in steady seeing."
+    },
+    {
+      "question": "Is a 25% obstructed 8-inch Dobsonian better for planets than a 32% obstructed 8-inch SCT?",
+      "answer": "At identical 203mm aperture, the 25% obstructed Dobsonian retains slightly higher mid-frequency MTF contrast and vents warm air faster out of an open tube, giving it a slight planetary edge once collimated—while the SCT counters with effortless motorized GoTo tracking at 200x."
+    },
+    {
+      "question": "Can you reduce central obstruction on an existing reflector or SCT?",
+      "answer": "You cannot shrink an SCT secondary baffle without vignetting or introducing spherical aberration, as its curved mirror match is fixed. Visual Newtonian builders sometimes custom-order slightly smaller secondary mirrors paired with low-profile focusers, shaving 2% to 4% obstruction at the expense of narrower 2-inch edge illumination."
+    }
+  ],
+  "amazonProductFocus": "Sky-Watcher Classic 200P, Celestron NexStar 8SE, and Sky-Watcher EvoStar 80ED"
+}

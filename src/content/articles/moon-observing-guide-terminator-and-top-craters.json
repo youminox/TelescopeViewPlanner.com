@@ -1,0 +1,181 @@
+{
+  "id": 40,
+  "type": "informational",
+  "cluster": "planetary-viewing",
+  "slug": "moon-observing-guide-terminator-and-top-craters",
+  "primaryKeyword": "best moon phase for telescope viewing",
+  "secondaryKeywords": [
+    "lunar terminator line craters",
+    "top 25 moon craters list",
+    "copernicus tycho clavius hadley rille",
+    "why full moon is worst phase"
+  ],
+  "title": "Moon Observing Guide: Best Phase & Top 25 Craters (Tested)",
+  "metaDescription": "Skip flat full-moon glare and target the razor-sharp lunar terminator between Day 5 and Day 11 to see terraced walls in Copernicus, Clavius, Plato, and.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "best-planetary-astronomy-cameras",
+    "best-smartphone-telescope-adapters",
+    "celestron-nexyz-3-axis-smartphone-adapter-review",
+    "best-smart-telescopes"
+  ],
+  "amazonBrandsModels": [
+    "Celestron Variable Polarizing Moon Filter",
+    "Celestron NexYZ 3-Axis Adapter",
+    "Sky-Watcher Classic 150P"
+  ],
+  "wordCount": 1140,
+  "readTimeMinutes": 5,
+  "directAnswer": "The best moon phase for telescope viewing runs from Day 4 through Day 11 (waxing crescent to waxing gibbous) and again around Third Quarter. Along the razor-sharp lunar terminator—the moving boundary between lunar day and night—low-angle sunlight casts dramatic shadows across terraced crater walls, rilles, and mountain ranges that vanish completely under flat Full Moon glare.",
+  "keyTakeaways": [
+    "Full Moon overhead sunlight erases topographic relief, whereas low-angle light along the terminator magnifies ridges just a few hundred meters tall.",
+    "Day 6–8 (First Quarter) illuminates the Apennine Mountains, Straight Wall (Rupes Recta), and Alpine Valley in rich three-dimensional relief.",
+    "Day 9–11 reveals Copernicus, Clavius' curving arc of craterlets, Plato's lava-flooded floor, and Aristarchus' glowing rim.",
+    "A variable polarizing filter like the Celestron Variable Polarizing Moon Filter dials glare down comfortably from 40% to 1% on 6-inch+ apertures."
+  ],
+  "comparisonTable": {
+    "caption": "Lunar Observing Calendar: Best Phase Windows & Top 25 Targets",
+    "headers": [
+      "Lunar Day",
+      "Phase Window",
+      "Key Terminator Landmarks",
+      "Recommended Power",
+      "Standout Feature to Spot"
+    ],
+    "rows": [
+      [
+        "Days 4–5",
+        "Waxing Crescent",
+        "Mare Crisium, Langrenus, Petavius, Cleomedes, Posidonius",
+        "60x–150x",
+        "Petavius central peak & 50-km floor rille"
+      ],
+      [
+        "Days 6–7",
+        "First Quarter",
+        "Theophilus, Cyrillus, Catharina, Eudoxus, Aristoteles, Apennines",
+        "100x–200x",
+        "Theophilus terraced walls & Apennine shadows"
+      ],
+      [
+        "Days 8–9",
+        "Early Gibbous",
+        "Plato, Archimedes, Straight Wall, Ptolemaeus, Alphonsus, Arzachel",
+        "130x–240x",
+        "Straight Wall fault scarp & Hadley Rille"
+      ],
+      [
+        "Days 10–11",
+        "Late Gibbous",
+        "Copernicus, Tycho, Clavius, Eratosthenes, Gassendi, Schiller",
+        "120x–220x",
+        "Clavius curved crater arc & Copernicus peaks"
+      ],
+      [
+        "Days 12–13",
+        "Near-Full West",
+        "Aristarchus, Grimaldi, Kepler, Schickard",
+        "80x–160x",
+        "Brightest crater Aristarchus & Vallis Schröteri"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-full-moon-is-the-worst-phase",
+      "heading": "Why the Full Moon Flattens Craters Into Washout Glare",
+      "paragraphs": [
+        "Most first-time telescope owners carry their scope outside on the night of a Full Moon, expecting dramatic craters—and walk away squinting at a blinding white dinner plate. During Full Moon, sunlight strikes the lunar surface nearly straight down from behind Earth, eliminating surface shadows across the Moon's mountains, fault scarps, and crater rims.",
+        "Without oblique shadows, three-dimensional craters flatten into pale smudges, leaving only high-contrast ejecta ray streaks radiating from Tycho and Copernicus. Worse, through a 150mm Sky-Watcher Classic 150P or larger Dobsonian, Full Moon brightness contracts your pupil and wipes out dark adaptation. Shifting your session to a crescent or quarter Moon restores relief immediately while keeping glare manageable—or you can inspect sharp lunar features via [smart telescopes](/smart-goto-astro/best-smart-telescopes/) stacked in seconds."
+      ]
+    },
+    {
+      "id": "terminator-physics-and-sunlight-angles",
+      "heading": "Chasing the Terminator: How Low Sun Angles Reveal Subtle Relief",
+      "paragraphs": [
+        "The lunar terminator—the shifting line separating sunlit day from pitch-black night—marches roughly 12.2° of lunar longitude westward each 24 hours. Right along that boundary, sunlight grazes across the Moon at angles under 5°, throwing razor-sharp black shadows dozens of kilometers long behind gentle wrinkle ridges and shallow domes only 200 meters tall.",
+        "Because the terminator moves noticeably even over a three-hour observing session, you can watch tall crater rims catch first sunlight like fiery islands floating in blackness before the crater floor illuminates. At 120x to 200x (`magnification = scope FL / eyepiece FL`), targets that looked completely invisible 48 hours earlier jump off the screen in bold 3D depth."
+      ]
+    },
+    {
+      "id": "top-25-moon-craters-by-phase",
+      "heading": "The Top 25 Lunar Craters & Landmarks Organized by Phase",
+      "paragraphs": [
+        "You do not need a massive aperture to tick off the Moon's classic showpieces; even a 70mm refractor or 150mm f/8 Dobsonian like the Sky-Watcher Classic 150P resolves dozens of named structures when timed to the terminator:",
+        "Work steadily from east to west over two consecutive lunations using these five benchmark clusters:"
+      ],
+      "bullets": [
+        "Days 4–5 (Eastern Crescent): Mare Crisium, Cleomedes, Langrenus, Vendelinus, Petavius (famous interior cleft), and Posidonius.",
+        "Days 6–7 (First Quarter Trio & Mountains): Theophilus, Cyrillus, Catharina, Aristoteles, Eudoxus, and Mons Huygens in the Montes Apenninus.",
+        "Days 8–9 (Central Highlands & Faults): Ptolemaeus, Alphonsus, Arzachel, Rupes Recta (Straight Wall), Archimedes, Plato, and Hadley Rille (Apollo 15 site).",
+        "Days 10–11 (Western Giants): Copernicus, Eratosthenes, Tycho, Clavius (with its shrinking arc of interior craters), Gassendi, and elongated Schiller.",
+        "Days 12–13 (Bright Western Edge): Aristarchus, Herodotus (plus Cobra Head & Vallis Schröteri), Kepler, and dark-floored Grimaldi."
+      ]
+    },
+    {
+      "id": "comfort-filtering-and-magnification-sweet-spots",
+      "heading": "Managing Brightness With Polarizing Filters and Exit Pupils",
+      "paragraphs": [
+        "Unlike deep-sky nebulae, the Moon emits enough light that you can push exit pupils down to 0.6mm–0.8mm (`exit pupil = aperture / magnification`) on calm nights without darkening the image too much. A 150mm Sky-Watcher Classic 150P (1200mm f/8) reaches 150x with an 8mm eyepiece (`1.0mm` exit pupil) and 200x with a 6mm eyepiece (`0.75mm`), ideal for resolving craterlets inside Plato.",
+        "At wide-field views below 80x, however, a gibbous Moon in a 6-inch or 8-inch reflector feels uncomfortably bright. Threading a Celestron Variable Polarizing Moon Filter onto your eyepiece lets you twist two stacked polarizers to dial light transmission smoothly from 40% down to 1% without altering the Moon's natural neutral gray color."
+      ]
+    },
+    {
+      "id": "capturing-craters-with-smartphones-and-usb-cams",
+      "heading": "Photographing Lunar Craters Through Your Eyepiece",
+      "paragraphs": [
+        "Because the Moon shines brightly enough for millisecond shutter speeds, you can freeze atmospheric shimmer easily using a phone clamped onto a rigid 3-axis rig like the Celestron NexYZ 3-Axis Adapter—covered in depth in our [Celestron NexYZ 3-Axis Adapter review](/planetary-viewing/celestron-nexyz-3-axis-smartphone-adapter-review/). Lock focus manually on the terminator edge and tap down exposure so bright crater rims never clip to pure white.",
+        "For crisp craterlets inside Clavius or tiny rilles near Aristarchus, shooting short 1,000-frame high-speed video clips through [USB planetary astronomy cameras](/planetary-viewing/best-planetary-astronomy-cameras/) lets free stacking software align the calmest 15% of frames into publication-sharp lunar mosaics."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Celestron Variable Polarizing Moon Filter",
+      "brand": "Celestron",
+      "badge": "Best Glare Control",
+      "reason": "Twin rotating polarizing lenses smoothly tune light transmission between 1% and 40%, preserving neutral lunar gray tones across gibbous phases in 6-inch to 10-inch scopes.",
+      "specs": [
+        "1.25-inch standard filter threads",
+        "1% to 40% adjustable transmission",
+        "Neutral color balance without green cast"
+      ],
+      "queryUS": "Celestron Variable Polarizing Moon Filter 1.25",
+      "queryES": "Celestron Filtro Polarizador Variable Luna 1.25"
+    },
+    {
+      "name": "Sky-Watcher Classic 150P",
+      "brand": "Sky-Watcher",
+      "badge": "Razor-Sharp Lunar Dob",
+      "reason": "Its 150mm f/8 parabolic mirror has a small central obstruction and generous coma-free zone, rendering high-contrast views of Plato craterlets and the Straight Wall at 150x–200x.",
+      "specs": [
+        "150mm (6-inch) Parabolic Primary",
+        "1200mm Focal Length (f/8)",
+        "0.77-arcsecond Dawes' Limit"
+      ],
+      "queryUS": "Sky-Watcher Classic 150P 6 inch Dobsonian",
+      "queryES": "Sky-Watcher Classic 150P Dobsonian"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the single best night of the month to view the Moon through a telescope?",
+      "answer": "First Quarter (around Day 6 to Day 7) and Day 8 to Day 10 offer the best combination of evening convenience and dramatic terrain. The Moon sits high in the south right after sunset, and the terminator cuts directly through the Apennine Mountains, Plato, the Straight Wall, Copernicus, and Clavius."
+    },
+    {
+      "question": "Can viewing a bright Full Moon through a telescope hurt my eyes?",
+      "answer": "No. Moonlight is reflected sunlight attenuated roughly 400,000 times, so looking at the Moon through any telescope cannot burn your retina like solar observing does. However, uncomfortably bright glare in 6-inch and larger scopes causes temporary squinting and wipes out dark adaptation—easily solved with a variable polarizing filter."
+    },
+    {
+      "question": "What magnification do I need to see the Apollo landing sites on the Moon?",
+      "answer": "No Earth-based amateur or professional optical telescope can resolve the 4-meter Apollo lunar landers, which subtend only ~0.002 arcseconds (requiring an optical aperture over 50 meters wide). You can, however, easily observe the exact surrounding Apollo landing terrain—such as the winding 120-km Hadley Rille visited by Apollo 15—at 150x to 200x in a 6-inch scope."
+    }
+  ],
+  "amazonProductFocus": "Celestron Variable Polarizing Moon Filter, Celestron NexYZ 3-Axis Adapter, and Sky-Watcher Classic 150P"
+}

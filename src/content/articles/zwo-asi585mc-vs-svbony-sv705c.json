@@ -1,0 +1,235 @@
+{
+  "id": 179,
+  "type": "transactional",
+  "cluster": "planetary-viewing",
+  "slug": "zwo-asi585mc-vs-svbony-sv705c",
+  "primaryKeyword": "zwo asi585mc vs svbony sv705c",
+  "secondaryKeywords": [
+    "same imx585 sensor compared",
+    "asiair compatibility zwo",
+    "sv705c value vs zwo",
+    "best imx585 astro camera"
+  ],
+  "title": "ZWO ASI585MC vs Svbony SV705C: Same IMX585 Sensor Duel",
+  "metaDescription": "Both cameras share Sony's 4K STARVIS 2 IMX585 chip. Compare ASIAIR ecosystem lock-in, driver maturity, thermal housing, and Amazon price savings.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "wordCount": 2206,
+  "readTimeMinutes": 10,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "directAnswer": "Both the ZWO ASI585MC and Svbony SV705C run the identical Sony 4K STARVIS 2 IMX585 sensor with zero amp glow and identical 2.9-micron planetary resolution. Choose the Svbony SV705C if you capture with a Windows laptop or mini-PC in SharpCap/FireCapture and want a built-in 128MB buffer for ~$80–$100 less; buy the ZWO ASI585MC if you rely on a ZWO ASIAIR wireless controller.",
+  "keyTakeaways": [
+    "Identical 1/1.2-inch (3840 × 2160) Sony IMX585 silicon means raw planetary sharpness, 91% peak QE, and zero amp glow match closely across both brands.",
+    "ZWO ASIAIR hardware locks out third-party cameras completely—making the ASI585MC mandatory for wireless ASIAIR tablet rigs.",
+    "Svbony includes a 128MB DDR3 frame buffer inside the SV705C, preventing dropped USB 3.0 frames on older laptops where uncooled ZWO tubes stream directly.",
+    "Adding a cheap 1.25-inch UV/IR cut filter is essential on both models for true RGB planet color, since neither ships with an IR-blocking front window."
+  ],
+  "sections": [
+    {
+      "id": "same-sony-imx585-silicon-sampling-math",
+      "heading": "Identical Sony IMX585 Silicon: Why Raw Image Quality Ties",
+      "paragraphs": [
+        "Open a single 16-bit lunar panel or Jupiter stack captured on the ZWO ASI585MC next to one shot on the Svbony SV705C under identical seeing, and you will not tell them apart. Both houses wrap the exact same back-illuminated Sony IMX585 STARVIS 2 CMOS chip: a generous 1/1.2-inch (11.14 × 6.26 mm, 12.84 mm diagonal) 8.29-megapixel array packed with 2.9-micron pixels. By the 5× planetary sampling rule (optimal focal ratio ≈ 5 × pixel pitch), both cameras reach peak Nyquist detail right around f/14.5—meaning an f/10 SCT with a 1.5× Barlow or an f/5 reflector paired with a 3× Barlow captures crisp cloud ovals and Cassini ring structure identically.",
+        "Where the IMX585 truly separates itself from older 1/2.8-inch sensors is field width and zero amp glow. You capture four times the sky area of an IMX662 chip, turning multi-pane lunar mosaics into simple two-panel stitches while keeping tiny ice giants centered far longer on manual mounts—helpful when learning [how to spot Uranus and Neptune as planetary disks](/planetary-viewing/how-to-spot-uranus-and-neptune-as-planetary-disks/) or recording [Venus and Mercury phases near twilight](/planetary-viewing/observing-venus-and-mercury-phases-near-twilight/) using an IR-pass filter where STARVIS 2 near-infrared QE shines."
+      ],
+      "bullets": [
+        "Optimal sampling: 2.9 µm pixels target f/12 to f/16 depending on local atmospheric seeing.",
+        "High Conversion Gain (HCG) kicks in cleanly to drop read noise near ~0.7–1.5 e- for short EAA exposures."
+      ]
+    },
+    {
+      "id": "asiair-lock-in-drivers-and-ddr3-buffers",
+      "heading": "ASIAIR Ecosystem Lock-In, Driver Stability, and Buffer Hardware",
+      "paragraphs": [
+        "Since image silicon is a dead heat, your purchase comes down to software ecosystem and internal board hardware. ZWO's biggest trump card is native plug-and-play integration inside the popular ZWO ASIAIR Plus and Mini controllers, alongside mature native SDKs inside SharpCap, FireCapture, and N.I.N.A. If you run an automated backyard rig from an iPad on your couch via ASIAIR, the Svbony SV705C simply will not connect—ZWO restricts ASIAIR camera detection strictly to ZWO hardware.",
+        "If you already capture on a Windows laptop, Beelink mini-PC, or Linux Astroberry box, however, the tables turn sharply in Svbony's favor. As detailed in our [Svbony SV305 Pro and SV705C review](/planetary-viewing/svbony-sv305-pro-and-sv705c-camera-review/), Svbony built a 128MB DDR3 frame buffer directly onto the SV705C PCB—hardware ZWO omitted from the uncooled ASI585MC to keep it streamlined. That onboard cache absorbs brief USB 3.0 bus hiccups on budget laptops so 4K lunar SER streams rarely drop frames, while Svbony's modern native/ASCOM drivers run reliably inside SharpCap 4.x and FireCapture 2.7+."
+      ]
+    },
+    {
+      "id": "thermal-housing-filters-and-collimation-needs",
+      "heading": "Thermal Dissipation, UV/IR Filter Windows, and Optical Prep",
+      "paragraphs": [
+        "Both uncooled cameras rely on anodized aluminum cylindrical bodies for passive heat dissipation, meaning neither controls sensor dark current like a Peltier-cooled deep-sky rig such as the ZWO ASI585MC Pro. Still, IMX585 dark current stays remarkably low during 5-to-20-second uncooled Electronically Assisted Astronomy (EAA) stacks, and zero amp glow prevents corner brightening without mandatory dark-frame libraries—though warm summer nights above 75°F benefit from taking quick 15-second master darks in SharpCap.",
+        "Note one crucial hidden accessory cost shared by both contenders: ZWO and Svbony each install an AR-coated clear glass protective window rather than an IR-650 cut filter so infrared planetary imagers can utilize the IMX585's high 850nm sensitivity. For natural RGB color on Jupiter, Mars, or nebulae, thread a $20–$30 1.25-inch UV/IR cut filter onto the camera nosepiece—and verify reflector alignment beforehand using [laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/) so tiny 2.9-micron pixels reveal pure Airy detail rather than optical coma."
+      ]
+    }
+  ],
+  "comparisonTable": {
+    "caption": "ZWO ASI585MC vs. Svbony SV705C & STARVIS 2 Rivals",
+    "headers": [
+      "Camera Model",
+      "Sony Sensor & Resolution",
+      "Full-Res Speed & Buffer",
+      "Cooling & Body",
+      "Software & Ecosystem"
+    ],
+    "rows": [
+      [
+        "ZWO ASI585MC",
+        "IMX585 (3840 × 2160, 2.9 µm)",
+        "46.9 fps (10-bit), No DDR3",
+        "Uncooled passive CNC puck",
+        "ASIAIR + SharpCap + FireCapture"
+      ],
+      [
+        "Svbony SV705C (IMX585)",
+        "IMX585 (3840 × 2160, 2.9 µm)",
+        "45 fps (8/12-bit), 128MB DDR3",
+        "Uncooled finned CNC cylinder",
+        "SharpCap + FireCapture + N.I.N.A. (No ASIAIR)"
+      ],
+      [
+        "ZWO ASI662MC",
+        "IMX662 (1920 × 1080, 2.9 µm)",
+        "102.6 fps (10-bit), No DDR3",
+        "Uncooled passive CNC puck",
+        "ASIAIR + SharpCap + FireCapture"
+      ],
+      [
+        "ZWO ASI585MC Pro",
+        "IMX585 (3840 × 2160, 2.9 µm)",
+        "46.9 fps, 512MB DDR3",
+        "Dual-stage TEC (-35°C delta)",
+        "ASIAIR + N.I.N.A. deep-sky standard"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ZWO ASI585MC",
+      "brand": "ZWO",
+      "badge": "Best for ASIAIR & Plug-and-Play Polish",
+      "apertureSpec": "1/1.2-in Sony IMX585 CMOS",
+      "focalSpec": "3840 × 2160 (2.9 µm, 46.9 FPS)",
+      "opticalType": "STARVIS 2 Color Planetary & EAA Camera",
+      "weightOrMount": "0.28 lb CNC Body (USB 3.0 + ST-4)",
+      "priceTier": "$$$",
+      "bestFor": "ASIAIR owners and imagers wanting top resale value and rock-solid drivers",
+      "summary": "The ZWO ASI585MC is the benchmark uncooled IMX585 camera on Amazon—not because its Sony silicon outperforms Svbony's, but because ZWO wraps it in the industry's cleanest software ecosystem. Plug the red puck into any ZWO ASIAIR Plus or Mini, and the app immediately runs live planetary video, 4K lunar stacking, and 15-second EAA nebulae with zero driver hunting. On Windows laptops inside SharpCap and FireCapture, ZWO's mature SDK delivers slightly faster 46.9 fps 10-bit full-resolution throughput and effortless 150+ fps small-ROI Jupiter captures. Stacked head-to-head against the Svbony SV705C, however, ZWO asks roughly $80 to $100 more while omitting an onboard DDR3 memory buffer—making a fast NVMe SSD and sturdy USB 3.0 cable essential to avoid dropped full-4K frames. You also pay extra for a UV/IR cut filter for true-color planetary work, though higher secondhand demand cushions long-term ownership cost.",
+      "pros": [
+        "Seamless native support inside ZWO ASIAIR Plus/Mini, SharpCap, and FireCapture",
+        "4K 1/1.2-inch STARVIS 2 chip captures huge lunar panels with zero amp glow",
+        "Strong resale demand and consistent Windows/macOS/Linux SDK updates"
+      ],
+      "cons": [
+        "Costs ~$80–$100 more than the SV705C with identical Sony IMX585 imaging performance",
+        "No internal DDR3 RAM cache on the uncooled model",
+        "Requires purchasing a separate 1.25-inch UV/IR cut filter for natural RGB color"
+      ],
+      "queryUS": "ZWO ASI585MC color astronomy camera",
+      "queryES": "ZWO ASI585MC camara astronomica"
+    },
+    {
+      "name": "Svbony SV705C (IMX585)",
+      "brand": "Svbony",
+      "badge": "Best Dollar-Per-Pixel Value",
+      "apertureSpec": "1/1.2-in Sony IMX585 CMOS",
+      "focalSpec": "3840 × 2160 (2.9 µm, 45 FPS)",
+      "opticalType": "STARVIS 2 Color Planetary & EAA Camera",
+      "weightOrMount": "0.31 lb Finned Body + 128MB DDR3",
+      "priceTier": "$$",
+      "bestFor": "Windows laptop and mini-PC imagers seeking IMX585 performance for less",
+      "summary": "The Svbony SV705C proves you do not need to pay a brand tax to unlock Sony's flagship 4K IMX585 sensor. Inside its finned red aluminum housing sits the exact same back-illuminated 1/1.2-inch sensor, 2.9-micron pixels, 91% peak QE, and zero-amp-glow readout as the ZWO ASI585MC—backed by a built-in 128MB DDR3 memory buffer that ZWO leaves off its uncooled model. During heavy 3840 × 2160 lunar captures on midrange laptops, that 128MB buffer prevents irritating USB bus stutters and frame drops, while SharpCap 4.x and FireCapture recognize the camera cleanly via Svbony's native and ASCOM drivers. Where you compromise versus ZWO is ecosystem walls: the SV705C is completely blocked from ZWO ASIAIR boxes, and its AR clear window likewise demands an external 1.25-inch UV/IR cut filter for balanced planetary color. If you shoot on Windows, N.I.N.A., or Linux INDI, pocketing the ~$90 savings buys an entire Barlow lens plus UV/IR filter.",
+      "pros": [
+        "Identical Sony IMX585 STARVIS 2 sensor quality at ~$80–$100 below ZWO's price",
+        "Onboard 128MB DDR3 frame buffer stabilizes high-resolution 4K USB 3.0 transfers",
+        "Finned CNC housing dissipates sensor heat cleanly during EAA live stacks"
+      ],
+      "cons": [
+        "Incompatible with ZWO ASIAIR wireless controllers",
+        "Slightly smaller community driver footprint than ZWO on macOS",
+        "Clear AR glass window needs an add-on UV/IR cut filter for RGB planets"
+      ],
+      "queryUS": "Svbony SV705C IMX585 astronomy camera",
+      "queryES": "Svbony SV705C IMX585 camara astronomica"
+    },
+    {
+      "name": "ZWO ASI662MC",
+      "brand": "ZWO",
+      "badge": "Best Dedicated High-Speed Planetary",
+      "apertureSpec": "1/2.8-in Sony IMX662 CMOS",
+      "focalSpec": "1920 × 1080 (2.9 µm, 102.6 FPS)",
+      "opticalType": "STARVIS 2 Color Planetary Camera",
+      "weightOrMount": "0.28 lb CNC Body (USB 3.0 + ST-4)",
+      "priceTier": "$",
+      "bestFor": "Budget planetary specialists with GoTo mounts who do not need 4K lunar FOV",
+      "summary": "If your budget sits under $160 and you care strictly about tiny bright disks like Jupiter, Saturn, and Mars—not sprawling lunar panoramas or wide EAA nebulae—the ZWO ASI662MC shrinks the sensor down to a 1/2.8-inch (1920 × 1080) array while keeping the exact same 2.9-micron STARVIS 2 pixel pitch and zero amp glow. Because Jupiter spans barely 200 pixels wide at f/15, the ASI662MC produces virtually identical planetary sharpness to both IMX585 contenders while clocking over 102 fps full-frame and keeping full native ASIAIR support. Compared directly against the ASI585MC and SV705C, however, losing 75% of sensor surface area turns target acquisition into a chore on manual Dobsonians and triples the number of tiles needed to cover the Moon. Step up to an IMX585 if you love lunar mosaics or live-stacking; pocket the savings with the ASI662MC if you own a tracked GoTo SCT.",
+      "pros": [
+        "Identical 2.9-micron STARVIS 2 planetary detail under $160 with full ASIAIR support",
+        "Blistering 102.6 fps full-HD readout and massive 38ke- full-well capacity",
+        "Tiny compact form factor doubles nicely as a sensitive OAG or guide camera"
+      ],
+      "cons": [
+        "Quarter the sensor area of IMX585—harder to center planets on manual scopes",
+        "Too narrow for single-shot full-Moon halves or medium deep-sky nebulae"
+      ],
+      "queryUS": "ZWO ASI662MC planetary astronomy camera",
+      "queryES": "ZWO ASI662MC camara planetaria"
+    },
+    {
+      "name": "ZWO ASI585MC Pro",
+      "brand": "ZWO",
+      "badge": "Best Cooled Deep-Sky IMX585 Upgrade",
+      "apertureSpec": "1/1.2-in Cooled Sony IMX585",
+      "focalSpec": "3840 × 2160 (2.9 µm, 512MB DDR3)",
+      "opticalType": "TEC-Cooled Deep-Sky & Planetary Camera",
+      "weightOrMount": "0.90 lb TEC Housing (12V Cooled)",
+      "priceTier": "$$$$",
+      "bestFor": "Hybrid imagers wanting regulated -35°C deep-sky cooling plus 4K planets",
+      "summary": "Stretching well above the uncooled ZWO ASI585MC and Svbony SV705C on price, the ZWO ASI585MC Pro wraps the same 1/1.2-inch IMX585 sensor inside a regulated two-stage Peltier TEC cooler (dropping chip temperature up to 35°C below ambient) paired with a massive 512MB DDR3 buffer and an anti-dew heated front window. For pure 5-millisecond lucky imaging on Jupiter or Saturn, active cooling adds zero benefit over the uncooled SV705C or ASI585MC—atmospheric seeing dominates planetary frames. Where the ASI585MC Pro justifies its premium is multi-minute deep-sky astrophotography on small 60mm–80mm APOs: regulated cooling eliminates hot-pixel drift across summer nights, allows reusable dark calibration libraries, and prevents frost on the sensor window while keeping full ASIAIR control. Buy the uncooled SV705C or ASI585MC for planets, Moon, and casual EAA; step up to the Pro only if multi-hour deep-sky exposures are your main obsession.",
+      "pros": [
+        "Regulated dual-stage TEC cooling crushes hot pixels in 120–300s deep-sky subs",
+        "Generous 512MB DDR3 buffer and built-in anti-dew window heater",
+        "Full ASIAIR compatibility plus M42/M54 deep-sky backfocus spacers included"
+      ],
+      "cons": [
+        "Costs roughly double the uncooled SV705C and requires external 12V cooling power",
+        "Active cooling offers zero advantage for short-exposure planetary lucky imaging"
+      ],
+      "queryUS": "ZWO ASI585MC Pro cooled astronomy camera",
+      "queryES": "ZWO ASI585MC Pro camara refrigerada"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Pick Between ZWO, Svbony, and Cooled IMX585 Cameras",
+    "paragraphs": [
+      "Making the right call between the ZWO ASI585MC and Svbony SV705C takes thirty seconds once you check how you control your mount. If your telescope already runs a ZWO ASIAIR Plus or Mini—or you plan to buy into ZWO's wireless tablet workflow within the next year—skip the guesswork and buy the ZWO ASI585MC. Because ASIAIR blocks non-ZWO imaging cameras at the firmware level, saving $90 on Svbony today forces a complete laptop switch or camera swap later. Conversely, if you already image on a Windows laptop, mini-PC with N.I.N.A./SharpCap, or Linux INDI setup, the Svbony SV705C hands you identical 4K IMX585 optics plus a helpful 128MB DDR3 frame buffer for substantially less money.",
+      "Next, look honestly at whether you need the large 1/1.2-inch sensor at all or whether active cooling makes sense for your targets. Manual Dobsonian users, lunar mosaickers, and EAA live-stackers benefit enormously from the IMX585's wide 3840 × 2160 field over cheaper 1920 × 1080 cameras like the ZWO ASI662MC. However, if you own a motorized GoTo Schmidt-Cassegrain strictly for Jupiter and Saturn and never shoot the Moon or nebulae, the ASI662MC captures identical 2.9-micron planetary detail for nearly half the price—and only upgrade to the TEC-cooled ASI585MC Pro if you shoot multi-minute deep-sky exposures on an equatorial mount.",
+      "Finally, include two essential accessories in your cart before first light. First, add a 1.25-inch threaded UV/IR cut filter so both uncooled IMX585 cameras render natural planetary colors instead of washed-out infrared haze. Second, match your telescope's native focal ratio to the 2.9-micron pixels with an appropriate 1.5x, 2x, or 2.5x Barlow lens so your rig operates cleanly near the sweet-spot f/12 to f/16 planetary sampling window."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does the ZWO ASI585MC take sharper planetary photos than the Svbony SV705C?",
+      "answer": "No. Both cameras house the identical Sony IMX585 STARVIS 2 sensor with 2.9-micron pixels, identical quantum efficiency, and zero amp glow. Under the same telescope, Barlow lens, UV/IR cut filter, and atmospheric seeing, raw planetary detail and lunar sharpness are virtually indistinguishable between the two."
+    },
+    {
+      "question": "Will the Svbony SV705C work with a ZWO ASIAIR Plus or Mini?",
+      "answer": "No. ZWO intentionally restricts ASIAIR firmware to recognize only ZWO cameras and select DSLR/mirrorless bodies. If you want to use a Svbony SV705C wirelessly, you will need a Windows mini-PC running SharpCap or N.I.N.A., or a Raspberry Pi/mini-PC running Astroberry, StellarMate, or INDIGO."
+    },
+    {
+      "question": "Do I need a UV/IR cut filter for the ZWO ASI585MC and Svbony SV705C?",
+      "answer": "Yes for normal color planetary, lunar, and EAA imaging. Both models ship with an anti-reflective (AR) clear glass window that passes near-infrared light above 700 nm, which turns planetary colors muddy pink-orange if unfiltered. Thread a 1.25-inch UV/IR cut filter onto the nosepiece for RGB work, or swap it for a 685nm/850nm IR-pass filter when seeing is turbulent."
+    },
+    {
+      "question": "Is the Svbony SV705C good for deep-sky astrophotography?",
+      "answer": "It works surprisingly well for uncooled Electronically Assisted Astronomy (EAA) and short 10-to-30-second exposures on bright nebulae, clusters, and galaxies thanks to zero amp glow and low read noise. For multi-minute broadband deep-sky photography on warm summer nights, however, a TEC-cooled camera like the ZWO ASI585MC Pro keeps dark current much cleaner."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "observing-venus-and-mercury-phases-near-twilight",
+    "svbony-sv305-pro-and-sv705c-camera-review",
+    "how-to-spot-uranus-and-neptune-as-planetary-disks",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "ZWO ASI585MC",
+    "Svbony SV705C (IMX585)",
+    "ZWO ASI662MC"
+  ],
+  "amazonProductFocus": "ZWO ASI585MC, Svbony SV705C (IMX585), ZWO ASI662MC, and ZWO ASI585MC Pro"
+}

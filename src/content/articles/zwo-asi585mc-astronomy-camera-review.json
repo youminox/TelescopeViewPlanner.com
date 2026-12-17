@@ -1,0 +1,234 @@
+{
+  "id": 116,
+  "type": "transactional",
+  "cluster": "planetary-viewing",
+  "slug": "zwo-asi585mc-astronomy-camera-review",
+  "primaryKeyword": "zwo asi585mc review",
+  "secondaryKeywords": [
+    "asi585mc 1/1.2 inch sensor",
+    "asi585mc lunar mosaic and eaa",
+    "asi585mc vs sv705c",
+    "uncooled planetary dso camera"
+  ],
+  "title": "ZWO ASI585MC Review: Large-Sensor Lunar & EAA Camera",
+  "metaDescription": "With a 4K 1/1.2-inch STARVIS 2 sensor and zero amp glow, the ZWO ASI585MC bridges crisp planetary lucky imaging and bright deep-sky EAA live stacking.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 1968,
+  "readTimeMinutes": 9,
+  "directAnswer": "The ZWO ASI585MC is the most versatile uncooled planetary and EAA camera in its class, combining a roomy 4K 1/1.2-inch Sony IMX585 STARVIS 2 sensor, 2.9-micron pixels, 47k full-well capacity, and zero amp glow under $400. Budget buyers can get the same sensor inside the Svbony SV705C, while pure high-magnification planetary shooters save with the smaller ASI662MC or ASI678MC.",
+  "keyTakeaways": [
+    "At 11.13 x 6.26 mm (12.84 mm diagonal), the ASI585MC covers roughly 3.5x the sky area of a 1/2.8-inch ASI662MC, turning multi-pane lunar mosaics into single captures.",
+    "True zero-amp-glow circuitry eliminates corner starbursts during 15-to-60-second EAA live stacks and uncooled short-exposure galaxy imaging.",
+    "High Conversion Gain (HCG) drops read noise down to ~0.7–0.8 e- while preserving 40k–47k e- full-well depth at low gain for bright lunar highlights.",
+    "Because 2.9-micron pixels reach critical planetary sampling near f/14.5, f/10 SCTs pair cleanly with a 1.5x–2x Barlow while f/5 Newtonians need a 3x Barlow."
+  ],
+  "comparisonTable": {
+    "caption": "ZWO ASI585MC vs. Rival STARVIS 2 Planetary & EAA Cameras",
+    "headers": [
+      "Camera Model",
+      "Sensor & Format",
+      "Pixel Size & Resolution",
+      "Full Well / Read Noise",
+      "Optimal Optical Pairing"
+    ],
+    "rows": [
+      [
+        "ZWO ASI585MC",
+        "Sony IMX585 (1/1.2\", 12.84mm)",
+        "2.9 µm, 3840 x 2160 (8.3 MP)",
+        "~40–47k e- / 0.7–2.4 e-",
+        "Lunar mosaics, EAA & f/14.5 planetary"
+      ],
+      [
+        "Svbony SV705C (IMX585)",
+        "Sony IMX585 (1/1.2\", 12.84mm)",
+        "2.9 µm, 3856 x 2180 (8.3 MP)",
+        "~38k e- / 0.7–6.5 e-",
+        "Budget IMX585 SharpCap/N.I.N.A. rigs"
+      ],
+      [
+        "ZWO ASI662MC",
+        "Sony IMX662 (1/2.8\", 6.45mm)",
+        "2.9 µm, 1920 x 1080 (2.1 MP)",
+        "~38.2k e- / ~0.8 e-",
+        "Pure Jupiter/Saturn/Mars lucky imaging"
+      ],
+      [
+        "ZWO ASI678MC",
+        "Sony IMX678 (1/1.8\", 8.86mm)",
+        "2.0 µm, 3840 x 2160 (8.3 MP)",
+        "~11.27k e- / 0.6–2.7 e-",
+        "Native f/10 SCT/Mak planetary w/o Barlow"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "starvis2-physics-and-zero-amp-glow",
+      "heading": "Why the 1/1.2-Inch IMX585 STARVIS 2 Sensor Changes Uncooled Imaging",
+      "paragraphs": [
+        "Before Sony introduced STARVIS 2 architecture, planetary cameras forced an ugly compromise: small 1/2.8-inch sensors made finding Jupiter or framing the Moon finicky, while uncooled larger chips like the older IMX485 suffered bright infrared starburst amp glow across frame edges once exposures stretched past 10 seconds. The ZWO ASI585MC cures both pain points simultaneously inside a compact red aluminum puck. Its 1/1.2-inch back-illuminated Sony IMX585 sensor (`11.13 x 6.26 mm`, `12.84 mm` diagonal) delivers 8.3-megapixel 4K frames with complete zero-amp-glow hardware suppression.",
+        "Equally impressive is dynamic range: at gain zero, the IMX585 holds roughly 40,000 to 47,000 electrons per pixel, letting sunlit lunar crater rims retain crisp micro-contrast without blowing out highlights, while switching past ZWO's High Conversion Gain (HCG) threshold drops read noise below `0.8 e-` for clean live-stacked nebulae—a massive leap beyond [eyepiece smartphone photography](/planetary-viewing/smartphone-astrophotography-through-eyepiece-guide/) or even rigid [three-axis phone adapters](/planetary-viewing/move-shoot-move-tridaptor-phone-adapter-review/)."
+      ],
+      "bullets": [
+        "Pixel scale formula: (2.9 / telescope focal length in mm) x 206.265 = arcseconds per pixel.",
+        "On a 420mm f/5.8 refractor, the ASI585MC spans 1.52 x 0.85 degrees at 1.42\"/px—framing Orion's core or M31's bulge cleanly."
+      ]
+    },
+    {
+      "id": "critical-sampling-and-barlow-matching",
+      "heading": "Critical Planetary Sampling Math and UV/IR Filter Requirements",
+      "paragraphs": [
+        "Match pixel size carefully to your telescope's focal ratio using the standard planetary sampling rule: `optimal focal ratio ≈ 5 x pixel size in microns`. With `2.9 µm` pixels, the ASI585MC hits ideal Nyquist sampling around `f/14.5`. Put it natively behind an `f/10` Schmidt-Cassegrain (like a Celestron C8 at 2,000mm) and a 1.5x to 2x Barlow brings effective speed to `f/15–f/20`, squeezing every arcsecond of detail out of Saturn's rings while keeping exposures bright enough to freeze atmospheric seeing at 100+ frames per second via USB 3.0 ROI cropping.",
+        "Note one crucial optical detail hidden on the spec sheet: the ASI585MC uses a clear AR protective window rather than a built-in UV/IR cut filter, and Sony's STARVIS 2 silicon stays highly sensitive past `850 nm` in near-infrared. Always thread a 1.25-inch UV/IR cut filter into the nosepiece for accurate RGB planetary and EAA colors—or thread an IR-pass 685nm/850nm filter for razor-sharp monochrome lunar craters through turbulent air."
+      ]
+    },
+    {
+      "id": "asiair-ecosystem-vs-uncooled-thermal-noise",
+      "heading": "ASIAIR Integration vs. Uncooled Thermal Limits on Faint Galaxies",
+      "paragraphs": [
+        "While raw sensor silicon matches cheaper competitors, ZWO's software ecosystem pushes the ASI585MC ahead for frictionless backyard nights. Plugging into an ASIAIR controller, SharpCap, or FireCapture takes seconds with zero driver headaches, and full-frame 4K at ~47 fps (scaling easily above 200 fps when cropping a 640x480 planetary Region of Interest) turns target acquisition on small GoTo mounts effortless compared with the cramped sensor inside our [ZWO ASI662MC planetary camera review](/planetary-viewing/zwo-asi662mc-planetary-camera-review/).",
+        "Just remember this puck lacks active Peltier TEC cooling. During 30-second summer sub-exposures at 75 degrees Fahrenheit ambient, thermal dark current accumulates noticeably faster than on a cooled ASI585MC Pro or ASI533MC Pro, requiring dark-frame calibration or dithering to keep deep-sky backgrounds silky smooth."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "ZWO ASI585MC",
+      "brand": "ZWO",
+      "badge": "Best All-Rounder Lunar & EAA",
+      "apertureSpec": "Sony IMX585 1/1.2\" (11.13 x 6.26mm)",
+      "focalSpec": "2.9 µm Pixels / 8.3 MP (4K)",
+      "opticalType": "Uncooled Color STARVIS 2 CMOS",
+      "weightOrMount": "USB 3.0 + ST4 / 47 fps Full 4K",
+      "priceTier": "$$$",
+      "bestFor": "Observers wanting one camera for full-disk lunar sections, planetary lucky imaging, and ASIAIR EAA",
+      "summary": "The ZWO ASI585MC stands out as the rare astronomy camera equally comfortable capturing 200 fps Jupiter AVI streams and 30-second EAA live stacks of the Whirlpool Galaxy. Its expansive 1/1.2-inch Sony IMX585 sensor frames nearly four times the area of traditional 1/2.8-inch planetary chips, cutting tedious lunar mosaic stitching down dramatically and making manual target centering on Dobsonian or Alt-Az mounts far less frustrating. Zero amp glow keeps uncooled 15-to-60-second frames clean in the corners, while HCG mode drops read noise down to ~0.7–0.8 e- alongside generous 40k–47k e- full-well headroom. Compared directly against the Svbony SV705C using the exact same IMX585 silicon, ZWO costs slightly more yet unlocks seamless plug-and-play control inside ZWO's ASIAIR ecosystem, includes a wide-angle 2.5mm all-sky lens, and commands top resale value. Just budget ~$25 for a separate 1.25-inch UV/IR cut filter for true RGB color.",
+      "pros": [
+        "Large 1/1.2-inch 4K IMX585 sensor simplifies lunar framing and EAA wide views",
+        "Zero amp glow plus sub-1e- HCG read noise excels in live stacking",
+        "Native plug-and-play compatibility with ASIAIR, SharpCap, and FireCapture"
+      ],
+      "cons": [
+        "Uses an AR clear window—must buy a 1.25-inch UV/IR cut filter separately",
+        "Uncooled body requires dark frames in warm weather for multi-minute DSO stacks"
+      ],
+      "queryUS": "ZWO ASI585MC astronomy camera",
+      "queryES": "ZWO ASI585MC camara astronomia"
+    },
+    {
+      "name": "Svbony SV705C (IMX585)",
+      "brand": "Svbony",
+      "badge": "Best Budget IMX585 Clone",
+      "apertureSpec": "Sony IMX585 1/1.2\" (11.2 x 6.3mm)",
+      "focalSpec": "2.9 µm Pixels / 8.3 MP (4K)",
+      "opticalType": "Uncooled Color STARVIS 2 CMOS",
+      "weightOrMount": "USB 3.0 + 512MB DDR3 Buffer",
+      "priceTier": "$$",
+      "bestFor": "Windows laptop shooters using SharpCap or N.I.N.A. who want IMX585 performance for less",
+      "summary": "Built around the exact same 1/1.2-inch Sony IMX585 STARVIS 2 sensor as ZWO's flagship uncooled camera, the Svbony SV705C gives laptop-based imagers identical 2.9-micron pixel sensitivity, 4K lunar reach, and zero-amp-glow performance at a meaningfully lower street price. Svbony even packs a 512MB DDR3 image buffer onboard to prevent dropped frames over busy laptop USB buses during high-speed planetary capture, plus standard M42 and 1.25-inch adapters ready for SharpCap, FireCapture, or N.I.N.A. via ASCOM drivers. So why doesn't everyone skip the ZWO? Two practical reasons: first, Svbony cameras cannot run inside ZWO's popular ASIAIR Wi-Fi controller box, locking you into a laptop or third-party mini-PC running Stellarmate/N.I.N.A.; second, its protective window also passes NIR light requiring an external UV/IR filter, and ZWO's HCG noise curve stays slightly tighter across extreme gain jumps.",
+      "pros": [
+        "Identical 1/1.2-inch IMX585 STARVIS 2 silicon at a noticeably lower price",
+        "Onboard 512MB DDR3 memory buffer stabilizes high-framerate USB transfers",
+        "Zero amp glow makes SharpCap EAA live stacking effortless on Windows PCs"
+      ],
+      "cons": [
+        "Incompatible with ZWO ASIAIR controllers—requires laptop or mini-PC",
+        "Slightly coarser low-gain read noise behavior and basic bundled accessory kit"
+      ],
+      "queryUS": "Svbony SV705C IMX585 camera",
+      "queryES": "Svbony SV705C IMX585 camara"
+    },
+    {
+      "name": "ZWO ASI662MC",
+      "brand": "ZWO",
+      "badge": "Best Budget Planetary Specialist",
+      "apertureSpec": "Sony IMX662 1/2.8\" (5.56 x 3.13mm)",
+      "focalSpec": "2.9 µm Pixels / 2.1 MP (1080p)",
+      "opticalType": "Uncooled Color STARVIS 2 CMOS",
+      "weightOrMount": "USB 3.0 + ST4 / 107 fps Full HD",
+      "priceTier": "$",
+      "bestFor": "Dedicated Jupiter, Saturn, and Mars imagers on a tight budget who don't need wide 4K fields",
+      "summary": "Sharing the exact same 2.9-micron pixel pitch and STARVIS 2 zero-amp-glow technology as the ASI585MC, the ZWO ASI662MC essentially crops that architecture down to a compact 1/2.8-inch (1920 x 1080) 2.1-megapixel frame—slashing retail cost roughly in half. When photographing Jupiter or Saturn, you always crop down to a tiny 640x480 pixel Region of Interest anyway to push USB 3.0 frame rates past 150 fps, meaning planetary resolution per pixel is virtually indistinguishable from the pricier ASI585MC at identical f/15 Barlow sampling. The compromise hits hard only outside planets: on the full Moon, deep-sky EAA nebulae, or untracked Dobsonians, its 5.56 x 3.13 mm sensor shows less than a third of the ASI585MC's sky footprint—demanding far more careful target centering and four times as many mosaic panels for wide lunar landscapes.",
+      "pros": [
+        "Identical 2.9-micron STARVIS 2 planetary detail at roughly half the price",
+        "Fast 107 fps full-frame 1080p output and ultra-low ~0.8e- HCG read noise",
+        "Zero amp glow also doubles as a superb autoguider or compact EAA sensor"
+      ],
+      "cons": [
+        "Small 1/2.8-inch sensor makes finding targets on manual Dobsonians harder",
+        "Requires multi-panel mosaics for wide lunar craters and large deep-sky nebulae"
+      ],
+      "queryUS": "ZWO ASI662MC planetary camera",
+      "queryES": "ZWO ASI662MC camara planetaria"
+    },
+    {
+      "name": "ZWO ASI678MC",
+      "brand": "ZWO",
+      "badge": "Best Native f/10 SCT Camera",
+      "apertureSpec": "Sony IMX678 1/1.8\" (7.68 x 4.32mm)",
+      "focalSpec": "2.0 µm Pixels / 8.3 MP (4K)",
+      "opticalType": "Uncooled Color STARVIS 2 CMOS",
+      "weightOrMount": "USB 3.0 / 47.5 fps Full 4K",
+      "priceTier": "$$",
+      "bestFor": "f/10 SCT and f/12 Maksutov owners wanting critical planetary sampling without a Barlow lens",
+      "summary": "The ZWO ASI678MC replaces 2.9-micron pixels with finer 2.0-micron pixels across a mid-sized 1/1.8-inch 4K Sony IMX678 STARVIS 2 sensor. Using the 5x pixel-pitch sampling rule (`5 x 2.0 = f/10`), the ASI678MC hits critical planetary resolution natively at the back of an f/10 Celestron Schmidt-Cassegrain or f/12 Maksutov—saving you from buying, balancing, and focusing extra Barlow glass in the optical train. On f/5 Newtonians or wide refractors, it pairs cleanly with a standard 2x Barlow rather than demanding 3x magnification. Stacked against the ASI585MC, however, the ASI678MC packs roughly half the sensor area (`8.86 mm` vs `12.84 mm` diagonal) and drops full-well capacity down to ~11.27k e-—causing bright stars and lunar peaks to saturate much faster during EAA live stacking.",
+      "pros": [
+        "2.0-micron pixels match f/10 SCTs and f/12 Maksutovs natively without a Barlow",
+        "Crisp 4K 8.3 MP resolution with zero amp glow and high NIR sensitivity",
+        "Costs less than the larger ASI585MC while maintaining 4K pixel count"
+      ],
+      "cons": [
+        "Low ~11.27k e- full-well depth saturates bright highlights faster in EAA",
+        "Smaller 1/1.8-inch field frames significantly less sky than the IMX585"
+      ],
+      "queryUS": "ZWO ASI678MC astronomy camera",
+      "queryES": "ZWO ASI678MC camara astronomia"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Pick Between the ASI585MC, SV705C, ASI662MC, and ASI678MC",
+    "paragraphs": [
+      "Start with your telescope's native focal ratio and primary target list. If you shoot Jupiter, Saturn, and Mars exclusively through an f/10 SCT or f/12 Maksutov and want to skip Barlow lenses, the 2.0-micron ZWO ASI678MC hits optimal sampling straight out of the box—or pick the budget ZWO ASI662MC with a simple 2x Barlow on f/6 Dobsonians. If you also want sweeping 4K lunar views and effortless target acquisition, stepping up to the 1/1.2-inch IMX585 sensor pays off immediately.",
+      "Next, weigh software ecosystem lock-in before choosing between the ZWO ASI585MC and Svbony SV705C. Both share identical Sony IMX585 STARVIS 2 performance on optical benches, yet only the ZWO works with ASIAIR Wi-Fi field boxes—a decisive convenience if you hate hauling laptops onto damp grass. Laptop shooters running SharpCap, FireCapture, or N.I.N.A. save cleanly with the SV705C and gain its 512MB DDR3 buffer.",
+      "Finally, budget two small accessories on day one so your first session succeeds. Add a 1.25-inch UV/IR cut filter so planetary colors stay neutral rather than washing pink from infrared bleed, and grab a Bahtinov mask or electronic focuser—at 2.0 to 2.9 microns per pixel, even a quarter-millimeter of focus drift turns Jupiter's Great Red Spot soft."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does the ZWO ASI585MC need a UV/IR cut filter?",
+      "answer": "Yes, for normal color planetary and EAA imaging. The uncooled ASI585MC ships with a clear AR protective glass window, and its STARVIS 2 sensor remains sensitive past 850 nm infrared—so without a 1.25-inch UV/IR cut filter, stars bloat slightly and planets pick up a reddish-magenta tint."
+    },
+    {
+      "question": "Can you use the ZWO ASI585MC for deep-sky astrophotography?",
+      "answer": "Yes, for Electronically Assisted Astronomy (EAA) live stacking and short 10-to-60-second uncooled exposures on bright nebulae, clusters, and galaxies. Because it has zero amp glow and sub-1e- HCG read noise, it performs surprisingly well—though long summer exposures benefit from dark frames or upgrading to the cooled ASI585MC Pro."
+    },
+    {
+      "question": "Is the ZWO ASI585MC better than the ASI662MC for beginners?",
+      "answer": "Yes, if your budget allows it. Both share identical 2.9-micron pixel resolution on planets, yet the ASI585MC's 3.5x larger sensor area makes finding targets, framing full lunar craters, and dabbling in deep-sky EAA vastly easier for first-time imagers."
+    },
+    {
+      "question": "What Barlow lens works best with the ZWO ASI585MC?",
+      "answer": "Match your telescope's focal ratio to roughly f/14.5 (five times the 2.9-micron pixel size). Use a 1.5x or 2x Barlow on an f/10 Schmidt-Cassegrain, a 2x to 2.5x Barlow on an f/6 Dobsonian, and a 3x Barlow on fast f/4.5–f/5 Newtonians."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "move-shoot-move-tridaptor-phone-adapter-review",
+    "smartphone-astrophotography-through-eyepiece-guide",
+    "zwo-asi662mc-planetary-camera-review",
+    "best-astronomy-binoculars-for-stargazing"
+  ],
+  "amazonBrandsModels": [
+    "ZWO ASI585MC",
+    "Svbony SV705C (IMX585)",
+    "ZWO ASI662MC",
+    "ZWO ASI678MC"
+  ],
+  "amazonProductFocus": "ZWO ASI585MC, Svbony SV705C (IMX585), ZWO ASI662MC, and ZWO ASI678MC"
+}

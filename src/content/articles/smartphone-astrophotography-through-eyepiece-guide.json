@@ -1,0 +1,182 @@
+{
+  "id": 101,
+  "type": "informational",
+  "cluster": "planetary-viewing",
+  "slug": "smartphone-astrophotography-through-eyepiece-guide",
+  "primaryKeyword": "how to take pictures through a telescope with phone",
+  "secondaryKeywords": [
+    "afocal digiscoping exposure iso",
+    "lock focus iphone moon telescope",
+    "stop washed out white moon photo",
+    "3 axis phone alignment tips"
+  ],
+  "title": "Smartphone Astrophotography Through an Eyepiece Guide",
+  "metaDescription": "Stop overexposed white blobs: dial in manual ISO, fast 1/250s lunar shutter speeds, 3-second timers, and 3-axis exit-pupil centering on iPhone and Android.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "move-shoot-move-tridaptor-phone-adapter-review",
+    "best-planetary-astronomy-cameras",
+    "best-smartphone-telescope-adapters",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Celestron NexYZ 3-Axis Universal Adapter",
+    "Move Shoot Move Tridaptor 3-Axis Metal",
+    "Celestron Variable Polarizing Moon Filter"
+  ],
+  "wordCount": 1406,
+  "readTimeMinutes": 7,
+  "directAnswer": "To take sharp smartphone photos through a telescope eyepiece, clamp your phone on a rigid 3-axis adapter so the main 1x lens sits squarely at the eyepiece's exit pupil, turn off Night Mode and Auto Macro, lock manual focus to infinity, and drop exposure manually (ISO 50–100 at 1/250s to 1/500s for the Moon) using a 3-second timer or Bluetooth shutter.",
+  "keyTakeaways": [
+    "Handholding a phone over an eyepiece fails because X, Y, and Z exit-pupil shifts within 1 millimeter cause instant blackouts and vignetting.",
+    "Default camera apps meter the black sky around the Moon or Jupiter, blowing highlights into a featureless white disc unless you drop ISO and shutter speed manually.",
+    "Disable Apple/Android 'Auto Macro' lens switching, or your phone will jump between the main 1x sensor and ultra-wide lens every time you move near the glass.",
+    "For Jupiter and Saturn, shoot 4K 60fps video through a 9mm–12mm eyepiece and stack frames rather than snapping single still photos."
+  ],
+  "comparisonTable": {
+    "caption": "Starting Manual Smartphone Camera Settings by Afocal Telescope Target",
+    "headers": [
+      "Target",
+      "Eyepiece Range",
+      "ISO Setting",
+      "Shutter Speed",
+      "Capture Technique"
+    ],
+    "rows": [
+      [
+        "Crescent / Quarter Moon",
+        "20mm–25mm (full disk)",
+        "ISO 50–100",
+        "1/125s to 1/250s",
+        "Single RAW still + 3-sec timer"
+      ],
+      [
+        "Full Moon / Terminator Close-Up",
+        "9mm–15mm (high power)",
+        "ISO 50–64",
+        "1/320s to 1/640s",
+        "Single shot + polarizing Moon filter"
+      ],
+      [
+        "Jupiter & Galilean Moons",
+        "8mm–12mm (150x–200x)",
+        "ISO 100–250",
+        "1/60s to 1/125s",
+        "4K 60fps video (30–60s) + lucky stack"
+      ],
+      [
+        "Saturn & Cassini Division",
+        "8mm–10mm (160x–220x)",
+        "ISO 250–400",
+        "1/30s to 1/60s",
+        "4K 60fps video + manual white balance"
+      ],
+      [
+        "Orion Nebula (M42) / Clusters",
+        "25mm–32mm (bright exit pupil)",
+        "ISO 1600–3200",
+        "1s to 4s (tracking mount)",
+        "ProRAW / NightCap long exposure"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "afocal-exit-pupil-and-3-axis-alignment",
+      "heading": "Why Handholding Fails: Matching Your Phone Lens to the Eyepiece Exit Pupil",
+      "paragraphs": [
+        "Shooting through an eyepiece—known optically as afocal digiscoping—places a tiny camera lens directly behind the telescope's exit pupil, the bright disk of light hovering a few millimeters above the eyepiece glass. On a 25mm low-power eyepiece in an f/8 scope, that exit pupil measures roughly 3.1mm across; on a 9mm planetary eyepiece, it shrinks to a tiny 1.1mm pinhole. Shifting your phone left, right, closer, or farther by just 1.5mm clips the beam and drops crescent shadows across your screen.",
+        "That microscopic sweet spot explains why a precision X-Y-Z bracket from our roundup of [best smartphone telescope adapters](/planetary-viewing/best-smartphone-telescope-adapters/) transforms your success rate overnight. Start in daylight on a distant chimney or treetop using a 25mm eyepiece: dial X and Y until the bright circular disk centers cleanly, then adjust the Z-axis depth knob until the circular field stop expands to fill the screen with crisp, sharp edges."
+      ],
+      "bullets": [
+        "Always remove bulky wallet phone cases so the camera glass sits flat and reaches Z-axis eye relief easily.",
+        "Check which lens is active on multi-camera phones by covering the 1x main lens briefly with a fingertip before clamping."
+      ]
+    },
+    {
+      "id": "stopping-lens-switching-and-locking-focus",
+      "heading": "Disabling Auto Macro, Locking Infinity Focus, and Taming Multi-Camera Phones",
+      "paragraphs": [
+        "Modern iPhones and Samsung Galaxy flagships sabotage telescope photography automatically by activating 'Macro Mode' whenever an object sits within an inch of the phone—forcing the software to switch away from your sharp main 1x wide sensor onto the dimmer ultra-wide camera. Before mounting your phone, toggle off Macro Control (or Lock Camera) inside your camera settings, or use a manual astronomy app like ProCamera, NightCap, or Open Camera to lock strictly onto the 1x main sensor.",
+        "Next, stop autofocus from hunting endlessly across crater rims. Tap and hold on the Moon—or better yet, switch to manual focus slider mode—and set phone focus to infinity (or slightly short of infinity depending on your prescription vision), then bring the image to razor sharpness using the telescope's mechanical focuser knob. Never rely on the phone's autofocus motor to chase telescope focal travel."
+      ]
+    },
+    {
+      "id": "manual-iso-shutter-to-fix-white-moon",
+      "heading": "Fixing Overexposed White Blobs: Manual ISO, Fast Shutter Speeds, and Moon Filters",
+      "paragraphs": [
+        "Point an automatic phone camera at the Moon through a telescope and the phone meters the surrounding black sky, cranking ISO up to 1600 and exposure down to 1/15 second. The result is an ugly, clipped white lightbulb with zero crater rays. Because the Moon is sunlit gray rock, it behaves like a daytime landscape subject: drop ISO manually to 50 or 100 and speed up the shutter to 1/250s–1/500s until bright Tycho ejecta rays retain subtle gray texture.",
+        "If your native camera app lacks full shutter control and still washes out the full Moon, tap the screen and slide the exposure compensation sun icon all the way down—or thread a Celestron Variable Polarizing Moon Filter onto your eyepiece barrel. Dialing down light transmission to 15%–25% lets automatic phone metering settle naturally into crisp, high-contrast exposure without blowing highlights."
+      ]
+    },
+    {
+      "id": "zero-shake-capture-and-lucky-video-imaging",
+      "heading": "Zero-Shake Triggers and 4K Video Stacking for Jupiter and Saturn",
+      "paragraphs": [
+        "At 150x magnification on an 8-inch telescope, tapping your phone's glass shutter button vibrates the entire optical tube assembly for two full seconds—turning crisp Copernicus crater walls into motion-blurred oatmeal. Set a 3-second or 10-second self-timer, trigger the shutter using wired headphones, a smartwatch remote, or a $10 Bluetooth clicker, and keep your hands completely off the tripod while the shutter fires.",
+        "When moving from the Moon to tiny, shimmering targets like Jupiter and Saturn, ditch single still photos altogether. Switch your phone to 4K 60fps video, drop exposure manually until Jupiter's two dark equatorial belts appear clearly on screen instead of a white marble, and record 30 to 45 seconds as the planet drifts across the eyepiece. Feeding that short clip into free stacking tools like AutoStakkert! or PlanetarySystemStacker extracts crisp details—though dedicated sensors covered in our [best planetary astronomy cameras](/planetary-viewing/best-planetary-astronomy-cameras/) guide still win for serious detail."
+      ]
+    },
+    {
+      "id": "deep-sky-limits-and-eyepiece-selection",
+      "heading": "What Eyepieces Work Best—and Realistic Limits for Nebulae and Galaxies",
+      "paragraphs": [
+        "Not every eyepiece plays nicely with smartphone glass. Avoid cramped 4mm to 6mm Plössls with 5mm of eye relief, because their recessed exit pupil forces your phone lens into the metal bezel and causes severe circular vignetting. Instead, pick 15mm to 25mm wide-field oculars with 15mm to 20mm of eye relief and fold-down or twist-up eyecups so the phone camera sits right at the optical exit plane.",
+        "Keep expectations realistic on faint deep-sky targets. Unlike the bright Moon or planets, galaxies like Andromeda (M31) require 2-to-10-second exposures at ISO 1600–3200 using dedicated long-exposure apps—which streaks stars within two seconds unless your telescope rides on a motorized tracking mount. Still, on bright open clusters like the Pleiades (M45) or the Orion Nebula's Trapezium core (M42), a steady 3-second tracked phone exposure captures genuine nebula glow right from a suburban backyard."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Move Shoot Move Tridaptor 3-Axis Metal",
+      "brand": "Move Shoot Move",
+      "badge": "Best Rigid Alignment",
+      "reason": "Eliminates plastic flex and eyepiece droop with CNC aluminum rails and smooth X-Y-Z micro-gears that hold tiny planetary exit pupils dead-center.",
+      "specs": [
+        "All-Metal CNC Aluminum 3-Axis Frame",
+        "Fits 22mm–62mm Eyepiece Outer Diameters",
+        "Supports Heavy Pro Max Phones Without Sag"
+      ],
+      "queryUS": "Move Shoot Move Tridaptor 3-axis smartphone adapter",
+      "queryES": "Move Shoot Move Tridaptor adaptador movil 3 ejes"
+    },
+    {
+      "name": "Celestron Variable Polarizing Moon Filter",
+      "brand": "Celestron",
+      "badge": "Anti-Glare Exposure Control",
+      "reason": "Rotates smoothly between 1% and 40% light transmission so automatic phone cameras stop blowing out full-Moon craters into pure white.",
+      "specs": [
+        "1.25-Inch Dual Polarizing Glass Elements",
+        "Stepless 1%–40% Transmission Dial",
+        "Preserves Neutral Gray Lunar Color Balance"
+      ],
+      "queryUS": "Celestron Variable Polarizing Filter 1.25 inch",
+      "queryES": "Celestron filtro polarizador variable luna 1.25"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my iPhone switch cameras and go black near the telescope eyepiece?",
+      "answer": "Apple's Auto Macro feature detects the eyepiece bezel inches away and switches from the main 1x lens to the ultra-wide sensor, which immediately falls out of alignment with your adapter. Turn on 'Macro Control' in iPhone Camera settings and tap the yellow flower icon off, or use a manual app like NightCap to lock the 1x lens."
+    },
+    {
+      "question": "Can I take photos of the Milky Way or nebulae through a Dobsonian with my phone?",
+      "answer": "You can capture the bright core of the Orion Nebula (M42) and bright star clusters with 1-to-2-second exposures at ISO 3200, though stars quickly blur into short trails without motorized tracking. Faint spiral arms and dim nebulae need either a motorized tracking mount or a dedicated smart telescope."
+    },
+    {
+      "question": "Should I use digital zoom on my phone camera when taking pictures of Jupiter?",
+      "answer": "Avoid pinching to 5x or 10x digital zoom, which merely crops pixels and boosts compression noise. Instead, use a higher-power 8mm to 10mm eyepiece (or a 2x Barlow lens with a 20mm eyepiece) to deliver true optical magnification onto your main 1x camera sensor, keeping raw resolution intact."
+    },
+    {
+      "question": "What is the best eyepiece focal length for beginner smartphone Moon photos?",
+      "answer": "Start with a 20mm or 25mm eyepiece offering at least 15mm of eye relief. It creates a generous 2.5mm to 4mm exit pupil that aligns effortlessly with your phone lens, frames the entire lunar disk with room to spare, and forgives slight tripod breeze far better than high-power 6mm oculars."
+    }
+  ],
+  "amazonProductFocus": "Move Shoot Move Tridaptor 3-Axis Metal, Celestron NexYZ 3-Axis Universal Adapter, and Celestron Variable Polarizing Moon Filter"
+}

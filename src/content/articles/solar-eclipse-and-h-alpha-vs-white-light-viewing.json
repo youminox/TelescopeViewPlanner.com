@@ -1,0 +1,175 @@
+{
+  "id": 158,
+  "type": "informational",
+  "cluster": "planetary-viewing",
+  "slug": "solar-eclipse-and-h-alpha-vs-white-light-viewing",
+  "primaryKeyword": "white light vs hydrogen alpha solar telescope",
+  "secondaryKeywords": [
+    "view solar prominences filaments",
+    "solar eclipse telescope filter timing",
+    "coronado lunt vs white light",
+    "totality remove filter rule"
+  ],
+  "title": "Solar Viewing: White-Light Filters vs Hydrogen-Alpha",
+  "metaDescription": "Compare affordable white-light photosphere filters (sunspots & eclipses) against dedicated Hydrogen-alpha chromosphere scopes (solar flares & prominences).",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 1478,
+  "readTimeMinutes": 7,
+  "directAnswer": "White-light solar filters (OD 5.0 film, glass, or Herschel wedges) cost under $100 and show the Sun's bright photosphere—revealing dark sunspots, limb darkening, and all partial phases of a solar eclipse. Dedicated Hydrogen-alpha telescopes use precision Fabry-Perot etalons centered at 656.28 nm to isolate the outer chromosphere, exposing dynamic magnetic prominences, surface filaments, and solar flares.",
+  "keyTakeaways": [
+    "White-light OD 5.0 aperture filters attenuate 99.999% of broadband sunlight safely, making them ideal for crisp sunspot umbrae and partial solar eclipses.",
+    "Solar prominences and flaring surface filaments only appear through dedicated 0.5–0.7 Å Hydrogen-alpha telescopes—no screw-on eyepiece or camera H-alpha nebula filter can show them.",
+    "During a total solar eclipse, white-light filters must stay locked over every optic throughout all partial phases and be removed only during 100% totality.",
+    "Never point an unfiltered optical finder scope at the Sun or use vintage screw-in eyepiece 'Sun' filters, which crack violently under concentrated focal heat."
+  ],
+  "comparisonTable": {
+    "caption": "White-Light Photosphere Filters vs. Dedicated Hydrogen-Alpha Chromosphere Optics",
+    "headers": [
+      "Solar Filter System",
+      "Target Solar Layer",
+      "Passband / Attenuation",
+      "Visible Features",
+      "Cost & Optics Compatibility"
+    ],
+    "rows": [
+      [
+        "OD 5.0 AstroSolar Film Cap",
+        "Photosphere (surface)",
+        "Broadband 0.001% (ND 5)",
+        "Sunspots, faculae, granulation, eclipses",
+        "$25–$85; fits almost any telescope"
+      ],
+      [
+        "Coated Glass Aperture Filter",
+        "Photosphere (surface)",
+        "Broadband 0.001% (ND 5)",
+        "Orange/white disk, sunspots, partial eclipses",
+        "$60–$160; slightly softer than film at high power"
+      ],
+      [
+        "Solar Herschel Wedge (1.25\"/2\")",
+        "Photosphere (surface)",
+        "95% light dumped + ND 3.0",
+        "Razor-sharp rice-grain granulation & umbrae",
+        "$220–$450; refractors only (no reflectors/SCTs)"
+      ],
+      [
+        "Dedicated H-Alpha Scope (Lunt/Coronado)",
+        "Chromosphere (atmosphere)",
+        "0.5–0.7 Å at 656.28 nm",
+        "Limb prominences, active filaments, flares",
+        "$850–$3,500+; complete integrated solar tube"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "photosphere-vs-chromosphere-solar-layers",
+      "heading": "Photosphere vs. Chromosphere: Why Two Filter Worlds Exist",
+      "paragraphs": [
+        "Most first-time solar observers assume an expensive Hydrogen-alpha telescope is simply a higher-contrast version of a $50 eclipse filter. In reality, white-light filters and Hydrogen-alpha scopes observe two completely separate physical layers of the Sun separated by thousands of miles of superheated plasma. White-light optics capture broadband visible wavelengths coming straight from the brilliant ~5,800 K photosphere, where intense convective energy reveals dark magnetic sunspot groups, bright edge faculae, and subtle rice-grain granulation.",
+        "Floating immediately above that dazzling photosphere sits the tenuous chromosphere, glowing predominantly in narrow deep-red Hydrogen-alpha emission at 656.28 nanometers. Because the photosphere shines thousands of times brighter than the chromosphere, broadband filters drown prominences out completely. Only a narrowband Fabry-Perot etalon passing less than 0.7 Angstroms (`0.07` nanometers) of light—roughly 100 times narrower than deep-sky nebula H-alpha glass—can strip away photospheric glare to reveal looping prominences leaping off the solar limb."
+      ]
+    },
+    {
+      "id": "white-light-film-glass-and-herschel-wedges",
+      "heading": "White-Light Filters and Herschel Wedges for Sunspots and Granules",
+      "paragraphs": [
+        "For sunspot tracking, outreach, and solar eclipses, full-aperture OD 5.0 film such as Baader AstroSolar Safety Film delivers optical quality unmatched by inexpensive tinted glass. Because precision-coated thin polymer film creates virtually zero wavefront distortion, a well-collimated 102mm refractor or 8-inch reflector capped with an off-axis or full-aperture film cell cleanly resolves delicate penumbral filaments around sunspot cores whenever daytime thermal currents settle—especially in crisp morning air before asphalt roofs heat up.",
+        "Refractor owners dedicated to high-magnification photosphere scrutiny can step up to a Herschel wedge (solar prism) mounted in the focuser. Instead of blocking energy out front, an uncoated glass prism reflects 4.6% of incoming light toward a mandatory internal ND 3.0 filter and polarizing stage while venting 95% of solar heat harmlessly out the rear heat sink. That zero-front-obstruction path yields remarkable granulation contrast on 80mm to 120mm refractors, though Herschel wedges must never be inserted into reflectors or Schmidt-Cassegrains whose secondary mirrors would overheat and melt."
+      ],
+      "bullets": [
+        "Visual solar filters require Optical Density 5.0 (ND 5, 1/100,000th transmission); OD 3.8 film is strictly photographic-only and unsafe for your eyes.",
+        "Test collimation at night first on steady stars—tools in our [collimation guide](/filters-accessories/best-laser-and-cheshire-collimation-tools/) keep sunspot penumbrae razor sharp by day."
+      ]
+    },
+    {
+      "id": "hydrogen-alpha-etalons-and-prominences",
+      "heading": "How Narrowband Etalons Reveal Solar Prominences and Flares",
+      "paragraphs": [
+        "Peering through a 40mm to 60mm dedicated Hydrogen-alpha telescope—such as models from Lunt or Coronado—transforms a calm white ball into a churning magnetic furnace within seconds. Tiny air-spaced or solid-mica glass plates inside the optical path create constructive optical interference exclusively around 656.28 nm while rejecting neighboring wavelengths, paired with an Energy Rejection Filter (ERF) up front and a tuned blocking filter inside the diagonal.",
+        "Rotating the pressure-tuner knob or tilt wheel shifts the passband subtly across the Doppler-broadened H-alpha line. One angle accentuates tall plasma arches erupting along the solar rim; a slight turn reveals dark, snakelike filaments winding across the disk and brilliant white-hot active plages near magnetic sunspots. Adding a second 'double-stack' etalon tightens the bandpass from ~0.7 Å down to ~0.5 Å, dramatically darkening the background chromosphere and making surface texture pop even at modest 40x to 70x magnifications."
+      ]
+    },
+    {
+      "id": "solar-eclipse-timing-and-totality-rules",
+      "heading": "Solar Eclipse Filter Rules: Partial Phases vs. Total Solar Corona",
+      "paragraphs": [
+        "During an annular eclipse or all partial phases of a total solar eclipse, the exposed photosphere remains just as dangerous to human retinas when only 1% of the Sun peeks past the Moon as it does at high noon. Keep ISO 12312-2 / OD 5.0 white-light filters secured tightly with gaffer tape or nylon thumbscrews across every telescope, binocular, smart scope, and camera lens throughout the entire shrinking crescent phase.",
+        "The single exception occurs exclusively inside the path of 100% totality—and never during an annular 'ring of fire' eclipse. The exact second the last diamond-ring bead vanishes and the pearly solar corona blooms around a pitch-black Moon, pull off your white-light solar filter completely to view glowing pink prominences and delicate coronal streamers with the naked eye or low-power binoculars. Set a timer or watch carefully for the brightening chromosphere edge: the moment totality ends and the first bead of photosphere returns, snap the filter firmly back onto the front aperture before looking through any eyepiece."
+      ]
+    },
+    {
+      "id": "solar-safety-protocols-and-afocal-captures",
+      "heading": "Essential Eye-Safety Checks and Capturing the Sun on Your Phone",
+      "paragraphs": [
+        "Inspect every solar filter against a bright indoor lamp before every session—even a pinhole leak in thin film requires an immediate dab of opaque black paint or replacement. Equally critical, always remove or cap optical magnifying finder scopes completely before aiming at the Sun; an uncapped 8×50 finder acts like a burning magnifying glass capable of scorching skin or starting fires inside plastic caps in seconds. Instead, watch your telescope tube's shadow on the ground shrink to a tight circle to center the solar disk safely.",
+        "Once centered through a safe OD 5.0 or H-alpha optic, capturing sharp solar snaps works wonderfully via smartphone digiscoping. Locking your phone squarely over a 15mm to 20mm eyepiece using a solid mount covered in our [Move Shoot Move Tridaptor review](/planetary-viewing/move-shoot-move-tridaptor-phone-adapter-review/) and following exposure tips from our [smartphone eyepiece photography guide](/planetary-viewing/smartphone-astrophotography-through-eyepiece-guide/) freezes crisp sunspot clusters—or switch back after sunset to high-power planetary targets covered in our [observing Mars at opposition guide](/planetary-viewing/observing-mars-at-opposition-polar-caps-guide/)."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Baader AstroSolar Safety Film OD 5.0",
+      "brand": "Baader Planetarium",
+      "badge": "Best Optical White-Light",
+      "reason": "Delivers diffraction-limited, neutral-white photosphere views far sharper than thick tinted glass filters, letting you build a custom taped solar cell for almost any telescope.",
+      "specs": [
+        "Optical Density 5.0 (99.999% Attenuation, ISO 12312-2)",
+        "0.012mm Diffraction-Limited Coated Polymer Film",
+        "Neutral White Color Balance for Sunspots & Granulation"
+      ],
+      "queryUS": "Baader AstroSolar Safety Film OD 5.0 solar filter",
+      "queryES": "Baader AstroSolar filtro solar lamina OD 5.0"
+    },
+    {
+      "name": "ZWO Seestar S50",
+      "brand": "ZWO",
+      "badge": "Smart Eclipse & Sunspot Scope",
+      "reason": "Includes a clip-on white-light solar filter and automated daytime Sun-tracking algorithm, making sunspot timelapses and partial eclipse framing effortless on a phone screen.",
+      "specs": [
+        "50mm f/5 APO Triplet (250mm Focal Length)",
+        "Included Clip-On White-Light Solar Filter",
+        "Automated Solar Find, Track & Time-Lapse App"
+      ],
+      "queryUS": "ZWO Seestar S50 smart telescope solar filter",
+      "queryES": "ZWO Seestar S50 telescopio inteligente filtro solar"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use a deep-sky 7nm H-alpha astrophotography filter to view solar prominences?",
+      "answer": "Never—and trying this visually is extremely dangerous. Deep-sky nebula H-alpha filters pass 3nm to 12nm (30 to 120 Angstroms) and transmit intense infrared heat without OD 5.0 attenuation, blinding your eyes instantly if used on the Sun without full-aperture protection. Solar chromosphere scopes require sub-1-Angstrom (0.07nm) etalons plus dedicated front energy-rejection and blocking filters."
+    },
+    {
+      "question": "Why does the Sun look white through Baader film instead of orange?",
+      "answer": "Space-view sunlight is genuinely white, and Baader AstroSolar film transmits a neutral spectrum rather than adding orange dye. Because human eyes distinguish subtle gray sunspot penumbra gradients and bright white faculae marginally better in neutral monochrome-white, visual purists prefer it—though you can thread a mild yellow or green #58 eyepiece filter safely inside the diagonal if you prefer warm color."
+    },
+    {
+      "question": "Can I put a white-light solar filter on a Dobsonian or Newton reflector safely?",
+      "answer": "Yes, provided the OD 5.0 film or glass filter mounts strictly over the front open aperture of the tube—never near the focuser—and uses a snug friction ring plus safety tape so wind cannot blow it off. For 8-inch or 10-inch reflectors, an off-axis sub-aperture mask holding a 3-inch OD 5.0 window improves daytime thermal steadiness while cutting film cost."
+    },
+    {
+      "question": "Do I need a solar filter during a total solar eclipse if I use a smart telescope?",
+      "answer": "Yes, throughout every partial phase before and after totality, the included white-light filter must stay clipped over the objective lens to protect the CMOS sensor from burning. During 100% totality only, you can remove the filter briefly for corona imaging—then immediately reinstall it seconds before totality ends."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "observing-mars-at-opposition-polar-caps-guide",
+    "move-shoot-move-tridaptor-phone-adapter-review",
+    "smartphone-astrophotography-through-eyepiece-guide",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Baader AstroSolar Safety Film OD 5.0",
+    "Celestron EclipSmart Safe Solar Filter",
+    "ZWO Seestar S50"
+  ],
+  "amazonProductFocus": "Baader AstroSolar Safety Film OD 5.0, Celestron EclipSmart Safe Solar Filter, and ZWO Seestar S50"
+}

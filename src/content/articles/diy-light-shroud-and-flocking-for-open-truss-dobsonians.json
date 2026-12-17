@@ -1,0 +1,171 @@
+{
+  "id": 178,
+  "type": "informational",
+  "cluster": "filters-accessories",
+  "slug": "diy-light-shroud-and-flocking-for-open-truss-dobsonians",
+  "primaryKeyword": "heritage 150p light shroud flocking guide",
+  "secondaryKeywords": [
+    "open tube reflector stray light",
+    "craft foam shroud truss dob",
+    "improve planetary contrast flocking",
+    "flextube light shroud"
+  ],
+  "title": "Light Shrouds & Flocking for Open-Truss Dobsonians",
+  "metaDescription": "Block stray porch lights and double lunar/planetary contrast on collapsible Heritage 130P, Heritage 150P, and Flextube Dobsonians with a 15-minute light.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "best-heavy-duty-alt-azimuth-mounts",
+    "telescope-balancing-and-vibration-damping-guide",
+    "best-reflex-sights-and-raci-finderscopes",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Sky-Watcher Heritage 150P",
+    "Sky-Watcher Flextube 250P",
+    "Celestron Night Vision Red LED"
+  ],
+  "wordCount": 1351,
+  "readTimeMinutes": 6,
+  "directAnswer": "Adding a 15-minute black EVA craft-foam light shroud and matte flocking inside the upper cage transforms open-truss Dobsonians like the Sky-Watcher Heritage 150P and Flextube 250P under suburban skies. Blocking sideways porch and street glare drops the eyepiece background sky floor sharply, boosting planetary contrast, preserving dark adaptation, and slowing dew on the secondary mirror.",
+  "keyTakeaways": [
+    "Open-truss gaps let oblique streetlight and lunar glare enter the focuser directly, washing out faint nebulae and low-contrast Jovian cloud bands.",
+    "A single 2mm–3mm matte black EVA craft-foam sheet wrapped inside the Heritage 150P upper rim still lets the truss collapse cleanly for storage.",
+    "Flocking the bare tube wall directly opposite the focuser eliminates grazing specular glare bouncing straight into high-power eyepieces.",
+    "Shrouds also act as a thermal radiation shield that delays secondary-mirror dewing by 60 to 90 minutes on humid evenings."
+  ],
+  "comparisonTable": {
+    "caption": "Stray-Light Mod Options for Collapsible & Open-Truss Dobsonians",
+    "headers": [
+      "Modification Type",
+      "Best Target Scopes",
+      "Estimated Cost & Time",
+      "Weight Impact",
+      "Primary Optical Benefit"
+    ],
+    "rows": [
+      [
+        "Internal 2mm EVA Foam Shroud",
+        "Heritage 130P / 150P, Virtuoso GTi",
+        "~$6 / 15 minutes",
+        "~1.8 oz (zero sag)",
+        "Blocks side glare; collapses into tube"
+      ],
+      [
+        "Ripstop Nylon / Lycra Sleeve",
+        "Flextube 200P / 250P / 300P",
+        "~$25–$65 / 5 minutes",
+        "~6–10 oz",
+        "Full truss wrap with elastic tensioners"
+      ],
+      [
+        "Adhesive Velvet Flocking Strip",
+        "Inner wall opposite focuser",
+        "~$12 / 20 minutes",
+        "< 1 oz",
+        "Kills grazing internal reflections"
+      ],
+      [
+        "Matte Black Paint on Hardware",
+        "Silver focuser screws & spider bolts",
+        "~$8 / 10 minutes",
+        "Negligible",
+        "Stops bright pinhead glints near Moon"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-open-truss-reflectors-lose-contrast",
+      "heading": "Why Open-Truss Reflectors Leak Stray Light Into Your Eyepiece",
+      "paragraphs": [
+        "Collapsible designs like the Sky-Watcher Heritage 150P and Flextube 250P shrink optical tube length by nearly 40% for trunk transport, yet that open mid-section creates a textbook stray-light trap whenever you observe near neighborhood streetlights, patio bulbs, or a bright quarter Moon. In a closed solid-tube Newtonian, only light entering from the narrow front aperture reaches the primary mirror. On an unshrouded truss scope, off-axis ambient glare enters sideways between the struts, illuminates the glossy black-painted metal wall directly opposite the focuser, and scatters straight down the open drawtube into your eye.",
+        "That stray illumination raises the exit-pupil background floor even through narrow 6mm planetary eyepieces. Instead of seeing coal-black velvet space framing Saturn's rings or crisp festoons along Jupiter's belts, the sky looks milky gray and subtle faint galaxies vanish entirely. Even small silver bolts inside the upper ring or shiny inner edges on [reflex sights and RACI finderscopes](/filters-accessories/best-reflex-sights-and-raci-finderscopes/) catch diagonal rays and throw faint ghost arcs across bright lunar views."
+      ]
+    },
+    {
+      "id": "15-minute-craft-foam-shroud-heritage-150p",
+      "heading": "Building a 15-Minute Craft-Foam Shroud for the Heritage 150P",
+      "paragraphs": [
+        "Skip stretchy fabric sleeves that sag into the light cone on two-strut scopes: 2mm or 3mm matte black EVA craft foam holds a crisp self-supporting cylinder and tucks cleanly inside the Heritage 130P or 150P upper rim so the telescope still collapses completely. Grab one large 12 × 18-inch (for 130P) or 18 × 24-inch (for 150P) EVA foam sheet from any craft aisle, plus sticky-back black Velcro strips or matte black gaffer tape. Measure the inner circumference of the upper cage rim, add roughly 1.5 inches for overlap, and trim the height so it slides ~1.5 inches down into the lower tube without blocking the primary mirror clips.",
+        "Before taping the seam permanently, test-fit the foam cylinder inside the upper ring and mark the small notch where the helical focuser barrel and truss-locking knob pass through. Cut a neat U-shaped relief around the focuser boss with sharp scissors, tape the overlap seam smoothly on the outside, and secure two tiny Velcro tabs inside the upper rim. Keep an eye on front-end balance when adding any shroud or heavy eyepiece—check our [telescope balancing and vibration damping guide](/filters-accessories/telescope-balancing-and-vibration-damping-guide/) if your altitude tension feels light, or if you mount a compact tube onto one of the [heavy-duty alt-azimuth mounts](/filters-accessories/best-heavy-duty-alt-azimuth-mounts/)."
+      ],
+      "bullets": [
+        "Heritage 130P shroud height: ~10.5 inches (circumference ~17.5 inches + 1.5-inch overlap).",
+        "Heritage 150P shroud height: ~12.5 inches (circumference ~20.0 inches + 1.5-inch overlap)."
+      ]
+    },
+    {
+      "id": "flextube-shrouds-and-stretchy-sleeves",
+      "heading": "Sizing Shrouds for Larger Sky-Watcher Flextube 250P Dobsonians",
+      "paragraphs": [
+        "Once you step up to a three-strut 10-inch Sky-Watcher Flextube 250P (1200mm focal length), craft foam sheets become too narrow and flimsy across the longer 17-inch open gap. Instead, full-size Flextube observers use tailored ripstop nylon or matte black spandex/lycra sleeves fitted with internal fiberglass hoops or sewn elastic channels that hug both the lower steel tube and upper secondary cage tightly. Always confirm the fabric stays stretched taut outside the three truss poles so wind gusts cannot push material inward into the optical light cone.",
+        "Whenever installing or removing a tight elastic shroud on a Flextube, pull the telescope back to a 45-degree angle rather than straight overhead so dropped clips never fall down onto the primary mirror. Use a dim Celestron Night Vision Red LED flashlight during setup so your dark-adapted pupils stay wide open before resuming deep-sky sweeps."
+      ]
+    },
+    {
+      "id": "flocking-opposite-the-focuser-safely",
+      "heading": "Flocking Inside the Upper Cage Without Shedding Lint on Your Mirror",
+      "paragraphs": [
+        "Even with an outer shroud installed, factory matte black enamel inside Newtonian tubes reflects up to 8%–12% of grazing light at shallow angles—visible immediately when you look down the empty focuser tube in daylight and spot a bright sheen directly across from the drawtube. Lining that opposite inner wall and the rear edge of the secondary holder with self-adhesive black velvet flocking paper (such as Protostar or black craft adhesive velour) drops stray specular bounce close to zero.",
+        "Safe installation takes ten minutes if you protect your optics first: collapse or lay the tube horizontally on a clean bed, cover the primary mirror face gently with clean lint-free tissue or cap the lower tube entirely, and vigorously brush the cut flocking sheet with a sticky lint roller three times before peeling the backing. Press the velvet cleanly opposite the focuser, dab flat-black model paint onto any bright silver spider nuts, and verify alignment afterward using [laser or Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/)."
+      ]
+    },
+    {
+      "id": "dew-protection-and-thermal-tradeoffs",
+      "heading": "Hidden Bonus: Secondary Dew Delay and Thermal Equilibration",
+      "paragraphs": [
+        "Beyond dark-sky contrast, an enclosed shroud pays an unexpected dividend on damp autumn and spring nights: it shields the exposed secondary mirror and thin truss air column from radiating heat straight into open sky. Unshrouded Heritage 150P and Flextube mirrors frequently fog over an hour sooner than closed solid tubes because the tiny diagonal glass chills rapidly below local dew point.",
+        "Meanwhile, wrapping a lightweight foam cylinder around the open section barely slows primary mirror cooldown, provided you let the telescope acclimate outdoors for 15 to 20 minutes collapsed—or leave the rear primary cell vented to ambient air—before sealing the shroud seam for high-power planetary viewing."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Sky-Watcher Heritage 150P",
+      "brand": "Sky-Watcher",
+      "badge": "Top Compact Truss Mod Platform",
+      "reason": "Its 150mm f/5 parabolic mirror gains dramatic suburban planetary and deep-sky contrast once fitted with an internal 2mm EVA craft-foam shroud.",
+      "specs": [
+        "150mm (5.9-in) Parabolic Primary Mirror",
+        "750mm Focal Length (f/5) Collapsible Truss",
+        "16.5 lb Total Tabletop Dobsonian Weight"
+      ],
+      "queryUS": "Sky-Watcher Heritage 150P tabletop Dobsonian telescope",
+      "queryES": "Sky-Watcher Heritage 150P telescopio Dobson"
+    },
+    {
+      "name": "Sky-Watcher Flextube 250P",
+      "brand": "Sky-Watcher",
+      "badge": "Best 10-Inch Collapsible Light Bucket",
+      "reason": "Pairs deep 10-inch spiral-galaxy light grasp with a three-strut collapsible frame that accepts full-wrap nylon or lycra shrouds seamlessly.",
+      "specs": [
+        "254mm (10-in) Parabolic Pyrex Primary Mirror",
+        "1200mm Focal Length (f/4.7)",
+        "2-Inch Crayford Focuser + 9x50 Finder"
+      ],
+      "queryUS": "Sky-Watcher Flextube 250P 10 inch collapsible Dobsonian",
+      "queryES": "Sky-Watcher Flextube 250P telescopio Dobson"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the Sky-Watcher Heritage 150P still collapse with a craft foam shroud installed?",
+      "answer": "Yes, if you size the foam cylinder to sit neatly inside the upper ring rim (rather than wrapping outside the truss rods) and trim a small notch around the focuser base. When you loosen the truss knobs and push the upper cage down, the flexible 2mm EVA foam slides smoothly inside the lower tube."
+    },
+    {
+      "question": "Should I flock the entire inside of my Dobsonian or only opposite the focuser?",
+      "answer": "On open-truss Dobsonians, flocking the upper cage wall directly opposite the focuser and the outer shroud lining delivers 85%–90% of the contrast gain with minimal effort or dust risk. Full-tube flocking helps slightly more under harsh backyard security lights, but requires unbolting the primary mirror cell safely first."
+    },
+    {
+      "question": "Does adhesive velvet flocking drop fuzz onto the primary mirror?",
+      "answer": "Cheap craft felt can shed fibers if not prepped, whereas astronomical flocking paper or lint-rolled adhesive velvet stays clean for years. Always run a sticky clothing lint roller across every square inch of the sheet before sticking it inside your tube, and keep the tube horizontal during installation."
+    }
+  ],
+  "amazonProductFocus": "Sky-Watcher Heritage 150P, Sky-Watcher Flextube 250P, and Celestron Night Vision Red LED"
+}

@@ -1,0 +1,182 @@
+{
+  "id": 213,
+  "type": "informational",
+  "cluster": "eyepieces-optics",
+  "slug": "eyepiece-optical-coatings-coated-vs-fmc-explained",
+  "primaryKeyword": "fully multi coated vs multi coated optics",
+  "secondaryKeywords": [
+    "fmc light transmission percentage",
+    "mgf2 single coating reflection",
+    "internal ghosting planetary eyepiece",
+    "starbright xlt dielectric"
+  ],
+  "title": "Optical Coatings Explained: Coated vs Fully Multi-Coated",
+  "metaDescription": "Compare 4% per-surface uncoated glass losses against 99.5% fully multi-coated (FMC) and StarBright XLT transmissions for ghost-free planetary contrast.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 1387,
+  "readTimeMinutes": 6,
+  "directAnswer": "Uncoated glass reflects roughly 4% of incoming starlight at every air-to-glass surface, slashing brightness and flooding planetary views with hazy ghost reflections. Single-layer MgF2 coatings cut that reflection to ~1.5%, while true Fully Multi-Coated (FMC) optics apply multi-layer thin films to every air-to-glass boundary—pushing per-surface transmission to 99.5%+ for jet-black sky contrast.",
+  "keyTakeaways": [
+    "Each uncoated crown or flint glass surface reflects 4% to 5% of light; across an eight-surface eyepiece, that drops transmission below 70%.",
+    "\"Multi-Coated\" (MC) is a classic marketing compromise meaning only outer or select surfaces carry multi-layer films while inner lenses stay single-coated.",
+    "True \"Fully Multi-Coated\" (FMC) guarantees multi-layer anti-reflection coatings on every air-to-glass surface, critical in 6-to-8-element wide-angle oculars.",
+    "Ghosting around Jupiter or Mars drops noticeably when high-transmission coatings pair with blackened lens edges and matte internal baffling."
+  ],
+  "comparisonTable": {
+    "caption": "Per-Surface Reflection & System Transmission Across Optical Coating Tiers",
+    "headers": [
+      "Coating Tier",
+      "Film Structure",
+      "Loss per Air-Glass Surface",
+      "8-Surface Eyepiece Transmission",
+      "Contrast & Ghosting Impact"
+    ],
+    "rows": [
+      [
+        "Uncoated Glass",
+        "Bare BK7 / Flint surface",
+        "~4.0% – 5.0%",
+        "~66% – 72%",
+        "Severe haze & bright double ghosts"
+      ],
+      [
+        "Coated (C)",
+        "Single-layer MgF2 on ≥1 surface",
+        "~1.5% on coated faces",
+        "~78% – 84%",
+        "Noticeable glare near bright planets"
+      ],
+      [
+        "Multi-Coated (MC)",
+        "Multi-layer on outer faces, MgF2 inside",
+        "0.5% outer / 1.5% inner",
+        "~88% – 92%",
+        "Good center sharpness, mild flare"
+      ],
+      [
+        "Fully Multi-Coated (FMC)",
+        "3–7 thin dielectric layers on every surface",
+        "~0.25% – 0.5%",
+        "~96% – 98%",
+        "Dark sky background, minimal ghosting"
+      ],
+      [
+        "99% Dielectric Mirror",
+        "40+ alternating oxide layers (diagonals)",
+        "~0.5% – 1.0% total bounce",
+        "99% reflectivity (single bounce)",
+        "Brighter than 89% aluminum; zero tarnish"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "fresnel-reflection-physics",
+      "heading": "Why Bare Glass Wastes Light and Creates Ghost Images",
+      "paragraphs": [
+        "Whenever a beam of starlight crosses from air (refractive index 1.0) into optical crown or high-index flint glass (refractive index 1.52 to 1.75), Fresnel reflection bounces roughly 4% to 5% of that light straight back backward. Losing 4% once sounds trivial, yet astronomical optics stack air-to-glass boundaries rapidly: a refractor doublet adds four surfaces, a star prism diagonal adds two more, and a modern seven-element wide-angle eyepiece adds eight to ten surfaces. Left uncoated, 0.96 raised to the twelfth power leaves barely 61% of the original starlight reaching your retina.",
+        "Worse than lost brightness is where that bounced 39% goes. Stray photons ricochet back and forth between curved lens elements until a portion exits toward your eye as unfocused veiling glare and faint secondary \"ghost\" discs beside Jupiter, Venus, or Vega. Anti-reflection coatings solve this via destructive wave interference—depositing a microscopic quarter-wavelength thin film whose front and back reflections cancel each other out cleanly, forcing nearly 100% of the light wave straight forward through the glass."
+      ],
+      "bullets": [
+        "Quarter-wave thickness targets ~550nm green-yellow light where dark-adapted and photopic human eyes peak.",
+        "High-index lanthanum/ED glasses reflect closer to 6%–7% uncoated, making quality coatings even more vital."
+      ]
+    },
+    {
+      "id": "decoding-c-fc-mc-fmc-labels",
+      "heading": "Decoding \"Coated,\" \"Multi-Coated,\" and \"Fully Multi-Coated\" Labels",
+      "paragraphs": [
+        "Optical manufacturers love coating buzzwords, and four standard industry grades hide huge real-world differences. \"Coated\" (C) means at least one surface carries a single quarter-wave layer of magnesium fluoride (MgF2), leaving internal lenses completely bare. \"Fully Coated\" (FC) puts single-layer MgF2 across every air-to-glass interface—cutting per-surface bounce down to roughly 1.5% across the green spectrum, yet still reflecting unwanted red and deep blue wavelengths as a faint magenta or purple sheen.",
+        "The crucial trap for budget shoppers is \"Multi-Coated\" (MC) versus \"Fully Multi-Coated\" (FMC). On an MC binocular or eyepiece, the factory applies expensive multi-layer vapor deposition only to the big visible front eye lens—while leaving buried inner elements with cheaper single-layer MgF2. Only genuine FMC applies multi-layer thin films across every single air-to-glass boundary inside the barrel, which separates crisp mid-tier oculars in our [budget telescope eyepieces under $75 guide](/eyepieces-optics/best-budget-telescope-eyepieces-under-75/) from hazy department-store clones."
+      ]
+    },
+    {
+      "id": "proprietary-coatings-xlt-phantom",
+      "heading": "What Proprietary Stacks Like StarBright XLT and Phantom Actually Do",
+      "paragraphs": [
+        "Top telescope brands elevate standard FMC into named multi-layer recipes—most famously Celestron's StarBright XLT, Baader's Phantom Coating Group, and Tele Vue's broadband anti-reflection films. Instead of tuning interference strictly around 550nm green light, proprietary stacks deposit five to seven alternating layers of titanium dioxide, tantalum pentoxide, and magnesium fluoride calibrated for both photopic color neutrality on Mars and scotopic blue-green sensitivity (507nm) on faint emission nebulae.",
+        "Across a typical four-element Plössl, the transmission gap between solid generic FMC and flagship Phantom coatings measures barely 1% to 2%—virtually invisible to the eye. Push up to complex seven-element wide-angles, eight-element zooms, or stacked optics inside our [2x and 3x Barlow lenses guide](/eyepieces-optics/best-2x-and-3x-barlow-lenses/), however, and every extra tenth of a percent per surface compounds. Keeping a clean neutral hue without warm yellow tinting preserves subtle pale blues in Saturn's polar hexagon and faint white festoons on Jupiter."
+      ]
+    },
+    {
+      "id": "dielectric-diagonals-and-mirror-reflectivity",
+      "heading": "Dielectric Diagonals vs. Enhanced Aluminum on Reflectors and Refractors",
+      "paragraphs": [
+        "Coatings behave differently on mirrors than on transmissive lenses. Traditional telescope mirrors and budget star diagonals vapor-deposit pure aluminum topped by a protective silicon monoxide overcoat, achieving roughly 88% to 90% reflectivity. Upgrading to \"enhanced aluminum\" adds thin dielectric booster films to lift reflectivity to 94%–96%, reclaiming nearly 10% more total light across a two-mirror Newtonian reflector without changing aperture diameter.",
+        "For refractors, Schmidt-Cassegrains, and Maksutovs, 99% dielectric star diagonals push mirror physics even further. Rather than relying on metallic aluminum at all, manufacturers bake 40 or more alternating micro-layers of non-metallic oxides onto fused-silica or BK7 glass substrates. Not only do dielectric diagonals bounce 99% of incoming light cleanly around the 90° bend, they resist coastal salt corrosion and careful optical cleaning far better than soft aluminum coatings—making a dielectric diagonal one of the smartest lifetime upgrades you can buy."
+      ]
+    },
+    {
+      "id": "edge-blackening-baffles-and-cleaning",
+      "heading": "Why Blackened Lens Edges Matter as Much as Coatings—and Cleaning Tips",
+      "paragraphs": [
+        "Even 99.7%-transmissive FMC glass cannot cure sloppy mechanical baffling. When bright Jupiter or the quarter Moon sits just outside your field stop, oblique light rays strike the raw ground cylinder edges of glass elements inside the eyepiece barrel and scatter diagonally across the field. High-contrast planetary oculars paint every lens rim flat black and machine matte-black threaded internal baffles along the chrome nosepiece—preventing stray off-axis glow from graying out deep-sky backgrounds.",
+        "Protecting those microscopic thin-film coatings once you own good glass requires gentle habits. Never dry-wipe dust off an FMC ocular with a shirt hem or rough tissue, because hard quartz dust grains etch hair-thin scratches straight through soft top layers and boost scatter permanently. Blow loose grit away first with a clean rubber rocket blower, moisten a pure microfiber lens cloth with one drop of distilled water or optical isopropyl solution, and wipe lightly from center outward—checking eye clearance tips in our [eyepiece eye-relief guide for glasses](/eyepieces-optics/eye-relief-in-telescope-eyepieces-for-glasses/) so eyelashes never smear skin oils across the eye lens in the first place."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Celestron X-Cel LX 9mm",
+      "brand": "Celestron",
+      "badge": "Crisp FMC Contrast",
+      "reason": "Pairs six-element fully multi-coated optics with blackened lens edges and a twist-up eyecup to keep planetary scatter remarkably low under $110.",
+      "specs": [
+        "60° Apparent Field of View",
+        "Fully Multi-Coated + Blackened Lens Edges",
+        "16mm Comfortable Eye Relief"
+      ],
+      "queryUS": "Celestron X-Cel LX 9mm eyepiece",
+      "queryES": "Celestron X-Cel LX 9mm ocular"
+    },
+    {
+      "name": "Svbony SV188P 99% Dielectric Diagonal",
+      "brand": "Svbony",
+      "badge": "99% Reflectivity Upgrade",
+      "reason": "Replaces dim 89% stock aluminum prism diagonals with 99% multi-layer dielectric coatings and a brass compression ring for brighter views.",
+      "specs": [
+        "99% Dielectric Mirror Coating",
+        "1.25-Inch Brass Compression Ring",
+        "CNC Aluminum Housing + Filter Threads"
+      ],
+      "queryUS": "Svbony SV188P 1.25 inch 99% dielectric star diagonal",
+      "queryES": "Svbony SV188P diagonal dielectrico 99%"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you tell if an eyepiece is truly Fully Multi-Coated by its lens reflection color?",
+      "answer": "Mostly yes. Uncoated glass shows crisp bright white reflections like window glass. Single-layer MgF2 reflects bright purple or deep blue, whereas multi-layer FMC coatings produce subtle, very dim emerald green, soft teal, or faint magenta glints because almost no light is bouncing back toward your eye."
+    },
+    {
+      "question": "Is Fully Multi-Coated always better than Multi-Coated for planetary viewing?",
+      "answer": "Yes, especially on eyepieces with five or more elements or when viewing bright planets like Jupiter, Venus, and Mars. Every buried lens interface left at single-layer MgF2 bounces ~1.5% stray light back into the optical path, adding subtle haze around the planet's limb."
+    },
+    {
+      "question": "What does 99% dielectric mean on a telescope star diagonal?",
+      "answer": "A dielectric diagonal replaces traditional metallic aluminum mirror plating with dozens of microscopic non-metallic oxide layers. Those stacked films reflect 99% of visible light across the spectrum—about 10% brighter than budget aluminum diagonals—while resisting tarnishing and scratching far longer."
+    },
+    {
+      "question": "Do multi-coated eyepieces lose their coatings if I clean them?",
+      "answer": "Modern vacuum-deposited FMC coatings are baked hard onto the glass and survive years of careful cleaning. Damage happens when people rub gritty dust dry across the glass or soak glued doublet seams in excess solvent—so always blow off dust first and dampen the cloth lightly."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-budget-telescope-eyepieces-under-75",
+    "eye-relief-in-telescope-eyepieces-for-glasses",
+    "best-2x-and-3x-barlow-lenses",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Baader Hyperion Mark IV 8-24mm Zoom",
+    "Celestron X-Cel LX 9mm",
+    "Svbony SV188P 99% Dielectric Diagonal"
+  ],
+  "amazonProductFocus": "Celestron X-Cel LX 9mm, Svbony SV188P 99% Dielectric Diagonal, and Baader Hyperion Mark IV 8-24mm Zoom"
+}

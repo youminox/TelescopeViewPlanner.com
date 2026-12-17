@@ -1,0 +1,186 @@
+{
+  "id": 190,
+  "type": "informational",
+  "cluster": "deep-sky-planning",
+  "slug": "summer-milky-way-core-target-plan-sagittarius-cygnus",
+  "primaryKeyword": "summer stargazing objects telescope list",
+  "secondaryKeywords": [
+    "june july august nebulae list",
+    "lagoon m8 trifid m20 swan m17",
+    "sagittarius teapot milky way",
+    "summer globular clusters"
+  ],
+  "title": "Summer Milky Way Target Plan: Sagittarius & Cygnus",
+  "metaDescription": "Sweep the richest star clouds of June–August: Lagoon (M8), Trifid (M20), Swan (M17), Eagle (M16), M22, Ring Nebula (M57), and Wild Duck Cluster (M11).",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "observing-galaxies-leo-triplet-and-virgo-cluster",
+    "observing-veil-nebula-and-crab-nebula-supernova-remnants",
+    "splitting-double-stars-albireo-epsilon-lyrae-castor",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "Celestron SkyMaster 15x70",
+    "Astronomik UHC 1.25-Inch Filter",
+    "Sky-Watcher Heritage 150P"
+  ],
+  "wordCount": 1358,
+  "readTimeMinutes": 6,
+  "directAnswer": "A productive summer stargazing objects telescope list runs south-to-north along the Milky Way spine from June through August: start at the Sagittarius Teapot for M8 (Lagoon), M20 (Trifid), M22, M17 (Swan), and M16 (Eagle), climb into Scutum for M11 (Wild Duck), and finish high overhead in Lyra and Cygnus with M57 (Ring Nebula) and Albireo.",
+  "keyTakeaways": [
+    "Observe Sagittarius within 90 minutes of meridian transit, because low southern altitudes add extra atmospheric extinction and haze.",
+    "Pair emission clouds like M8, M17, and M16 with a 3mm–5mm exit pupil (`aperture / magnification`) plus a UHC filter for dark-lane contrast.",
+    "Sweep the Sagittarius Star Cloud (M24) and M22 with 15x70 binoculars first to orient yourself before switching to higher telescope magnifications.",
+    "Shift upward toward Lyra and Cygnus after midnight when Sagittarius dips west and overhead targets sit in steady air."
+  ],
+  "comparisonTable": {
+    "caption": "Summer Milky Way Core Observing Plan: Southern Horizon to Overhead Zenith",
+    "headers": [
+      "Target",
+      "Constellation & Type",
+      "Apparent Mag",
+      "Recommended Exit Pupil",
+      "Key Visual Feature"
+    ],
+    "rows": [
+      [
+        "M8 (Lagoon Nebula)",
+        "Sagittarius, Emission Nebula",
+        "6.0",
+        "3.0mm–5.0mm",
+        "Dark dust rift splitting NGC 6530 cluster"
+      ],
+      [
+        "M20 (Trifid Nebula)",
+        "Sagittarius, Emission / Reflection",
+        "6.3",
+        "2.0mm–3.5mm",
+        "Three-lobed dust lanes under dark skies"
+      ],
+      [
+        "M22",
+        "Sagittarius, Globular Cluster",
+        "5.1",
+        "1.0mm–1.8mm",
+        "Resolvable oval swarm of red-giant stars"
+      ],
+      [
+        "M17 (Swan / Omega)",
+        "Sagittarius, Emission Nebula",
+        "6.0",
+        "2.5mm–4.0mm",
+        "Hooked swan neck floating in bright nebulosity"
+      ],
+      [
+        "M11 (Wild Duck)",
+        "Scutum, Open Cluster",
+        "5.8",
+        "1.2mm–2.0mm",
+        "Dense V-shaped wedge of pinpoint stars"
+      ],
+      [
+        "M57 (Ring Nebula)",
+        "Lyra, Planetary Nebula",
+        "8.8",
+        "0.8mm–1.5mm",
+        "High-contrast elliptical smoke ring"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "timing-the-sagittarius-teapot-window",
+      "heading": "Timing the Sagittarius Teapot Along the Southern Meridian",
+      "paragraphs": [
+        "Every June through August, Earth's night side faces straight toward the galactic center in Sagittarius and Scorpius—a total shift from spring's empty galaxy fields covered in our [Leo Triplet and Virgo Cluster guide](/deep-sky-planning/observing-galaxies-leo-triplet-and-virgo-cluster/). From mid-northern US latitudes (32°N to 45°N), however, the Sagittarius Teapot skims only 15° to 30° above the southern horizon. Observing too early or too late forces starlight through two to three airmasses of humidity and suburban skyglow, washing out delicate emission filaments before they reach your eyepiece.",
+        "To keep contrast sharp, schedule your southern sweep inside a two-hour window centered on meridian transit—roughly 1:00 AM in mid-June, 11:00 PM in mid-July, and 9:00 PM in late August. Open the session with wide binoculars like 15x70s on a tripod: at 15x with a 4.4° true field (`TFOV = AFOV / magnification`), the spout star Alnasl, the lid star Kaus Borealis, and the rich Sagittarius Star Cloud (M24) form an unmistakable roadmap."
+      ]
+    },
+    {
+      "id": "lagoon-and-trifid-nebula-pair",
+      "heading": "Framing Lagoon (M8) and Trifid (M20) in One Low-Power Field",
+      "paragraphs": [
+        "Start five degrees northwest of Kaus Australis at M8, the Lagoon Nebula. Even in Bortle 6 suburbs through a 150mm reflector at 30x (`magnification = scope FL / eyepiece FL`), M8's embedded young cluster NGC 6530 shines brightly beside an unmistakable oval glow bisected by a dark dust channel. Drop magnification to hold a 3mm to 5mm exit pupil (`aperture / magnification`), then thread a narrowband UHC filter onto your 1.25-inch barrel to suppress stray streetlight continuum while passing [O III] and H-beta nebula light.",
+        "Slide just 1.5° north-northwest from Lagoon and you land directly on M20, the Trifid Nebula. Unlike M8's bold surface brightness, Trifid's reddish-pink emission lobes and adjacent blue reflection halo demand cleaner dark adaptation and a medium 2mm to 3mm exit pupil (50x to 75x in a 150mm scope). Under Bortle 3–4 skies, averted vision traces the three dark dust lanes radiating from the central triple-star system HN 40."
+      ],
+      "bullets": [
+        "Low-power wide-angle oculars (24mm–32mm) can hold M8 and M20 simultaneously inside a 1.6°–2.0° field.",
+        "Avoid over-magnifying M20 past 100x in 4-to-5-inch scopes, as dimming surface brightness hides its dust lanes.",
+        "Double-check collimation before your session using proper [laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/) so central stars stay needle-sharp."
+      ]
+    },
+    {
+      "id": "climbing-through-m22-swan-and-eagle",
+      "heading": "Climbing North From M22 Through the Swan (M17) and Eagle (M16)",
+      "paragraphs": [
+        "Before leaving the Teapot's lid, hop 2.5° northeast of Kaus Borealis to M22—arguably the finest summer globular cluster in the northern hemisphere. Spanning nearly half a degree at magnitude 5.1, M22 sits closer to Earth than M13 and resolves into dozens of warm golden stars across its broad core at 100x to 140x (`exit pupil = 1.1mm–1.5mm` in a 6-inch mirror). Its slightly elliptical shape immediately sets it apart from tighter, denser winter globulars.",
+        "From M22, pan north along the Milky Way river across M24—a dense 2°x1° window peering between foreground dust clouds—straight to M17 (the Swan or Omega Nebula) and M16 (the Eagle Nebula). M17 ranks right alongside Orion as the brightest summer emission nebula: at 50x with a UHC filter, the glowing swan's arched neck, flat back, and trailing wake jump cleanly off the background. M16 sits two degrees farther north as a crisp open cluster (NGC 6611) wrapped in subtle nebulosity whose inner Pillars of Creation region shows as a faint dark notch in 8-to-10-inch apertures."
+      ]
+    },
+    {
+      "id": "scutum-star-cloud-and-wild-duck-m11",
+      "heading": "Stopping in Scutum for the Wild Duck Cluster (M11)",
+      "paragraphs": [
+        "As the Milky Way climbs past Sagittarius's border into the small constellation Scutum, pause inside the Scutum Star Cloud for M11, the Wild Duck Cluster. At magnitude 5.8, M11 masquerades as a fuzzy globular cluster at 25x in finder scopes and 15x70 binoculars. Push magnification to 80x–130x in a 130mm or 150mm telescope and the cloud shatters into hundreds of tightly packed stars arranged in a distinct flying-V wedge led by a bright magnitude-8 foreground star.",
+        "Because M11 is composed entirely of crisp point sources rather than faint ionized gas, it shrugs off moonlight and suburban Bortle 6–7 glare far better than M16 or M20. Treat it as your high-magnification contrast check: when M11 resolves into glittering dust across its core, your optics are cooled down and collimated."
+      ]
+    },
+    {
+      "id": "zenith-finale-in-lyra-and-cygnus",
+      "heading": "Finishing High Overhead in Lyra and Cygnus",
+      "paragraphs": [
+        "Once Sagittarius sinks toward western trees, tilt your optical tube high toward the zenith where summer seeing steadies. Begin between Sulafat and Sheliak in Lyra with M57, the Ring Nebula. At just 1.4 arcminutes across, M57 needs 100x to 180x (`exit pupil = 0.8mm–1.5mm`) to blossom from a bloated blue-gray star into a crisp oval smoke ring—an easy test of your telescope's Dawes' limit (`116 / aperture_mm`) and edge contrast.",
+        "Next, drop down Cygnus's long neck to Albireo (Beta Cygni) for one of the sky's richest color contrasts—golden amber primary beside a sapphire secondary separated by 34 arcseconds, detailed further in our [double-star splitting guide](/deep-sky-planning/splitting-double-stars-albireo-epsilon-lyrae-castor/). If you reach a Bortle 2–4 dark site with a wide 2-inch eyepiece and an [O III] or UHC filter, finish your night sweeping eastern Cygnus along the giant [Veil Nebula supernova remnant](/deep-sky-planning/observing-veil-nebula-and-crab-nebula-supernova-remnants/) before twilight breaks."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "Celestron SkyMaster 15x70",
+      "brand": "Celestron",
+      "badge": "Wide Milky Way Sweeper",
+      "reason": "Delivers a bright 4.67mm exit pupil across a 4.4° true field, framing M8, M20, M24, and M22 together along the Sagittarius star clouds before switching to high-power scopes.",
+      "specs": [
+        "15x70 Porro Prism BaK-4 Optics",
+        "4.4° Angular Field of View (231 ft / 1,000 yds)",
+        "4.67mm Exit Pupil & Tripod Adapter Included"
+      ],
+      "queryUS": "Celestron SkyMaster 15x70 binoculars",
+      "queryES": "Celestron SkyMaster 15x70 prismáticos"
+    },
+    {
+      "name": "Astronomik UHC 1.25-Inch Filter",
+      "brand": "Astronomik",
+      "badge": "Emission Nebula Contrast",
+      "reason": "Passes ~96% of [O III] and H-beta nebula emission while blocking suburban skyglow, dramatically sharpening the dark dust lanes inside M8, M17, and M20.",
+      "specs": [
+        "~96% Peak Transmission at H-beta & [O III]",
+        "Passes H-alpha 656nm for Multi-Use",
+        "Standard 1.25-Inch (M28.5) Filter Thread"
+      ],
+      "queryUS": "Astronomik UHC 1.25 inch filter",
+      "queryES": "Astronomik UHC filtro 1.25 pulgadas"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best time of night to observe the Sagittarius Milky Way targets?",
+      "answer": "Aim for the two-hour window centered on meridian transit when the Sagittarius Teapot sits highest in the south: roughly 1:00 AM in mid-June, 11:00 PM in mid-July, and 9:00 PM in late August. Viewing near transit minimizes thick horizon haze and light domes, preserving crisp dark lanes in M8, M20, and M17."
+    },
+    {
+      "question": "Do I need a nebula filter to see M8, M17, and M20?",
+      "answer": "Under Bortle 2 to 4 rural skies, M8, M17, and M20 are all visible without any filter in a 130mm or 150mm reflector like the Sky-Watcher Heritage 150P. Under Bortle 5 to 8 suburban glare, however, a quality narrowband UHC filter such as the Astronomik UHC 1.25-inch boosts contrast substantially by dimming city skyglow around the emission gas."
+    },
+    {
+      "question": "What eyepiece magnifications work best across this summer target list?",
+      "answer": "Carry three focal lengths: a low-power 25mm–32mm eyepiece (25x–30x on a 750mm scope) for framing M8, M20, and M24; a medium 12mm–15mm ocular (50x–65x) for M17 and M16; and a crisp 6mm–8mm eyepiece (95x–125x) to split core stars in M22, M11, and M57's ring."
+    }
+  ],
+  "amazonProductFocus": "Celestron SkyMaster 15x70, Astronomik UHC 1.25-Inch Filter, and Sky-Watcher Heritage 150P"
+}

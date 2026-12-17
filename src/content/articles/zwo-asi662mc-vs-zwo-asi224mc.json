@@ -1,0 +1,235 @@
+{
+  "id": 166,
+  "type": "transactional",
+  "cluster": "planetary-viewing",
+  "slug": "zwo-asi662mc-vs-zwo-asi224mc",
+  "primaryKeyword": "zwo asi662mc vs asi224mc",
+  "secondaryKeywords": [
+    "imx662 vs imx224 sensor",
+    "2.9 micron vs 3.75 micron",
+    "zero amp glow upgrade",
+    "best planetary camera under 200"
+  ],
+  "title": "ZWO ASI662MC vs ASI224MC: Planetary CMOS Upgrade Duel",
+  "metaDescription": "Why the newer 2.9-micron STARVIS 2 ZWO ASI662MC replaces the iconic ASI224MC for modern f/10–f/15 telescopes—and when 3.75-micron pixels still make sense.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 2329,
+  "readTimeMinutes": 11,
+  "directAnswer": "The ZWO ASI662MC replaces the aging ASI224MC as the best planetary camera under $200, delivering zero amp glow, doubled 38.2k e- full-well capacity, higher 91% peak quantum efficiency, and 2.9-micron STARVIS 2 pixels that reach critical planetary sampling at f/14.5 instead of f/18.75. Keep or choose the ASI224MC only if you already image at f/18–f/22.",
+  "keyTakeaways": [
+    "Sony's IMX662 STARVIS 2 sensor completely eliminates the starburst amp glow that plagues the older IMX224 on multi-second deep-sky EAA frames.",
+    "Smaller 2.9-micron pixels satisfy the 5x planetary sampling rule at f/14.5—meaning a 3x Barlow on an f/5 Newtonian or 1.5x–2x on an f/10 SCT hits peak resolution.",
+    "Full-well capacity jumps from roughly 19,000 electrons on the ASI224MC to 38,200 electrons on the ASI662MC, protecting bright Jupiter clouds and lunar crater rims from clipping.",
+    "Both cameras use an AR-coated clear protective window that passes near-infrared light, so color-accurate RGB planetary capture requires threading on an external UV/IR cut filter."
+  ],
+  "sections": [
+    {
+      "id": "sampling-physics-2-9-vs-3-75-microns",
+      "heading": "Pixel Pitch Math: Why 2.9 Microns Suits Modern Optical Trains Better Than 3.75 Microns",
+      "paragraphs": [
+        "Every lucky-imaging planetary rig revolves around the 5x Nyquist diffraction rule: under steady blue-green seeing around 500nm, optimal image scale lands when your telescope's effective focal ratio equals roughly five times the sensor's pixel pitch in microns. For the classic ZWO ASI224MC and its 3.75-micron IMX224 chip, critical sampling sits at f/18.75. On an f/10 Schmidt-Cassegrain, a standard 2x Barlow hits f/20 cleanly, yet fast f/5 Dobsonians and f/6 ED refractors require awkward 3.5x to 4x magnification stacking just to stretch the light cone enough for full detail across [Jupiter's cloud belts and Great Red Spot](/planetary-viewing/observing-jupiters-cloud-belts-and-great-red-spot/).",
+        "Dropping down to the 2.9-micron IMX662 pixels inside the ZWO ASI662MC lowers the target focal ratio to f/14.5. Suddenly, a single 3x apochromatic Barlow turns an f/5 Newtonian straight into f/15, while an f/7.5 triplet refractor hits f/15 with a simple 2x Barlow—preserving tighter optical alignment and brighter live-view exposures that permit shorter 5ms to 8ms shutter speeds when freezing jet-stream shimmer. Equally important, the ASI662MC packs 1920x1080 pixels (5.57 x 3.13mm) versus the ASI224MC's 1304x976 grid (4.8 x 3.6mm), giving lunar mosaic shooters noticeably wider horizontal framing along the [lunar terminator and top craters](/planetary-viewing/moon-observing-guide-terminator-and-top-craters/)."
+      ],
+      "bullets": [
+        "ASI662MC (2.9 um): critical sampling at f/14.5 (107.6 fps full-frame 10-bit; 300+ fps with 640x480 ROI).",
+        "ASI224MC (3.75 um): critical sampling at f/18.75 (64 fps 12-bit / 150 fps 10-bit full-frame).",
+        "ASI678MC (2.0 um): critical sampling at f/10—pairs natively with f/10 SCTs without any Barlow."
+      ]
+    },
+    {
+      "id": "starvis-2-zero-amp-glow-and-dynamic-range",
+      "heading": "STARVIS 2 Dynamic Range, Zero Amp Glow, and Infrared Sensitivity",
+      "paragraphs": [
+        "Comparing sensor generations reveals why the IMX662 obsoletes the IMX224 even before checking frame rates. Sony's older IMX224 earned legendary status for sub-electron read noise (~0.75 e- in high-gain mode), yet anyone stretching 5-second to 15-second live-stacking exposures quickly ran into an ugly diagonal flare radiating from the right edge of every frame—classic amplifier glow that demanded meticulous matching dark frames at identical sensor temperatures. The STARVIS 2 IMX662 design incorporates zero-amp-glow readout circuitry, producing clean corners even during uncooled 30-second Electronically Assisted Astronomy stacks of the Orion Trapezium or bright globular cores.",
+        "Full-well capacity doubles from ~19,200 e- on the ASI224MC to 38,200 e- on the ASI662MC, giving you two full stops of extra headroom before bright Saturn rings or Aristarchus crater walls saturate to pure white. Peak quantum efficiency also climbs to roughly 91% in visible green, while near-infrared sensitivity past 800nm remains remarkably flat across RGB Bayer channels—making the ASI662MC a stealth powerhouse with an IR-Pass 685nm or 850nm filter when cutting through turbulent low-elevation seeing during our [Mars opposition polar cap window](/planetary-viewing/observing-mars-at-opposition-polar-caps-guide/)."
+      ]
+    },
+    {
+      "id": "field-workflow-uv-ir-cut-and-collimation",
+      "heading": "Real-World Capture Workflow: UV/IR Cut Filters, Collimation, and USB 3.0 Speed",
+      "paragraphs": [
+        "Whichever ZWO nosepiece you slide into your 1.25-inch focuser, remember one critical optical quirk shared by both the ASI662MC and ASI224MC: neither ships with an internal infrared-blocking coating on its protective window. Both use plain anti-reflective (AR) glass so planetary imagers can swap freely into methane-band (889nm) or near-infrared luminance work. If you point either camera at Jupiter or Mars without threading a 1.25-inch UV/IR cut filter onto the nosepiece, near-infrared photons leak unevenly through all three Bayer dyes, washing Jupiter's copper belts into muddy salmon pink and bloating star halos on refractors.",
+        "Because 2.9-micron and 2.0-micron pixels ruthlessly expose slightest optical tilt or mirror misalignments, verify secondary and primary alignment with [laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/) on reflectors before blaming sensor noise for soft cloud bands. Once optics reach ambient night temperature, draw a tight Region of Interest (ROI) in FireCapture or SharpCap—such as 480x480 around Jupiter—over a solid USB 3.0 cable to push either ZWO camera well past 250 frames per second, capturing 15,000+ raw SER frames inside a three-minute window before planetary rotation blurs fine festoons."
+      ]
+    }
+  ],
+  "comparisonTable": {
+    "caption": "Sensor, Sampling & Performance Specs: Top Planetary CMOS Cameras Under $300",
+    "headers": [
+      "Camera Model",
+      "CMOS Sensor & Pixel Size",
+      "Resolution & Chip Size",
+      "Full Well / Read Noise",
+      "Target f/Ratio (5x) & Amp Glow"
+    ],
+    "rows": [
+      [
+        "ZWO ASI662MC",
+        "Sony IMX662 (2.9 um)",
+        "1920x1080 (5.57x3.13mm)",
+        "38.2k e- / 0.8 e-",
+        "f/14.5 | Zero amp glow"
+      ],
+      [
+        "ZWO ASI224MC",
+        "Sony IMX224 (3.75 um)",
+        "1304x976 (4.80x3.60mm)",
+        "19.2k e- / 0.75 e-",
+        "f/18.75 | Noticeable amp glow"
+      ],
+      [
+        "ZWO ASI678MC",
+        "Sony IMX678 (2.0 um)",
+        "3840x2160 (7.68x4.32mm)",
+        "11.3k e- / 0.6 e-",
+        "f/10.0 | Zero amp glow"
+      ],
+      [
+        "Svbony SV305 Pro",
+        "Sony IMX290 (2.9 um)",
+        "1920x1080 (5.57x3.13mm)",
+        "14.6k e- / 0.7 e-",
+        "f/14.5 | Mild amp glow (IR-cut window)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ZWO ASI662MC",
+      "brand": "ZWO",
+      "badge": "Best Overall",
+      "apertureSpec": "1/2.8-in IMX662 (5.57 x 3.13mm)",
+      "focalSpec": "2.9 um Pixel Pitch (Target f/14.5)",
+      "opticalType": "STARVIS 2 Back-Illuminated Color CMOS (AR Window)",
+      "weightOrMount": "4.4 oz Red Anodized Puck + 1.25-in Nosepiece",
+      "priceTier": "$$",
+      "bestFor": "Planetary, lunar, and solar-system imagers running f/5 to f/10 scopes with a 2x or 3x Barlow",
+      "summary": "The ZWO ASI662MC is the direct generational successor to the long-reigning ASI224MC, improving every meaningful imaging metric without raising the price tier. Moving to Sony's back-illuminated IMX662 STARVIS 2 silicon doubles full-well capacity to 38,200 electrons while wiping out amplifier glow completely—meaning both high-dynamic-range lunar craters and 10-second live-stacked deep-sky targets come off the sensor noticeably cleaner than on the older ASI224MC. Its 2.9-micron pixels land right in the practical sweet spot for modern telescopes: pair it with a 3x Barlow on an f/5 Newtonian or a 1.5x–2x Barlow on an f/10 Schmidt-Cassegrain to hit critical f/14.5 sampling without excessive image dimming. Compared against the 4K ZWO ASI678MC, the ASI662MC sacrifices native f/10 sampling and sensor width for more than triple the per-pixel well depth and slightly faster full-frame readout, making it far more forgiving on exposure settings and high-contrast Moon phases. Keep a 1.25-inch UV/IR cut filter in your cart alongside it, as the factory AR window passes full infrared.",
+      "pros": [
+        "Zero amp glow eliminates calibration headaches on multi-second EAA and autoguiding frames",
+        "38.2k e- full-well depth prevents blowout on bright lunar rims and Jupiter's equatorial zone",
+        "2.9-micron pixels match f/5 + 3x Barlow and f/10 + 1.5x Barlow rigs effortlessly"
+      ],
+      "cons": [
+        "Requires an external 1.25-inch UV/IR cut filter for accurate visible RGB planetary color",
+        "Smaller 1/2.8-inch chip frames less lunar territory per shot than the ASI678MC or ASI585MC"
+      ],
+      "queryUS": "ZWO ASI662MC USB 3.0 planetary camera",
+      "queryES": "ZWO ASI662MC camara planetaria USB 3.0"
+    },
+    {
+      "name": "ZWO ASI224MC",
+      "brand": "ZWO",
+      "badge": "Legacy Benchmark",
+      "apertureSpec": "1/3-in IMX224 (4.80 x 3.60mm)",
+      "focalSpec": "3.75 um Pixel Pitch (Target f/18.75)",
+      "opticalType": "STARVIS Back-Illuminated Color CMOS (AR Window)",
+      "weightOrMount": "4.2 oz Red Anodized Puck + ST4 Guide Port",
+      "priceTier": "$$",
+      "bestFor": "Existing owners of f/10 SCTs with 2x Barlows or Maksutovs running near f/18–f/20 native focal ratios",
+      "summary": "For nearly a decade, the ZWO ASI224MC defined backyard planetary imaging thanks to its 0.75-electron high-gain read noise and crisp USB 3.0 ROI speeds. Even today, if you already own one—or pick up a heavily discounted unit for an f/10 Schmidt-Cassegrain fitted with a 2x Barlow (f/20) or an f/15 Maksutov—those larger 3.75-micron pixels naturally match longer focal ratios without oversampling, capturing slightly brighter raw frames per millisecond at f/19 than 2.9-micron chips do at identical f-numbers. However, buying the ASI224MC at full retail over the newer ASI662MC rarely makes sense anymore. Its 1304x976 resolution offers noticeably narrower lunar framing, its 19.2k e- full well clips bright highlights sooner, and prominent right-edge amp glow visibly intrudes whenever exposures exceed two seconds during deep-sky EAA or faint Uranus/Neptune moon captures. Against the budget Svbony SV305 Pro, the ASI224MC offers better ZWO ASIAIR ecosystem compatibility and higher ROI speed, yet loses decisively on pixel resolution and price.",
+      "pros": [
+        "Larger 3.75-micron pixels pair naturally with f/18–f/20 Barlowed SCTs and long Maksutovs",
+        "Ultra-low 0.75 e- read noise keeps faint outer-planet moons clean at short exposures",
+        "Seamless plug-and-play support across ASIAIR, SharpCap, and FireCapture"
+      ],
+      "cons": [
+        "Pronounced starburst amp glow on exposures longer than 1–2 seconds",
+        "Lower 1.27 MP resolution and smaller well depth than the similarly priced ASI662MC"
+      ],
+      "queryUS": "ZWO ASI224MC color astronomy camera",
+      "queryES": "ZWO ASI224MC camara astronomica color"
+    },
+    {
+      "name": "ZWO ASI678MC",
+      "brand": "ZWO",
+      "badge": "Best for Native f/10 SCTs",
+      "apertureSpec": "1/1.8-in IMX678 (7.68 x 4.32mm)",
+      "focalSpec": "2.0 um Pixel Pitch (Target f/10.0)",
+      "opticalType": "STARVIS 2 4K Back-Illuminated CMOS (AR Window)",
+      "weightOrMount": "4.4 oz Red Anodized Puck + 1.25-in Nosepiece",
+      "priceTier": "$$$",
+      "bestFor": "f/10 SCT and f/12 Maksutov shooters who want Barlow-free planetary capture and wide 4K lunar discs",
+      "summary": "The ZWO ASI678MC takes the same zero-amp-glow STARVIS 2 architecture found in the ASI662MC and shrinks pixel pitch down to 2.0 microns across an expansive 3840x2160 4K canvas. That optical shift changes your entire accessory chain: at 5x pixel pitch, critical sampling lands directly at f/10. Owners of Celestron 8SE, 9.25-inch, or 11-inch f/10 Schmidt-Cassegrains can thread the ASI678MC straight into the rear visual back—ditching the Barlow lens completely while maintaining razor-sharp planetary resolution and fewer glass surfaces in the light path. Across the Moon, its 7.68mm chip width captures dramatic sweeping crater chains in single frames rather than piecemeal panels. Compared with the ASI662MC, the ASI678MC costs noticeably more, runs slower at full 4K readout (~47.5 fps before ROI cropping), and carries a shallower 11.3k e- full well that requires gentler gain discipline on bright limbs. For fast f/5 Newtonians, stick with the ASI662MC; for native f/10–f/12 catadioptrics, the ASI678MC feels purpose-built.",
+      "pros": [
+        "Hits critical planetary sampling at native f/10 without needing a Barlow lens",
+        "4K 8.3 MP sensor frames massive lunar regions with zero amp glow",
+        "Ultra-low 0.6 e- read noise in high-gain mode preserves faint lunar rilles"
+      ],
+      "cons": [
+        "Costs more than the ASI662MC and demands tighter USB bandwidth at full 4K resolution",
+        "Smaller 11.3k e- full well saturates faster on high-contrast daylight or lunar glare"
+      ],
+      "queryUS": "ZWO ASI678MC 4K planetary camera",
+      "queryES": "ZWO ASI678MC camara planetaria 4K"
+    },
+    {
+      "name": "Svbony SV305 Pro",
+      "brand": "Svbony",
+      "badge": "Best Budget Dual-Purpose",
+      "apertureSpec": "1/2.8-in IMX290 (5.57 x 3.13mm)",
+      "focalSpec": "2.9 um Pixel Pitch (Target f/14.5)",
+      "opticalType": "STARVIS Back-Illuminated CMOS + Built-in IR-Cut Glass",
+      "weightOrMount": "4.8 oz Aluminum Housing + 128MB DDR Buffer",
+      "priceTier": "$",
+      "bestFor": "Entry-level planetary imagers and autoguiders on a tight budget wanting built-in IR filtration",
+      "summary": "The Svbony SV305 Pro brings a 2.9-micron Sony IMX290 sensor, USB 3.0 interface, ST4 autoguiding port, and a 128MB DDRII frame buffer into a lower price bracket than ZWO's entry models. For beginners experimenting with planetary video on a modest 6-inch Dobsonian or budget Maksutov, two thoughtful inclusions stand out: an onboard buffer that curbs dropped frames on older laptops, and a pre-installed UV/IR cut protective window (400–690nm) that delivers accurate visible planet colors straight out of the box without buying an extra filter. Stack it directly against the ZWO ASI662MC, however, and clear optical and software compromises appear. The older IMX290 chip holds less than half the ASI662MC's full-well capacity (14.6k e- vs. 38.2k e-), still shows mild amp glow on long guide frames, blocks near-infrared imaging past 700nm unless you swap the front glass, and lacks native compatibility with ZWO's closed ASIAIR ecosystem. Buy it for budget PC-based planetary starts and autoguiding; choose the ASI662MC for maximum dynamic range and future growth.",
+      "pros": [
+        "Built-in UV/IR cut glass gives accurate planet colors right out of the box",
+        "128MB DDR buffer stabilizes USB 3.0 frame streaming on older field laptops",
+        "Significantly cheaper than ZWO alternatives while matching 2.9-micron sampling"
+      ],
+      "cons": [
+        "Incompatible with ZWO ASIAIR controllers and exhibits mild amp glow on long exposures",
+        "Lower 14.6k e- well capacity and fixed IR-cut window limit infrared planetary work"
+      ],
+      "queryUS": "Svbony SV305 Pro IMX290 astronomy camera",
+      "queryES": "Svbony SV305 Pro camara astronomica IMX290"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Match a Planetary CMOS Camera to Your Telescope and Barlow",
+    "paragraphs": [
+      "Start with your telescope's native focal ratio and work backward using the 5x pixel rule before reading marketing megapixel counts. If you own an f/5 or f/6 Newtonian reflector or a fast ED refractor, a 2.9-micron sensor like the ZWO ASI662MC (or budget Svbony SV305 Pro) hits critical f/14.5 sampling cleanly with a single quality 2.5x or 3x apochromatic Barlow. By contrast, an f/10 Schmidt-Cassegrain pairs either with the 2.0-micron ASI678MC natively at f/10, the ASI662MC plus a mild 1.5x Barlow, or an existing 3.75-micron ASI224MC behind a 2x Barlow.",
+      "Next, look closely at your full-well capacity and whether you plan to dabble in deep-sky live stacking or infrared seeing filters. Older 1.25-inch planetary chips often clip bright cloud bands or require extensive dark-frame libraries to hide amplifier glow. Stepping up to STARVIS 2 silicon like the IMX662 removes amp glow completely and doubles electron capacity, giving you cleaner Jupiter belt transitions and stress-free 10-second EAA captures of the Ring or Dumbbell Nebulae.",
+      "Finally, budget for the two inexpensive accessories that actually determine capture sharpness: a threaded 1.25-inch UV/IR cut filter for AR-window ZWO cameras (without it, infrared contamination turns RGB planets washed out and slightly soft) and an Atmospheric Dispersion Corrector (ADC) if planets sit below 35 degrees elevation in your local sky. Pair clean collimation, active cooling fans, and USB 3.0 ROI framing, and a $150–$200 camera routinely outperforms visual memory of any backyard eyepiece."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is the ZWO ASI662MC worth upgrading to if I already own an ASI224MC?",
+      "answer": "For pure high-elevation planetary video at f/19–f/20 on an SCT, your ASI224MC still captures crisp detail, so an upgrade is optional rather than urgent. However, if amp glow ruins your deep-sky EAA stacks, you want wider 1080p lunar framing, or you shoot fast f/5–f/6 telescopes where f/14.5 sampling is far easier to hit than f/18.75, the ASI662MC is a clear upgrade."
+    },
+    {
+      "question": "Do I need a UV/IR cut filter with the ZWO ASI662MC and ASI224MC?",
+      "answer": "Yes. Both cameras ship with clear anti-reflective (AR) protective windows rather than IR-blocking glass. Because Sony CMOS RGB color filters become transparent past 800nm, omitting a 1.25-inch UV/IR cut filter blends infrared haze into every color channel, distorting Jupiter's hues and softening refractor focus."
+    },
+    {
+      "question": "Can the ZWO ASI662MC shoot deep-sky astrophotography?",
+      "answer": "It excels at bright, compact deep-sky targets via Electronically Assisted Astronomy (EAA) live stacking—such as M13, M42, and planetary nebulae—using 5-to-15-second exposures with zero amp glow. Because the sensor lacks thermoelectric Peltier cooling and spans a small 5.6 x 3.1mm field, it is not ideal for faint, sprawling emission nebulae."
+    },
+    {
+      "question": "Should I buy the ZWO ASI662MC or ASI678MC for a Celestron 8SE?",
+      "answer": "At native f/10 on a Celestron 8SE, the 2.0-micron ZWO ASI678MC reaches critical 5x sampling without any Barlow and frames much wider 4K lunar views. Choose the ASI662MC if you want to save budget, already own a good 1.5x or 2x Barlow, or plan to reuse the camera on faster f/5 refractors and Newtonians."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "moon-observing-guide-terminator-and-top-craters",
+    "observing-jupiters-cloud-belts-and-great-red-spot",
+    "observing-mars-at-opposition-polar-caps-guide",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "ZWO ASI662MC",
+    "ZWO ASI224MC",
+    "ZWO ASI678MC",
+    "Svbony SV305 Pro"
+  ],
+  "amazonProductFocus": "ZWO ASI662MC, ZWO ASI224MC, ZWO ASI678MC, and Svbony SV305 Pro"
+}

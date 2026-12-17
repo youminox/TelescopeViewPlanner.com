@@ -1,0 +1,188 @@
+{
+  "id": 72,
+  "type": "informational",
+  "cluster": "smart-goto-astro",
+  "slug": "astronomy-camera-pixel-pitch-and-arcsec-sampling",
+  "primaryKeyword": "arcseconds per pixel telescope calculator guide",
+  "secondaryKeywords": [
+    "nyquist sampling planetary imaging",
+    "5x pixel size focal ratio rule",
+    "oversampling vs undersampling",
+    "camera sensor fov calculation"
+  ],
+  "title": "Camera Sensor Size, Pixel Pitch & Arcsec/Pixel Guide",
+  "metaDescription": "Master the 206.265 sampling formula and the 5× pixel-size focal-ratio rule to match ZWO or Svbony CMOS cameras to your telescope without oversampling.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "wordCount": 1494,
+  "readTimeMinutes": 7,
+  "directAnswer": "Calculate telescope image scale using Image Scale (arcsec/pixel) = (Pixel Pitch in µm / Focal Length in mm) × 206.265. For deep-sky imaging, target 1.0 to 2.0 arcseconds per pixel to match typical atmospheric seeing without starving pixels of light. For lucky-imaging planetary work, apply the 5× rule: match your effective focal ratio to roughly five times your pixel size in microns.",
+  "keyTakeaways": [
+    "The constant 206.265 converts radians to arcseconds, linking physical pixel width in microns directly to sky resolution per pixel at any focal length.",
+    "Nyquist sampling requires at least two pixels across the smallest resolvable detail—roughly half the seeing FWHM for deep-sky or half the Airy disk for planets.",
+    "Oversampling below 0.5 arcseconds per pixel on long deep-sky exposures weakens signal-to-noise ratio and exaggerates mount tracking jitter without revealing sharper structure.",
+    "Sensor physical width and height dictate total field of view independently of pixel pitch, calculated via (Sensor mm / Focal Length mm) × 57.3 degrees."
+  ],
+  "comparisonTable": {
+    "caption": "Real-World Image Scale & Critical Focal Ratio Targets Across Common Setups",
+    "headers": [
+      "Telescope Focal Length",
+      "Camera Pixel Pitch",
+      "Native Image Scale",
+      "Target Planetary f/Ratio (5×)",
+      "Typical Imaging Application"
+    ],
+    "rows": [
+      [
+        "400mm (f/5 APO)",
+        "2.9 µm (ASI585MC)",
+        "1.50\"/px",
+        "f/14.5 (with ~3× Barlow)",
+        "Sweet-spot wide-field DSO & EAA"
+      ],
+      [
+        "400mm (f/5 APO)",
+        "3.76 µm (APS-C CMOS)",
+        "1.94\"/px",
+        "f/18.8",
+        "Forgiving large nebulae & mosaics"
+      ],
+      [
+        "750mm (f/5 Newton)",
+        "2.9 µm (ASI662MC)",
+        "0.80\"/px",
+        "f/14.5 (3× Barlow = 2250mm)",
+        "Fast DSO EAA or 3× Barlow planets"
+      ],
+      [
+        "1200mm (f/5.9 Dob)",
+        "2.9 µm (ASI662MC)",
+        "0.50\"/px",
+        "f/14.5 (2.5× Barlow = 3000mm)",
+        "High-fps lunar & planetary video"
+      ],
+      [
+        "2032mm (f/10 SCT)",
+        "3.76 µm (IMX571)",
+        "0.38\"/px (0.76\" bin 2×2)",
+        "f/18.8 (2× Barlow = 4064mm)",
+        "Tiny galaxies & steady-seeing planets"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-206-265-arcsec-per-pixel-formula",
+      "heading": "Why 206.265 Governs Every Telescope and Camera Pairing",
+      "paragraphs": [
+        "Every astrophotography camera pairing starts with one universal equation: Image Scale (arcseconds per pixel) = (Pixel Pitch in microns / Telescope Focal Length in millimeters) × 206.265. That magic number 206.265 is not arbitrary—one radian equals 206,264.8 arcseconds, and dividing microns by millimeters leaves a factor of 1,000 that lands directly on 206.265. Plug in a ZWO ASI585MC with 2.9 µm pixels behind a 400mm refractor, and you immediately get (2.9 / 400) × 206.265 = 1.50 arcseconds per pixel.",
+        "Knowing your exact pixel scale answers before buying gear whether a rig suits sprawling emission nebulae, live-stacking sessions, or tiny Saturn moons. If you are transitioning from eyepiece stargazing into digital sensors, compare live capture workflows in our [visual astronomy vs. EAA live stacking guide](/smart-goto-astro/visual-astronomy-vs-eaa-live-stacking-explained/), or match entry imaging scopes in our [best beginner astrophotography telescopes](/smart-goto-astro/best-beginner-astrophotography-telescopes/) comparison."
+      ],
+      "bullets": [
+        "Quick formula: Scale (\"/px) = (Pixel µm ÷ Focal Length mm) × 206.265.",
+        "Example 1: 3.76 µm pixel at 500mm FL = 1.55\"/px (textbook deep-sky balance).",
+        "Example 2: 2.9 µm pixel at 2032mm FL = 0.29\"/px (heavily oversampled unless binned)."
+      ]
+    },
+    {
+      "id": "nyquist-sampling-and-deep-sky-seeing-limits",
+      "heading": "Nyquist Sampling, Atmospheric Seeing, and Deep-Sky Sweet Spots",
+      "paragraphs": [
+        "According to the Nyquist-Shannon sampling theorem, resolving a real feature cleanly requires at least two pixels across its minimum width—meaning 2 to 3 pixels across your night sky's atmospheric seeing disk (FWHM). Under typical suburban or dark-sky North American conditions, steady long-exposure seeing hovers around 2.0 to 3.5 arcseconds. Divide that seeing disk by two or three, and the practical deep-sky sampling sweet spot lands cleanly between 1.0 and 2.0 arcseconds per pixel.",
+        "Straying far outside that window creates immediate visual headaches. Undersampling above 3.0 arcseconds per pixel—common when pairing big 6 µm DSLR pixels with tiny 200mm camera lenses—renders tight stars as jagged, blocky squares and squanders fine dust-lane texture. Conversely, oversampling below 0.5 arcseconds per pixel on a 2032mm Schmidt-Cassegrain divides faint nebula photons across four times as many pixels, cratering signal-to-noise ratio per exposure while making tiny 0.8-arcsecond mount guiding wobbles smear stars into ovals. Keep periodic tracking sharp using steps from our [GoTo telescope alignment troubleshooting guide](/smart-goto-astro/goto-telescope-skyalign-troubleshooting-guide/)."
+      ]
+    },
+    {
+      "id": "the-5x-pixel-pitch-rule-for-planetary-imaging",
+      "heading": "The 5× Pixel-Pitch Rule for Planetary and Lunar Lucky Imaging",
+      "paragraphs": [
+        "High-speed planetary video throws deep-sky seeing limits out the window. By shooting 50 to 120 frames per second in short 5-to-15-millisecond bursts and stacking the sharpest 15% of frames, lucky imaging freezes atmospheric turbulence and pushes resolution right down to your mirror's diffraction limit (Airy disk). Under optical diffraction theory in blue-green light (~500nm), Nyquist sampling the telescope's finest resolvable contrast happens when your effective focal ratio equals roughly 5 times the camera's pixel pitch in microns.",
+        "Put that rule to work on modern 2.9-micron Sony STARVIS 2 sensors like the ZWO ASI662MC: 5 × 2.9 = f/14.5. If your telescope is an f/5 Newtonian, adding a 3× Barlow lifts effective focal ratio to f/15—dead on target. On an f/10 Schmidt-Cassegrain, a simple 1.5× or 2× Barlow lands comfortably in the f/15 to f/20 zone. Adjust dynamically for local skies: drop down to 3.5× or 4× pixel size when jet-stream seeing shimmers, or push to 6× when Jupiter hangs rock-steady overhead after thorough mirror collimation with [laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/)."
+      ],
+      "bullets": [
+        "Planetary target focal ratio = 5 × Pixel Size (µm) for good atmospheric seeing.",
+        "Mediocre seeing fallback = 3.5× to 4× Pixel Size (µm) for faster shutter speeds.",
+        "Exceptional seeing ceiling = 6× to 7× Pixel Size (µm); pushing higher only dims frames."
+      ]
+    },
+    {
+      "id": "sensor-dimensions-and-true-field-of-view",
+      "heading": "Pixel Pitch vs. Sensor Size: Calculating True Field of View",
+      "paragraphs": [
+        "New imagers routinely confuse pixel size with total sensor framing, assuming small pixels always mean narrow images. In reality, pixel pitch sets your image scale (\"/px), whereas total sensor width and height in millimeters determine your True Field of View (TFOV): FOV (degrees) = (Sensor Dimension in mm / Focal Length in mm) × 57.2958. Two cameras sharing identical 2.9 µm pixels deliver the exact same arcsecond-per-pixel magnification on a given telescope, yet a larger physical chip captures far more sky around your target.",
+        "Compare the popular ZWO ASI662MC and ZWO ASI585MC side by side. Both share 2.9 µm pixels and zero amp glow, producing identical planetary detail per pixel at f/14.5. However, the ASI662MC packs a compact 5.6 × 3.1mm (1/2.8-inch) chip suited to tiny planets and tight lunar craters, while the ASI585MC expands to an 11.1 × 6.3mm (1/1.2-inch) frame—capturing nearly four times more sky area so the full lunar disk or sweeping Orion Trapezium nebulae fit without tedious multi-panel mosaics."
+      ]
+    },
+    {
+      "id": "software-binning-and-focal-reducers",
+      "heading": "Fixing Mismatched Sampling With Focal Reducers and Binning",
+      "paragraphs": [
+        "When your existing telescope and camera land poorly matched, optical modifiers and sensor binning offer clean mathematical fixes. Long f/10 Schmidt-Cassegrains or f/8 Ritchey-Chrétiens oversample badly at native focal length on modern 2.9 µm to 3.76 µm CMOS chips. Threading a 0.63× or 0.7× focal reducer ahead of the sensor widens your field of view while speeding up light collection—dropping exposure times by roughly half and shifting image scale right back toward 1.0\"/px.",
+        "Alternatively, enabling 2×2 software binning groups four adjacent pixels into a single super-pixel, doubling your effective pixel pitch (for instance, turning 2.9 µm into 5.8 µm) and cutting image scale in half. Remember one crucial CMOS distinction compared with older CCDs: CMOS hardware read noise does not drop fourfold on-chip during binning, yet post-stacking or driver-level 2×2 binning still yields a clean 2× improvement in spatial signal-to-noise ratio and eliminates bloated oversampled star profiles without buying new glass."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "ZWO ASI662MC",
+      "brand": "ZWO",
+      "badge": "Best Dedicated Planetary CMOS",
+      "reason": "Features ultra-low-noise 2.9 µm STARVIS 2 pixels that reach textbook critical planetary sampling at f/14.5 with a simple 2x or 3x Barlow.",
+      "specs": [
+        "2.9 µm Pixel Pitch (1920×1080 IMX662)",
+        "5.6 × 3.1mm (1/2.8\") Sensor, Zero Amp Glow",
+        "USB 3.0 High-Speed Up to 107.6 fps"
+      ],
+      "queryUS": "ZWO ASI662MC planetary camera",
+      "queryES": "ZWO ASI662MC camara planetaria"
+    },
+    {
+      "name": "ZWO ASI585MC",
+      "brand": "ZWO",
+      "badge": "Best Dual Planetary & EAA Chip",
+      "reason": "Pairs the same 2.9 µm critical planetary pixel pitch with a 4× larger 4K sensor area for wide lunar mosaics and fast deep-sky EAA.",
+      "specs": [
+        "2.9 µm Pixel Pitch (3840×2160 IMX585)",
+        "11.1 × 6.3mm (1/1.2\") Sensor, 40k e- Full Well",
+        "USB 3.0 High-Speed Up to 47 fps at 4K"
+      ],
+      "queryUS": "ZWO ASI585MC astronomy camera",
+      "queryES": "ZWO ASI585MC camara astronomica"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is oversampling bad for astrophotography?",
+      "answer": "Mild oversampling (0.7 to 0.9 arcseconds per pixel) works fine on steady nights with tight autoguiding, but heavy oversampling below 0.5 arcseconds per pixel hurts deep-sky images. You spread faint photons across too many pixels, lower signal-to-noise ratio, and reveal mount tracking errors without capturing extra detail past atmospheric blur."
+    },
+    {
+      "question": "How do I hit the 5x pixel rule if my telescope is f/5?",
+      "answer": "Insert a quality apochromatic Barlow lens between the focuser and camera. Multiplying an f/5 telescope by a 3x Barlow—such as the Celestron X-Cel LX 3x—converts your system into an f/15 light cone, matching 2.9-micron sensors like the ZWO ASI662MC or ASI585MC almost exactly."
+    },
+    {
+      "question": "Does a smaller pixel size always give sharper telescope photos?",
+      "answer": "Only up to the limit set by your telescope's aperture diffraction and atmospheric seeing. Once your image scale reaches roughly 1.0\"/px for long-exposure deep-sky work or 5× pixel pitch in focal ratio for planetary video, shrinking pixels further only reduces field of view and slows photon accumulation per pixel."
+    },
+    {
+      "question": "What focal length do I need for 1.5 arcseconds per pixel with a 3.76 µm camera?",
+      "answer": "Rearranging the 206.265 equation gives Focal Length = (3.76 × 206.265) / 1.5, which equals roughly 517mm. That is why popular 70mm to 80mm f/6 ED refractors paired with 0.8x reducers (around 380mm to 480mm FL) match 3.76-micron IMX533 and IMX571 cameras so effortlessly."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "visual-astronomy-vs-eaa-live-stacking-explained",
+    "best-beginner-astrophotography-telescopes",
+    "goto-telescope-skyalign-troubleshooting-guide",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "ZWO ASI662MC",
+    "ZWO ASI585MC",
+    "Celestron X-Cel LX 2x Barlow"
+  ],
+  "amazonProductFocus": "ZWO ASI662MC, ZWO ASI585MC, and Celestron X-Cel LX 2x Barlow"
+}

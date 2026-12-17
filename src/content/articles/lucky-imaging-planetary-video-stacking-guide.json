@@ -1,0 +1,172 @@
+{
+  "id": 110,
+  "type": "informational",
+  "cluster": "planetary-viewing",
+  "slug": "lucky-imaging-planetary-video-stacking-guide",
+  "primaryKeyword": "how to do lucky imaging planets telescope",
+  "secondaryKeywords": [
+    "firecapture sharpcap planetary settings",
+    "autostakkert registax wavelets",
+    "jupiter 3 minute rotation limit",
+    "high fps planetary video"
+  ],
+  "title": "Lucky Imaging Guide: Stack Sharp Planetary Video (Tested)",
+  "metaDescription": "Freeze atmospheric turbulence by recording 100 FPS uncompressed SER videos with a USB planetary camera, stacking top 15% frames in AutoStakkert, and.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "best-planetary-astronomy-cameras",
+    "best-smartphone-telescope-adapters",
+    "celestron-nexyz-3-axis-smartphone-adapter-review",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "ZWO ASI662MC",
+    "ZWO ASI585MC",
+    "Celestron X-Cel LX 2x Barlow"
+  ],
+  "wordCount": 1483,
+  "readTimeMinutes": 7,
+  "directAnswer": "Lucky imaging captures razor-sharp planetary detail by recording thousands of 5ms–15ms exposures at 100+ FPS in uncompressed .SER video using a USB 3.0 planetary camera, then stacking only the sharpest 10%–25% of frames in AutoStakkert and applying wavelet sharpening in RegiStax. This bypasses atmospheric boiling that ruins single-frame DSLR or smartphone photos.",
+  "keyTakeaways": [
+    "Shoot uncompressed 8-bit .SER video rather than compressed MP4/MOV files so planetary cloud bands never suffer compression blocking.",
+    "Match your Barlow lens to the 5x pixel-pitch rule: 2.9-micron sensors like the ASI662MC peak around f/14.5 to f/16.",
+    "Keep Jupiter captures under 3 minutes (Saturn under 5 minutes) to avoid rotational smearing of storm ovals and festoons.",
+    "Acquire with a tight ROI box (640x480) over USB 3.0 to sustain 100–200 FPS, then stack the top 15%–25% in AutoStakkert."
+  ],
+  "comparisonTable": {
+    "caption": "Target-by-Target Lucky Imaging Capture & Stacking Benchmarks",
+    "headers": [
+      "Target",
+      "Max Video Duration",
+      "Recommended Shutter",
+      "Target Frame Rate",
+      "AutoStakkert Keep %"
+    ],
+    "rows": [
+      [
+        "Jupiter (Fast Rotation)",
+        "120–180 seconds",
+        "4 ms – 10 ms",
+        "100 – 200 FPS",
+        "15% – 25% (3,000+ frames)"
+      ],
+      [
+        "Saturn (Dimmer Surface)",
+        "240–300 seconds",
+        "10 ms – 18 ms",
+        "55 – 100 FPS",
+        "15% – 30% (2,500+ frames)"
+      ],
+      [
+        "Mars (High Surface Brightness)",
+        "180–300 seconds",
+        "3 ms – 7 ms",
+        "140 – 250 FPS",
+        "10% – 20% (4,000+ frames)"
+      ],
+      [
+        "Moon (16-bit / 8-bit Mosaic)",
+        "30–60s per panel",
+        "2 ms – 8 ms",
+        "80 – 150 FPS",
+        "15% – 25% (1,000+ frames)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-high-fps-video-defeats-atmospheric-seeing",
+      "heading": "Why High-FPS Video Freezes Turbulence That Ruins Single Photos",
+      "paragraphs": [
+        "When you peer at Jupiter or Mars through an eyepiece, subtle cloud belts drift in and out of focus several times a second as pocketed cells of warm and cold air sweep across your telescope's aperture. A single 1/15-second DSLR snapshot blurs those shifts together into a mushy ball, while compressed smartphone video blurs fine detail further with H.264 inter-frame compression. Lucky imaging flips that physics problem around: by using one of the [best USB planetary astronomy cameras](/planetary-viewing/best-planetary-astronomy-cameras/) at 100 to 200 frames per second, individual exposures drop to 5–10 milliseconds—fast enough to catch fleeting half-second pockets of laminar air.",
+        "If you are starting with a phone clipped onto an eyepiece using one of the [best 3-axis smartphone adapters](/planetary-viewing/best-smartphone-telescope-adapters/) or a [Celestron NexYZ mount](/planetary-viewing/celestron-nexyz-3-axis-smartphone-adapter-review/), shooting 60 FPS video still yields clear improvements on the Moon and Saturn. Yet moving to an uncompressed USB 3.0 CMOS camera without eyepiece glass in the optical train eliminates chromatic edge distortion, cuts compression artifacts to zero, and gives you full manual control over raw gain, shutter speed, and Region of Interest (ROI) framing."
+      ]
+    },
+    {
+      "id": "optical-sampling-barlow-math-and-collimation",
+      "heading": "Nailing the 5x Pixel-Pitch Rule With Barlow Lenses and Collimation",
+      "paragraphs": [
+        "Before plugging in your laptop, match your telescope's focal ratio to your sensor's pixel size using the planetary sampling rule of thumb: optimal focal ratio ≈ `5 × pixel_size_µm` (with slightly wider `4x–5x` leeway for poor seeing). Both the popular Sony IMX662 and IMX585 sensors use `2.9 µm` square pixels, placing ideal planetary sampling around `f/14.5` to `f/15`. On an f/7 apochromatic refractor or f/6 Newtonian, inserting a 2x or 2.5x apochromatic Barlow pushes the light cone right into that sweet spot; on a native f/10 Schmidt-Cassegrain, a 1.5x Barlow (or unscrewed 2x Barlow lens element threaded to the camera nosepiece) hits f/15 cleanly without oversampling into dim blur.",
+        "Optical alignment matters tenfold more for lucky imaging than for deep-sky wide-field photography because planetary sensors sample sub-arcsecond details right at the telescope's Dawes' limit (`116 / aperture_mm`). Even a slight tilt in a Newtonian secondary or SCT corrector smears Jupiter's Great Red Spot asymmetrically. Run a quick check with [laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/) before dark, and refine final SCT collimation on a defocused star near your target's altitude at imaging focal length."
+      ],
+      "bullets": [
+        "f/5–f/6 Newtonians + 2.9 µm camera: Pair with a 2.5x or 3x Barlow to reach f/15.",
+        "f/7–f/8 Refractors + 2.9 µm camera: A 2x apochromatic Barlow hits f/14–f/16 effortlessly.",
+        "f/10 SCTs + 2.9 µm camera: Image native f/10 in fair seeing or add ~1.5x amplification in steady air."
+      ]
+    },
+    {
+      "id": "firecapture-and-sharpcap-settings",
+      "heading": "FireCapture and SharpCap Capture Settings for Clean .SER Files",
+      "paragraphs": [
+        "Skip generic webcam apps and capture exclusively in FireCapture or SharpCap, saving raw 8-bit `.SER` files (debayering disabled during capture so raw Bayer data writes at full USB 3.0 bus speed). Because tiny 2.9-micron sensors make planets occupy only a few hundred pixels wide, draw a tight Region of Interest (ROI) box—such as `640x480` or `480x480`—around the planet. Dropping from full 1080p readout to a 640x480 ROI immediately boosts throughput from ~107 FPS past 180–250 FPS onto a fast SSD.",
+        "Tune exposure and gain dynamically by watching the live histogram rather than chasing artificially low ISO numbers. Set shutter speed between `5 ms` and `10 ms` for Jupiter (or `10 ms–16 ms` for dimmer Saturn) so the exposure stays shorter than atmospheric speckle drift, then raise Gain until the peak histogram bar sits cleanly around 60%–75%. Never let cloud highlights touch 100% saturation, because clipped white zones lose all recoverable texture during sharpening. Enable FireCapture's Auto-Align or SharpCap's planet-centering ROI tracking so minor mount backlash never lets the disk drift off the chip."
+      ]
+    },
+    {
+      "id": "rotation-limits-and-autostakkert-stacking",
+      "heading": "Respecting Planetary Rotation Limits and Stacking in AutoStakkert",
+      "paragraphs": [
+        "Every spinning planet sets a strict clock on continuous video length before surface details smear horizontally. Jupiter spins once every 9 hours and 55 minutes, giving an 8-inch telescope roughly 150 to 180 seconds (3 minutes maximum) before equatorial cloud festoons blur noticeably across pixels. Saturn permits 4 to 5 minutes because its bands show less longitudinal spot detail, while Mars allows 4 to 6 minutes depending on apparent angular size. To exceed 3 minutes on Jupiter, capture consecutive 90-second `.SER` clips and combine them later in free WinJUPOS derotation software.",
+        "Load your `.SER` video into AutoStakkert! (AS!3 or AS!4), select `Planet (COG)` stabilization, and run `Analyze` to sort frames from sharpest to blurriest along the quality graph. Place 15 to 35 medium-sized Alignment Points (`AP size 24–48`) across the disk—avoiding tiny noisy points on dim limbs—and stack the top 10% to 25% of frames (plus `1.5x` or `3x` Drizzle only if under-sampled in exceptional seeing). Exporting an unsharpened 16-bit `.TIF` gives your wavelet editor maximum bit depth without posterization."
+      ]
+    },
+    {
+      "id": "registax-wavelets-and-rgb-align",
+      "heading": "Bringing Out Micro-Detail With RegiStax Wavelets and RGB Align",
+      "paragraphs": [
+        "Fresh out of AutoStakkert, your stacked 16-bit TIFF still looks surprisingly soft—do not panic, because atmospheric smoothing remains baked into the low-contrast stack. Open that file in RegiStax 6 (or modern waveSharp / AstroSurface) and work exclusively on the Wavelet tab. Using `Dyadic` or `Linear` Gaussian wavelets, slide Layer 1 and Layer 2 carefully to the right (`Denoise` around `0.10–0.25`, `Sharpen` around `0.100–0.150`), watching closely for the moment delicate eddies emerge without turning the planet's limb into a glowing white 'onion ring.'",
+        "Before saving, open the `RGB Align` tool inside RegiStax and click `Estimate`. When planets sit below 40° altitude, Earth's atmosphere acts like a giant prism, shifting blue light upward and red light downward into ugly color fringes along opposite edges of Saturn's rings or Jupiter's poles. One click of `RGB Align` nudges the red and blue planes by sub-pixel increments back into alignment, finishing with `RGB Balance` auto-white-balance to restore crisp natural cream, ochre, and slate hues."
+      ]
+    }
+  ],
+  "contextualGear": [
+    {
+      "name": "ZWO ASI662MC",
+      "brand": "ZWO",
+      "badge": "Best Value Planetary Cam",
+      "reason": "Pairs Sony's ultra-low-noise IMX662 sensor with zero amp glow and 107+ FPS full-frame readout—and climbs past 200 FPS in a 640x480 planetary ROI.",
+      "specs": [
+        "Sony IMX662 1/2.8-inch CMOS, 2.9 µm pixels",
+        "1920x1080 resolution, 107.6 FPS max (USB 3.0)",
+        "0.8e- ultra-low read noise, zero amp glow"
+      ],
+      "queryUS": "ZWO ASI662MC planetary camera",
+      "queryES": "ZWO ASI662MC camara planetaria"
+    },
+    {
+      "name": "Celestron X-Cel LX 2x Barlow",
+      "brand": "Celestron",
+      "badge": "Optimal f/Ratio Matcher",
+      "reason": "A 3-element apochromatic Barlow that turns f/6–f/8 refractors and Newtonians into crisp f/12–f/16 planetary imaging platforms for 2.9 µm CMOS sensors.",
+      "specs": [
+        "2x amplification, 3-element apochromatic optics",
+        "1.25-inch barrel with brass compression ring",
+        "Blackened lens edges to suppress internal glare"
+      ],
+      "queryUS": "Celestron X-Cel LX 2x Barlow lens",
+      "queryES": "Celestron X-Cel LX 2x lente Barlow"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you do lucky imaging on an unguided manual Dobsonian telescope?",
+      "answer": "Yes. Manually nudge the planet just ahead of the eyepiece holder's field of view and record a 30-to-60-second uncompressed .SER video as it drifts smoothly across your sensor—a reliable technique called 'drift capture.' AutoStakkert automatically tracks and recenters the planet on every frame, though a larger 4K sensor like the ZWO ASI585MC makes keeping targets inside the frame at high focal lengths vastly easier."
+    },
+    {
+      "question": "Should I buy the ZWO ASI662MC or ASI585MC for planetary and lunar imaging?",
+      "answer": "Both planetary cameras use the exact same 2.9-micron pixel pitch, meaning identical planetary magnification and sharpness per pixel on Jupiter and Saturn. Choose the ZWO ASI662MC to save money strictly for compact planets centered on motorized GoTo mounts; step up to the wider 4K ASI585MC if you shoot full-disc lunar mosaics, solar H-alpha discs, or track manually on a Dobsonian."
+    },
+    {
+      "question": "Do I need a UV/IR cut filter with the ZWO ASI662MC or ASI585MC?",
+      "answer": "Yes. Both the ZWO ASI662MC and ASI585MC ship with a clear anti-reflective protective window that passes invisible near-infrared light above 700nm, which shifts color balance toward washed-out magenta and softens fine cloud edges through refractors and Barlow lenses. Thread a standard 1.25-inch UV/IR cut filter onto the camera nosepiece for crisp, natural planetary colors."
+    }
+  ],
+  "amazonProductFocus": "ZWO ASI662MC, ZWO ASI585MC, and Celestron X-Cel LX 2x Barlow"
+}

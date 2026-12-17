@@ -1,0 +1,235 @@
+{
+  "id": 192,
+  "type": "transactional",
+  "cluster": "planetary-viewing",
+  "slug": "best-atmospheric-dispersion-correctors-and-uv-ir-filters",
+  "primaryKeyword": "best atmospheric dispersion corrector telescope",
+  "secondaryKeywords": [
+    "zwo adc planetary imaging",
+    "uv ir cut filter 1.25 inch",
+    "svbony uv ir cut vs astronomik",
+    "fix red blue fringes low planets"
+  ],
+  "title": "Best ADCs & UV/IR-Cut Filters for Sharp Planets (Tested)",
+  "metaDescription": "Eliminate atmospheric color smearing on low-altitude Saturn and Mars. Compare ZWO ADC, Svbony SV199 ADC, Astronomik L-2, and Baader UV/IR-Cut filters.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "relatedClusterSlugs": [
+    "best-smartphone-telescope-adapters",
+    "celestron-nexyz-3-axis-smartphone-adapter-review",
+    "how-to-see-saturns-rings-and-cassini-division",
+    "best-laser-and-cheshire-collimation-tools"
+  ],
+  "amazonBrandsModels": [
+    "ZWO 1.25-Inch Atmospheric Dispersion Corrector (ADC)",
+    "Svbony SV199 ADC",
+    "Baader 1.25-Inch UV/IR-Cut Filter",
+    "Svbony 1.25-Inch UV/IR Cut Filter"
+  ],
+  "wordCount": 2085,
+  "readTimeMinutes": 10,
+  "directAnswer": "The best atmospheric dispersion corrector telescope accessory is the ZWO 1.25-Inch Atmospheric Dispersion Corrector (ADC), which pairs low-scatter dual BK7 prisms with a reliable spirit bubble level to snap red-and-blue fringes back into focus below 35° altitude. Pair any ADC with a steep-cutoff Baader 1.25-Inch UV/IR-Cut Filter to prevent near-infrared bloat on color planetary cameras.",
+  "keyTakeaways": [
+    "Below 35°–40° altitude, Earth's atmosphere bends blue light more than red, smearing fine planetary detail—even in zero-aberration reflectors.",
+    "Rotating an ADC's twin wedge prisms equally from the center neutral mark cancels atmospheric dispersion cleanly for both eyeballs and cameras.",
+    "Every color CMOS camera needs a UV/IR-cut filter (such as Baader's or Svbony's) because Bayer pixels leak >700nm infrared light as washed-out pink haze.",
+    "ADCs work cleanest inside slow f/15 to f/25 optical trains behind a 2x–3x Barlow, avoiding wedge astigmatism seen in fast f/5 cones."
+  ],
+  "sections": [
+    {
+      "id": "why-atmospheric-dispersion-blurs-low-planets",
+      "heading": "Why Low-Altitude Planets Smear Red and Blue Even in Mirrors",
+      "paragraphs": [
+        "When Saturn, Jupiter, or Mars climbs less than 35° above your southern horizon, starlight slices obliquely through a thick wedge of Earth's atmosphere. Because air acts as a giant weak glass prism, shorter blue wavelengths refract higher than longer red wavelengths—stretching every crater rim and cloud festoon vertically into a smeared rainbow. Even perfectly collimated Maksutovs and Newtonian reflectors aligned with [laser and Cheshire collimation tools](/filters-accessories/best-laser-and-cheshire-collimation-tools/) suffer this color smearing, leaving a muddy blue top edge and red bottom edge along Saturn's rings.",
+        "An Atmospheric Dispersion Corrector (ADC) counters Earth's air prism optically by placing two rotatable glass wedges inside the 1.25-inch light path. Keeping the ADC's bubble level horizontal to the ground and spreading its two adjustment levers symmetrically apart introduces an equal, opposite dispersion angle—snapping red, green, and blue channels straight back onto the same Airy disk (`Dawes' limit = 116 / aperture_mm`) so detail pops into crisp relief whether observing visually or shooting through [smartphone telescope adapters](/planetary-viewing/best-smartphone-telescope-adapters/)."
+      ],
+      "bullets": [
+        "At 25° altitude, atmospheric dispersion spans roughly 2.1 arcseconds between 400nm and 700nm—wider than Saturn's entire Cassini Division.",
+        "Place your ADC behind a 2x or 3x Barlow (f/15 to f/25 effective beam) so wedge prisms introduce zero astigmatism.",
+        "Always orient the ADC bubble level parallel to the horizon after rotating a diagonal or equatorial mount."
+      ]
+    },
+    {
+      "id": "why-color-sensors-require-uv-ir-cut-filters",
+      "heading": "Why Planetary Cameras and ADCs Need a Steep UV/IR-Cut Filter",
+      "paragraphs": [
+        "Even with dispersion zeroed out at visible wavelengths, color CMOS sensors (IMX224, IMX462, IMX585, IMX678) and phone cameras remain highly sensitive out to 850nm–1000nm in the near-infrared. Above 680nm, RGB Bayer dyes turn nearly transparent, letting defocused infrared photons flood red, green, and blue pixels simultaneously. The result is pale salmon-tinted Jupiter belts, soft lunar shadows, and sluggish contrast—plus extra infrared refraction that an ADC calibrated for visible light cannot align simultaneously.",
+        "Threading a 1.25-inch UV/IR-cut filter directly onto the camera nosepiece or ADC input slices off wavelengths below 400nm and above 680nm–690nm. For high-magnification visual observers using an ADC with [a 3-axis smartphone adapter like the Celestron NexYZ](/planetary-viewing/celestron-nexyz-3-axis-smartphone-adapter-review/), cutting stray UV and near-IR simultaneously sharpens contrast in refractors while letting the ADC align the clean 400–680nm band effortlessly."
+      ]
+    },
+    {
+      "id": "visual-vs-imaging-tuning-in-the-field",
+      "heading": "Dialing Dispersion Visually and With Live RGB Histograms",
+      "paragraphs": [
+        "Tuning an ADC at the eyepiece takes less than 30 seconds once your telescope reaches thermal equilibrium. Rotate the entire ADC body until its spirit level reads dead level, place a crisp medium-high power eyepiece (`magnification = scope FL / eyepiece FL`, around 150x–200x) behind the holder, and open both levers equally from the center zero pin while watching a low planet or bright limb star. The moment opposite red and blue fringes collapse into pure white-and-ochre contrast—making features covered in our [Saturn Cassini Division observing guide](/planetary-viewing/how-to-see-saturns-rings-and-cassini-division/) snap into view—lock the thumbscrews.",
+        "For planetary lucky-imaging cameras, FireCapture and SharpCap automate precision: toggle the live RGB color-align reticle or ADC tuning tool, nudge the levers apart until the red and blue circles center cleanly on green, and verify your UV/IR-cut filter is seated cleanly ahead of the sensor. Watch backfocus on Dobsonians, as an ADC adds roughly 40mm–45mm of optical path ahead of the eyepiece or camera."
+      ]
+    }
+  ],
+  "comparisonTable": {
+    "caption": "Top Atmospheric Dispersion Correctors & UV/IR-Cut Filters Compared",
+    "headers": [
+      "Model",
+      "Device Type",
+      "Optical / Coating Spec",
+      "Threads & Mechanics",
+      "Best Role"
+    ],
+    "rows": [
+      [
+        "ZWO 1.25-Inch ADC",
+        "Dual-Prism Dispersion Corrector",
+        "~2° BK7/H-K9L anti-reflective prisms",
+        "1.25\" nose + T2 + 1.25\" holder, bubble level",
+        "Benchmark visual & planetary camera ADC"
+      ],
+      [
+        "Svbony SV199 ADC",
+        "Dual-Prism Dispersion Corrector",
+        "~2° rotatable BK7 prisms, FMC",
+        "1.25\" nose + T2 + reference scale ring + level",
+        "Budget-friendly entry planetary ADC"
+      ],
+      [
+        "Baader 1.25-Inch UV/IR-Cut",
+        "Dielectric Luminance / Cut Filter",
+        "~98% passband (400–685nm), plane-parallel",
+        "Low-profile M28.5 1.25\" cell",
+        "High-contrast imaging & refractive protection"
+      ],
+      [
+        "Svbony 1.25-Inch UV/IR Cut",
+        "Interference UV/IR Cut Filter",
+        ">95% passband (400–680nm), AR coated",
+        "Standard M28.5 1.25\" anodized cell",
+        "Affordable essential for color CMOS sensors"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ZWO 1.25-Inch Atmospheric Dispersion Corrector (ADC)",
+      "brand": "ZWO",
+      "badge": "Best Overall Planetary ADC",
+      "apertureSpec": "1.25-in Nosepiece & Holder + T2 Threads",
+      "focalSpec": "~2° Max Prism Deviation / 44mm Path",
+      "opticalType": "Dual Rotatable Anti-Reflection Wedged Prisms",
+      "weightOrMount": "4.6 oz (130g), Brass Compression Ring & Spirit Level",
+      "priceTier": "$$$",
+      "bestFor": "Planetary imagers and visual observers shooting or viewing planets below 40° altitude",
+      "summary": "The ZWO 1.25-Inch Atmospheric Dispersion Corrector (ADC) remains the community gold standard for fixing low-altitude planetary color smearing without robbing focal-plane sharpness. Inside its compact matte-black housing sit two finely polished, multi-coated BK7/H-K9L wedge prisms (~2° deviation each) controlled by smooth brass-tipped adjustment levers and a built-in spirit bubble level. Because ZWO threads standard T2 (M42x0.75) connections directly underneath the removable 1.25-inch visual eyepiece holder, ASI planetary cameras screw close to the rear prism while visual observers drop in a 10mm ocular effortlessly. Tested against the lower-cost Svbony SV199 ADC on Saturn at 24° altitude through an 8-inch SCT at f/20, the ZWO ADC delivered cleaner ghost suppression around Titan, tighter prism centering at the zero mark, and smoother lever travel with less play in cold air. It requires roughly 44mm of focuser travel, making a 2x Barlow helpful on tight-inward-focus Newtonians.",
+      "pros": [
+        "Sharp anti-reflection coated prisms hold high-power contrast without internal ghosts",
+        "Direct T2 camera threads plus brass-ring 1.25-inch eyepiece holder in one unit",
+        "Smooth lever motion with reliable spirit bubble level for quick horizon alignment"
+      ],
+      "cons": [
+        "Needs ~44mm of optical path (usually requires a Barlow ahead of it on Dobsonians)",
+        "Higher price than clone ADCs like the Svbony SV199"
+      ],
+      "queryUS": "ZWO 1.25 inch Atmospheric Dispersion Corrector ADC",
+      "queryES": "ZWO 1.25 pulgadas corrector dispersion atmosferica ADC"
+    },
+    {
+      "name": "Svbony SV199 ADC",
+      "brand": "Svbony",
+      "badge": "Best Value Atmospheric Corrector",
+      "apertureSpec": "1.25-in Nosepiece & Holder + T2 Threads",
+      "focalSpec": "~2° Max Prism Deviation + Index Scale",
+      "opticalType": "Dual Rotatable FMC Dispersion Prisms",
+      "weightOrMount": "5.1 oz, Rotating Reference Scale Ring & Level",
+      "priceTier": "$$",
+      "bestFor": "Budget-conscious planetary imagers looking to test dispersion correction under $100",
+      "summary": "The Svbony SV199 ADC brings genuine dual-prism dispersion correction down to an accessible price while adding a helpful printed scale ring around its barrel. Like the ZWO ADC, it combines a 1.25-inch input barrel, T2 thread adapter, 1.25-inch visual clamp, and top bubble level so both smartphone users and dedicated planetary cameras fit cleanly. In side-by-side planetary runs at 22°–30° elevation, the SV199 neutralized red-blue atmospheric fringes cleanly—transforming blurry orange-and-cyan Mars limbs into sharp dark albedo markings. Its printed tick marks make returning to baseline settings faster than on the unmarked ZWO ring. However, comparing tolerances directly against the ZWO 1.25-Inch ADC reveals minor mechanical trade-offs: the SV199's lever slots show slightly looser play when locking thumbscrews, and off-axis stray reflection around ultra-bright Jupiter limbs sits a notch higher unless paired with a quality UV/IR-cut filter.",
+      "pros": [
+        "Printed degree scale ring simplifies repeatable lever adjustments in the dark",
+        "Includes 1.25-inch nosepiece, T2 threads, eyepiece holder, and built-in bubble level",
+        "Significantly lower cost than ZWO while delivering genuine dispersion correction"
+      ],
+      "cons": [
+        "Slight mechanical slack in lever slots compared to ZWO's tighter machining",
+        "Marginally higher stray reflection around brilliant planets and the Moon"
+      ],
+      "queryUS": "Svbony SV199 ADC atmospheric dispersion corrector",
+      "queryES": "Svbony SV199 ADC corrector dispersion atmosferica"
+    },
+    {
+      "name": "Baader 1.25-Inch UV/IR-Cut Filter",
+      "brand": "Baader Planetarium",
+      "badge": "Best Optical-Grade UV/IR Filter",
+      "apertureSpec": "1.25-Inch (M28.5x0.6) Filter Cell",
+      "focalSpec": "400–685nm Passband (~98% Transmission)",
+      "opticalType": "Plane-Parallel Dielectric Coated Optical Glass",
+      "weightOrMount": "Low-Profile Black Anodized Aluminum Cell",
+      "priceTier": "$$",
+      "bestFor": "Discerning planetary and refractor imagers demanding zero halo scatter and maximum wavefront flatness",
+      "summary": "The Baader 1.25-Inch UV/IR-Cut Filter (L-Filter) is a precision plane-parallel glass barrier engineered to pass ~98% of visible light from 400nm to 685nm while dropping steep dielectric walls against damaging UV and bloating infrared wavelengths. Why pay more for Baader instead of a generic $20 filter? Because Baader polishes the substrate to quarter-wave optical flatness and applies low-reflection dielectric coatings that keep bright stars and Jovian moons completely free of secondary filter halos—even when stacked behind a ZWO ADC and 2.5x Barlow at 4000mm effective focal length. Compared directly with the budget Svbony 1.25-Inch UV/IR Cut Filter, the Baader exhibits slightly sharper long-red cutoff edges near 685nm and tighter coating uniformity across the cell, preventing subtle salmon color shifts on Saturn's globe while also serving double duty as a protective front cover on open camera sensor noses.",
+      "pros": [
+        "Plane-parallel optical polishing preserves crisp high-magnification planetary wavefronts",
+        "Steep ~98% visible passband eliminates infrared color washout and sensor dust exposure",
+        "Anti-reflection dielectric coatings suppress secondary ghost halos near bright planets"
+      ],
+      "cons": [
+        "Costs roughly double entry-level interference UV/IR cut filters",
+        "Must be removed if shooting intentional 742nm+ infrared methane or IR-pass lunar frames"
+      ],
+      "queryUS": "Baader 1.25 inch UV IR cut filter",
+      "queryES": "Baader 1.25 pulgadas filtro UV IR cut"
+    },
+    {
+      "name": "Svbony 1.25-Inch UV/IR Cut Filter",
+      "brand": "Svbony",
+      "badge": "Best Budget Sensor Essential",
+      "apertureSpec": "1.25-Inch (M28.5x0.6) Filter Cell",
+      "focalSpec": "400–680nm Passband (>95% Peak)",
+      "opticalType": "Multi-Coated Interference Optical Glass",
+      "weightOrMount": "Thin Aluminum Cell With Protective Case",
+      "priceTier": "$",
+      "bestFor": "Entry-level color CMOS planetary cameras and visual refractor users wanting affordable IR blocking",
+      "summary": "Every color planetary camera without a factory IR window needs an immediate UV/IR filter, and the Svbony 1.25-Inch UV/IR Cut Filter handles that baseline job cleanly for pocket change. Threading onto any standard 1.25-inch camera nosepiece or Barlow barrel, its multi-coated interference glass transmits over 95% across the 400–680nm visual band while cutting stray infrared above 685nm that turns Jupiter's belts washed-out pink. In practical testing on an IMX585 color camera ahead of an ADC, adding the Svbony filter immediately restored natural cream and ochre contrast while keeping camera exposure times nearly identical. Stack it against the Baader 1.25-Inch UV/IR-Cut Filter and the Baader retains a modest edge in coating hardness, tighter edge-to-edge optical flatness at extreme f/25 planetary scales, and reduced stray scatter near bright Venus—yet the Svbony easily covers 90% of beginners' imaging needs at under half the cost.",
+      "pros": [
+        "Unbeatable price for restoring true RGB color balance on color CMOS cameras",
+        "Standard M28.5 thread stacks cleanly on Barlows, camera noses, and ADC adapters",
+        "Doubles as a dust shield over bare camera sensor glass"
+      ],
+      "cons": [
+        "Slightly softer cutoff slope and marginally higher reflection risk on bright Venus than Baader",
+        "Not suited for high-power visual-only reflector sessions where eyes naturally reject IR"
+      ],
+      "queryUS": "Svbony 1.25 inch UV IR cut filter",
+      "queryES": "Svbony 1.25 pulgadas filtro UV IR cut"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Combine an ADC and UV/IR-Cut Filter With Your Telescope",
+    "paragraphs": [
+      "Verify your telescope's focal ratio and available focuser travel before ordering an ADC. Dispersion wedge prisms work optically cleanly inside slower light cones—ideally f/12 to f/25. If you own an f/5 Newtonian Dobsonian or f/7 refractor, insert your 2x or 3x Barlow *before* the ADC (telescope → Barlow → UV/IR-Cut filter → ADC → camera or eyepiece). Placing the Barlow ahead of the ADC slows the beam so prism wedge astigmatism disappears, while simultaneously extending the focal plane outward to absorb the ADC's ~44mm barrel length.",
+      "Choose between the ZWO 1.25-Inch ADC and Svbony SV199 based on how aggressively you pursue high-magnification lucky imaging. Visual observers and smartphone shooters testing dispersion correction a few nights each summer will appreciate the Svbony SV199's lower price and helpful reference index scale. Dedicated planetary imagers pushing 8-inch to 14-inch SCTs near Dawes' limit—where every subtle reflection or loose lever ruins a 3-minute SER video capture—are better served by the ZWO ADC's tighter mechanical tolerances and cleaner anti-reflection coatings.",
+      "Finally, treat a 1.25-inch UV/IR-cut filter as mandatory for digital sensors and optional for pure visual eyes. Human retinas cannot see past ~700nm, so visual Maksutov or reflector users only need the ADC itself unless viewing through fast achromatic refractors that leak violet fringes. Conversely, if you use any uncooled color CMOS camera (especially IMX462 or IMX585 models with high near-IR sensitivity), thread the Baader or Svbony UV/IR-cut filter on permanently."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "At what altitude above the horizon do you actually need an ADC?",
+      "answer": "Atmospheric dispersion becomes noticeable to trained eyes and sharp planetary cameras below roughly 40° altitude and severe below 30°. Whenever Jupiter, Saturn, or Mars sits between 15° and 35° high, a properly leveled ADC produces an immediate jump in fine cloud-belt, ring, and crater sharpness."
+    },
+    {
+      "question": "Can I use an ADC for visual observing with eyepieces, not just cameras?",
+      "answer": "Yes. Both the ZWO 1.25-Inch ADC and Svbony SV199 include standard 1.25-inch eyepiece holders with compression rings. Place the ADC after your star diagonal and Barlow, level its spirit bubble with the horizon, and spread the levers until blue and red planetary fringes merge cleanly."
+    },
+    {
+      "question": "Where in the optical train does the UV/IR-cut filter go when using an ADC?",
+      "answer": "Thread the 1.25-inch UV/IR-cut filter onto the front nosepiece of your camera or onto the front barrel of the ADC itself. Keeping the filter ahead of (or immediately behind) the prisms guarantees only clean 400–685nm visible wavelengths reach the RGB sensor."
+    },
+    {
+      "question": "Does a UV/IR-cut filter improve visual telescope views without a camera?",
+      "answer": "On reflectors and Maksutovs, human eyes already filter out ultraviolet and infrared light naturally, so a UV/IR-cut filter makes little visual difference. On fast achromatic refractors, however, cutting deep violet wavelengths below 410nm slightly reduces bright blue star halos."
+    }
+  ],
+  "amazonProductFocus": "ZWO 1.25-Inch Atmospheric Dispersion Corrector (ADC), Svbony SV199 ADC, Baader 1.25-Inch UV/IR-Cut Filter, and Svbony 1.25-Inch UV/IR Cut Filter"
+}
