@@ -124,8 +124,14 @@ export default function Footer() {
       <div className="border-t border-white/10 py-5 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-[#7c7c86]">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Owned by {OWNER_NAME} (
-            {OWNER_LOCATION})
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="text-[#c6c6ce] hover:text-white underline decoration-[#969369]/60 underline-offset-4 transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <div className="flex items-center gap-4">
             <a

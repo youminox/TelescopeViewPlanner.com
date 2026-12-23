@@ -14,6 +14,7 @@ export async function GET() {
   const urls: Array<{ loc: string; lastmod: string; priority: string }> = [
     { loc: `${SITE_URL}/`, lastmod: latestOverall, priority: "1.0" },
     { loc: canonicalUrl("/about"), lastmod: LAUNCH_DATE, priority: "0.6" },
+    { loc: canonicalUrl("/carlos-eden-lingan-borja"), lastmod: LAUNCH_DATE, priority: "0.7" },
     { loc: canonicalUrl("/affiliate-disclosure"), lastmod: LAUNCH_DATE, priority: "0.4" },
     { loc: canonicalUrl("/privacy-policy"), lastmod: LAUNCH_DATE, priority: "0.3" },
     { loc: canonicalUrl("/terms-of-service"), lastmod: LAUNCH_DATE, priority: "0.3" },
