@@ -81,7 +81,7 @@ export function AmazonGearRow({
           <p className="text-sm text-[#a6a6ae] mt-1">{subheading}</p>
         </div>
         <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#84848e] border border-white/10 px-2.5 py-1 self-start">
-          REL=&quot;NOFOLLOW SPONSORED&quot;
+          AMAZON AFFILIATE
         </span>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">

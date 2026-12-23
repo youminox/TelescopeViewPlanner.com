@@ -43,8 +43,7 @@ export default function AffiliateDisclosurePage() {
       </p>
 
       <p>
-        When you click an Amazon link marked with{" "}
-        <code>rel=&quot;nofollow sponsored&quot;</code> on our telescope reviews,
+        When you click an Amazon affiliate link on our telescope reviews,
         eyepiece guides, or simulator pages and complete a qualifying purchase,
         we may receive a modest commission at zero additional cost to you.
         Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its
